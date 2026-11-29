@@ -1,0 +1,670 @@
+{
+ "date": "2026-11-29",
+ "sources_total": 478,
+ "sources_enabled": 197,
+ "sources_ok": 170,
+ "sources_failed": 27,
+ "failed_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "aimojo-io",
+  "hyzenpro-com",
+  "madewithstack-com",
+  "promoteindex-com",
+  "a2place-com",
+  "directory6-org",
+  "foundr-ai",
+  "tagshub-com",
+  "verzeichnis4you-de",
+  "aiagentautomation-site",
+  "aiimagegenerator-io",
+  "apprater-net",
+  "blogs-collection-com",
+  "businessfreedirectory-biz",
+  "catalogo-ia-com",
+  "discoverly-tech",
+  "dowseai-com"
+ ],
+ "flagged_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "hyzenpro-com",
+  "madewithstack-com",
+  "promoteindex-com",
+  "foundr-ai",
+  "aiagentautomation-site",
+  "apprater-net",
+  "discoverly-tech",
+  "dowseai-com",
+  "listai-cc",
+  "nextweekai-com",
+  "phototoolfinder-com",
+  "trillionagent-com",
+  "webinhalt-de"
+ ],
+ "new_today": 1242,
+ "new_today_unique": 1138,
+ "ai_share_today": 0.25,
+ "ai_share_30d": 0.25,
+ "niche_terms": [
+  {
+   "term": "commentify ai",
+   "count": 5,
+   "sources": 3,
+   "ratio": 316.2,
+   "new": true,
+   "examples": [
+    {
+     "name": "Commentify - AI Comment Agent for LinkedIn and X",
+     "url": "https://exampledir.com/listing/commentify--ai-comment-agent-for-linkedin-and-x-316718"
+    },
+    {
+     "name": "Commentify - AI Comments for LinkedIn and X",
+     "url": "https://huludirectory.com/listing/commentify--ai-comments-for-linkedin-and-x-2264715"
+    },
+    {
+     "name": "Commentify - AI LinkedIn and X Commenting Agent",
+     "url": "https://huludirectory.com/listing/commentify--ai-linkedin-and-x-commenting-agent-2264714"
+    }
+   ]
+  },
+  {
+   "term": "magazine ditorial ind",
+   "count": 4,
+   "sources": 2,
+   "ratio": 84.3,
+   "new": false,
+   "examples": [
+    {
+     "name": "Diag Tools",
+     "url": "https://exampledir.com/listing/diag-tools-316723"
+    },
+    {
+     "name": "Rénovation maison Bordeaux",
+     "url": "https://aweblist.org/listing/renovation-maison-bordeaux-980033"
+    },
+    {
+     "name": "Laparolefaitlhomme",
+     "url": "https://aweblist.org/listing/laparolefaitlhomme-980032"
+    }
+   ]
+  },
+  {
+   "term": "agent jeni find",
+   "count": 2,
+   "sources": 2,
+   "ratio": 126.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Commentify - AI Comment Agent for LinkedIn and X",
+     "url": "https://exampledir.com/listing/commentify--ai-comment-agent-for-linkedin-and-x-316718"
+    },
+    {
+     "name": "Commentify",
+     "url": "https://huludirectory.com/listing/commentify-2264713"
+    }
+   ]
+  },
+  {
+   "term": "ai dating reply",
+   "count": 2,
+   "sources": 4,
+   "ratio": 126.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "DateX",
+     "url": "https://nextool.ai/tools/datex-mx17ilz6"
+    },
+    {
+     "name": "Rizznext Ai Dating Reply Generator",
+     "url": "https://dang.ai/tool/rizznext-ai-dating-reply-generator"
+    }
+   ]
+  },
+  {
+   "term": "busy city life",
+   "count": 2,
+   "sources": 2,
+   "ratio": 126.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Kanatal | Drona Hills Resort",
+     "url": "https://aweblist.org/listing/kanatal-drona-hills-resort-979986"
+    },
+    {
+     "name": "Resort in Kanatal | Drona Hills Resort",
+     "url": "https://huludirectory.com/listing/resort-in-kanatal-drona-hills-resort-2264700"
+    }
+   ]
+  },
+  {
+   "term": "die sch nsten",
+   "count": 2,
+   "sources": 2,
+   "ratio": 126.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Beste Touren in der Schweiz individuell entdecken und erlebe",
+     "url": "https://huludirectory.com/listing/beste-touren-in-der-schweiz-individuell-entdecken-und-erleben-2264719"
+    },
+    {
+     "name": "Reise in die Schweiz aus Deutschland individuell planen",
+     "url": "https://exampledir.com/listing/reise-in-die-schweiz-aus-deutschland-individuell-planen-316730"
+    }
+   ]
+  },
+  {
+   "term": "digital greeting card",
+   "count": 2,
+   "sources": 4,
+   "ratio": 126.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Keepze",
+     "url": "https://postlaunchkit.com/directory/keepze"
+    },
+    {
+     "name": "Keepze Digital greeting cards and group cards that open in a",
+     "url": "https://thehackstack.com/s/keepze"
+    }
+   ]
+  },
+  {
+   "term": "gps dog collar",
+   "count": 2,
+   "sources": 2,
+   "ratio": 126.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Best GPS Dog Collar GPS dog collars compared by real three-y",
+     "url": "https://thehackstack.com/s/bestgpsdogcollar"
+    },
+    {
+     "name": "Best Gps Dog Collar",
+     "url": "https://sideprojects.net/projects/best-gps-dog-collar"
+    }
+   ]
+  },
+  {
+   "term": "manufacturer consider factor",
+   "count": 2,
+   "sources": 2,
+   "ratio": 126.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Leading Hygiene Products Manufacturers for Personal Care",
+     "url": "https://exampledir.com/listing/leading-hygiene-products-manufacturers-for-personal-care-316694"
+    },
+    {
+     "name": "Top Vortex Flow Meter Manufacturers for Modern Industries",
+     "url": "https://exampledir.com/listing/top-vortex-flow-meter-manufacturers-for-modern-industries-316696"
+    }
+   ]
+  },
+  {
+   "term": "orlando building permit",
+   "count": 2,
+   "sources": 2,
+   "ratio": 126.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "PermitsToJobs",
+     "url": "https://azn8.com/listing/permitstojobs"
+    },
+    {
+     "name": "PermitsToJobs Daily Orlando building-permit leads for local ",
+     "url": "https://thehackstack.com/s/permitstojobs"
+    }
+   ]
+  },
+  {
+   "term": "ses rubrique couvrent",
+   "count": 2,
+   "sources": 2,
+   "ratio": 126.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Muscle & Fitness",
+     "url": "https://exampledir.com/listing/muscle-and-fitness-316709"
+    },
+    {
+     "name": "Le Quartier des Écrivains",
+     "url": "https://aweblist.org/listing/le-quartier-des-ecrivains-979994"
+    }
+   ]
+  },
+  {
+   "term": "slim stainless steel",
+   "count": 2,
+   "sources": 2,
+   "ratio": 126.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Invisible Grills in Coimbatore – Give Your Home a Safe and E",
+     "url": "https://huludirectory.com/listing/invisible-grills-in-coimbatore-–-give-your-home-a-safe-and-elegant-look-2264717"
+    },
+    {
+     "name": "Professional Invisible Grills for Balcony in Velachery – Qua",
+     "url": "https://aweblist.org/listing/professional-invisible-grills-for-balcony-in-velachery-–-quality-installation-by-gsa-enterprises-980015"
+    }
+   ]
+  },
+  {
+   "term": "personality trait",
+   "count": 2,
+   "sources": 2,
+   "ratio": 126.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Football Manager Profile Generator",
+     "url": "https://10015.io/tools/football-manager-profile-generator"
+    },
+    {
+     "name": "SinMirror",
+     "url": "https://sinmirror.com/"
+    }
+   ]
+  },
+  {
+   "term": "second 1080p",
+   "count": 2,
+   "sources": 2,
+   "ratio": 126.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Higgsfield MAGI 2 Text-to-Video Generator",
+     "url": "https://genjutsu.studio/magi-2"
+    },
+    {
+     "name": "Magi 2",
+     "url": "https://magi-2.si/"
+    }
+   ]
+  },
+  {
+   "term": "answer five",
+   "count": 2,
+   "sources": 2,
+   "ratio": 126.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Cantesse",
+     "url": "https://zearches.com/site/software-saas/cantesse-com-53233dd00c"
+    },
+    {
+     "name": "RoamQuiz",
+     "url": "https://postlaunchkit.com/directory/roamquiz"
+    }
+   ]
+  }
+ ],
+ "new_terms": [
+  {
+   "term": "ai commenting",
+   "count": 4,
+   "sources": 4,
+   "ratio": 253.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Commentify",
+     "url": "https://exampledir.com/listing/commentify-316717"
+    },
+    {
+     "name": "Commentify - AI Comments for LinkedIn and X",
+     "url": "https://huludirectory.com/listing/commentify--ai-comments-for-linkedin-and-x-2264715"
+    },
+    {
+     "name": "Commentify - AI LinkedIn and X Commenting Agent",
+     "url": "https://huludirectory.com/listing/commentify--ai-linkedin-and-x-commenting-agent-2264714"
+    }
+   ]
+  },
+  {
+   "term": "comfort warm hospitality",
+   "count": 2,
+   "sources": 2,
+   "ratio": 126.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Kanatal | Drona Hills Resort",
+     "url": "https://aweblist.org/listing/kanatal-drona-hills-resort-979986"
+    },
+    {
+     "name": "Resort in Kanatal | Drona Hills Resort",
+     "url": "https://huludirectory.com/listing/resort-in-kanatal-drona-hills-resort-2264700"
+    }
+   ]
+  },
+  {
+   "term": "private rundfahrten individuelle",
+   "count": 2,
+   "sources": 2,
+   "ratio": 126.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Beste Touren in der Schweiz individuell entdecken und erlebe",
+     "url": "https://huludirectory.com/listing/beste-touren-in-der-schweiz-individuell-entdecken-und-erleben-2264719"
+    },
+    {
+     "name": "Reise in die Schweiz aus Deutschland individuell planen",
+     "url": "https://exampledir.com/listing/reise-in-die-schweiz-aus-deutschland-individuell-planen-316730"
+    }
+   ]
+  },
+  {
+   "term": "agent jeni",
+   "count": 2,
+   "sources": 2,
+   "ratio": 126.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Commentify - AI Comment Agent for LinkedIn and X",
+     "url": "https://exampledir.com/listing/commentify--ai-comment-agent-for-linkedin-and-x-316718"
+    },
+    {
+     "name": "Commentify",
+     "url": "https://huludirectory.com/listing/commentify-2264713"
+    }
+   ]
+  },
+  {
+   "term": "dating reply",
+   "count": 2,
+   "sources": 4,
+   "ratio": 126.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "DateX",
+     "url": "https://nextool.ai/tools/datex-mx17ilz6"
+    },
+    {
+     "name": "Rizznext Ai Dating Reply Generator",
+     "url": "https://dang.ai/tool/rizznext-ai-dating-reply-generator"
+    }
+   ]
+  },
+  {
+   "term": "compare three",
+   "count": 2,
+   "sources": 2,
+   "ratio": 126.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "SEO Package Price: Build a Package, See the Monthly Range — ",
+     "url": "https://nothumansearch.ai/site/seopackageprice.com"
+    },
+    {
+     "name": "StencilTrace",
+     "url": "https://zearches.com/site/software-saas/stenciltrace-com-a09a6e1e7b"
+    }
+   ]
+  },
+  {
+   "term": "digital greeting",
+   "count": 2,
+   "sources": 4,
+   "ratio": 126.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Keepze",
+     "url": "https://postlaunchkit.com/directory/keepze"
+    },
+    {
+     "name": "Keepze Digital greeting cards and group cards that open in a",
+     "url": "https://thehackstack.com/s/keepze"
+    }
+   ]
+  },
+  {
+   "term": "dog collar",
+   "count": 2,
+   "sources": 2,
+   "ratio": 126.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Best GPS Dog Collar GPS dog collars compared by real three-y",
+     "url": "https://thehackstack.com/s/bestgpsdogcollar"
+    },
+    {
+     "name": "Best Gps Dog Collar",
+     "url": "https://sideprojects.net/projects/best-gps-dog-collar"
+    }
+   ]
+  },
+  {
+   "term": "generating song",
+   "count": 2,
+   "sources": 2,
+   "ratio": 126.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Creatune",
+     "url": "https://exampledir.com/listing/creatune-316702"
+    },
+    {
+     "name": "add vocals or instruments to an existing song",
+     "url": "https://huludirectory.com/listing/add-vocals-or-instruments-to-an-existing-song-2264698"
+    }
+   ]
+  },
+  {
+   "term": "goblin farm",
+   "count": 2,
+   "sources": 2,
+   "ratio": 126.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Goblins Farm",
+     "url": "https://whatareyoubuilding.ai/product/qckK0uq56oDz2yOHuuqP"
+    },
+    {
+     "name": "Goblins Farm The Clash of Clans farming bot for PC and Mac, ",
+     "url": "https://thehackstack.com/s/goblinsfarm"
+    }
+   ]
+  }
+ ],
+ "clusters": [
+  {
+   "term": "commentify ai",
+   "size": 5,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Commentify | AI Auto-Commenting for LinkedIn & X — score 45/",
+     "url": "https://nothumansearch.ai/site/commentify.co"
+    },
+    {
+     "name": "Commentify - AI Comment Agent for LinkedIn and X",
+     "url": "https://exampledir.com/listing/commentify--ai-comment-agent-for-linkedin-and-x-316718"
+    },
+    {
+     "name": "Commentify - AI Comments for LinkedIn and X",
+     "url": "https://huludirectory.com/listing/commentify--ai-comments-for-linkedin-and-x-2264715"
+    },
+    {
+     "name": "Commentify: AI comments on LinkedIn and X in your voice",
+     "url": "https://huludirectory.com/listing/commentify-ai-comments-on-linkedin-and-x-in-your-voice-2264716"
+    }
+   ]
+  },
+  {
+   "term": "magazine ditorial ind",
+   "size": 4,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Diag Tools",
+     "url": "https://exampledir.com/listing/diag-tools-316723"
+    },
+    {
+     "name": "IA pour écrire",
+     "url": "https://exampledir.com/listing/ia-pour-ecrire-316741"
+    },
+    {
+     "name": "Laparolefaitlhomme",
+     "url": "https://aweblist.org/listing/laparolefaitlhomme-980032"
+    },
+    {
+     "name": "Rénovation maison Bordeaux",
+     "url": "https://aweblist.org/listing/renovation-maison-bordeaux-980033"
+    }
+   ]
+  },
+  {
+   "term": "donne pas",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Guide Assurance Vie Santé",
+     "url": "https://aweblist.org/listing/guide-assurance-vie-sante-980016"
+    },
+    {
+     "name": "Le Manifeste",
+     "url": "https://aweblist.org/listing/le-manifeste-980014"
+    },
+    {
+     "name": "Ostéo Chambéry",
+     "url": "https://exampledir.com/listing/osteo-chambery-316722"
+    }
+   ]
+  },
+  {
+   "term": "adult exploring",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Bengaluru Escort 9098957425",
+     "url": "https://exampledir.com/listing/bengaluru-escort-9098957425-316703"
+    },
+    {
+     "name": "Coimbatore Escort 9098957425",
+     "url": "https://exampledir.com/listing/coimbatore-escort-9098957425-316706"
+    },
+    {
+     "name": "Coimbatore Escort Service 9098957425",
+     "url": "https://aweblist.org/listing/coimbatore-escort-service-9098957425-979985"
+    }
+   ]
+  },
+  {
+   "term": "dere test",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Dere Test",
+     "url": "https://aweblist.org/listing/dere-test-980007"
+    },
+    {
+     "name": "Dere Test 2",
+     "url": "https://sideprojects.net/projects/dere-test-2"
+    },
+    {
+     "name": "Dere Type Quiz",
+     "url": "https://deretypesquiz.com/"
+    }
+   ]
+  },
+  {
+   "term": "dere type",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Dere Test",
+     "url": "https://aweblist.org/listing/dere-test-980007"
+    },
+    {
+     "name": "Dere Type Quiz",
+     "url": "https://deretypesquiz.com/"
+    },
+    {
+     "name": "Dere Type Studio",
+     "url": "https://llmslist.com/sites/dere-type-studio"
+    }
+   ]
+  },
+  {
+   "term": "ligne consacr",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Industrie Qualité",
+     "url": "https://exampledir.com/listing/industrie-qualite-316719"
+    },
+    {
+     "name": "Le Quartier des Écrivains",
+     "url": "https://aweblist.org/listing/le-quartier-des-ecrivains-979994"
+    },
+    {
+     "name": "Muscle & Fitness",
+     "url": "https://exampledir.com/listing/muscle-and-fitness-316709"
+    }
+   ]
+  },
+  {
+   "term": "avec des",
+   "size": 7,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Becovers",
+     "url": "https://aweblist.org/listing/becovers-979993"
+    },
+    {
+     "name": "BJS Info",
+     "url": "https://exampledir.com/listing/bjs-info-316725"
+    },
+    {
+     "name": "Le Manifeste",
+     "url": "https://aweblist.org/listing/le-manifeste-980014"
+    },
+    {
+     "name": "Le Quartier des Écrivains",
+     "url": "https://aweblist.org/listing/le-quartier-des-ecrivains-979994"
+    }
+   ]
+  }
+ ],
+ "signals": [
+  "小词「commentify ai」今日 5 个产品/3 个目录：Commentify - AI Comment Agent for LinkedIn and X、Commentify - AI Comments for LinkedIn and X",
+  "小词「magazine ditorial ind」今日 4 个产品/2 个目录：Diag Tools、Rénovation maison Bordeaux",
+  "小词「agent jeni find」今日 2 个产品/2 个目录：Commentify - AI Comment Agent for LinkedIn and X、Commentify",
+  "同日小簇「commentify ai」5 个相似产品：Commentify | AI Auto-Commenting for LinkedIn & X — score 45/、Commentify - AI Comment Agent for LinkedIn and X、Commentify - AI Comments for LinkedIn and X",
+  "同日小簇「magazine ditorial ind」4 个相似产品：Diag Tools、IA pour écrire、Laparolefaitlhomme",
+  "跨目录同时出现：scoolin.com（3 个目录）",
+  "跨目录同时出现：stylemirrorai.com（3 个目录）"
+ ],
+ "repo": "https://github.com/i3u8/launch-directory-radar",
+ "report_url": "https://github.com/i3u8/launch-directory-radar/blob/main/reports/2026-11-29.md",
+ "niche_groups": "- AI社交评论代理：commentify ai、agent jeni find、ai commenting、agent jeni —— 利用AI自动生成LinkedIn和X平台的社交评论与互动内容\n- AI约会回复助手：ai dating reply、dating reply —— 为约会应用提供AI生成的回复建议以提升互动率\n- 瑞士定制旅行规划：die sch nsten、private rundfahrten individuelle、ses rubrique couvrent —— 提供瑞士个性化徒步路线发现及私人定制旅行服务\n- 数字贺卡与社交互动：digital greeting card、personality trait、answer five —— 提供可在线打开的数字贺卡及基于人格特质或问答的趣味社交工具\n- 智能宠物与家居硬件：gps dog collar、slim stainless steel、second 1080p —— 涵盖GPS宠物追踪项圈、隐形不锈钢防护栏及高清视频生成工具\n- 本地商业与制造服务：orlando building permit、manufacturer consider factor、busy city life、compare three、magazine ditorial ind —— 提供建筑许可线索、工业制造商对比及本地生活与SEO服务"
+}

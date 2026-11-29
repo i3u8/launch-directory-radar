@@ -7,36 +7,36 @@
 ## 最新结果 Latest
 
 <!-- LATEST:START -->
-**2026-11-28** · 新增 1160 · 监控 197 个目录（今日成功 165）
+**2026-11-29** · 新增 1242 · 监控 197 个目录（今日成功 170）
 
 聚焦小词 Top 15:
 
-- `tax national insurance` ×3（2 目录） 🆕：PAYE Calc (payecalc.co.uk)；PAYE Calc
-- `track task` ×10（2 目录）：ClientLanes；Confluence
-- `visual design` ×11（2 目录）：Frameokay；Adobe Express
-- `advanced care book` ×2（2 目录） 🆕：Best Hospital in Warangal, Hanamkonda | Best Multi Specialit；Best Hospital in Warangal, Hanamkonda | Best Multi Specialit
-- `bajaj three wheeler` ×2（2 目录） 🆕：Bajaj 3 Wheeler Spare Parts Manufacturer in India；Bajaj Three Wheeler Spare Parts Exporter in India
-- `browser party game` ×2（2 目录） 🆕：PlayImposter；PartyRoomGames
-- `builder video ads` ×2（2 目录） 🆕：AI App Builder, Video Ads & AI Agents in One | Reigniter — s；Reigniter AI App Builder, Video Ads & AI Agents in One 💬 0 C
-- `dialogue lip sync` ×2（2 目录） 🆕：Magi 2；MAGI-2 AI
-- `exterior redesign mls` ×2（2 目录） 🆕：AI Renovation；AI Renovation AI home remodeling, exterior redesign & MLS-sa
-- `instantjob reality checker` ×2（3 目录） 🆕：InstantJobs Reality Checker；InstantJobs Reality Checker Free Interactive JD & Tech Salar
-- `local market insight` ×2（2 目录） 🆕：Real Estate Agents In Abbotsford Bc | fv agent；Top Realtor in Abbotsford | fv agent
-- `developer alike` ×2（2 目录） 🆕：SudoTool: Free online tools and calculators, no signup, no u；Ignelis LLC
-- `legal template` ×2（2 目录） 🆕：AI Lawyer；Allocations: Pool several investors into one deal or fund an
-- `unlimited generation` ×2（2 目录） 🆕：ClickPop；ClickPop AI film studio with unlimited generations 💬 0 Comme
-- `ear wax removal` ×3（2 目录）：Bluetooth Hearing Aids | Welfast Hearing；Tinnitus Services in Bendigo | Smarthearing
+- `commentify ai` ×5（3 目录） 🆕：Commentify - AI Comment Agent for LinkedIn and X；Commentify - AI Comments for LinkedIn and X
+- `magazine ditorial ind` ×4（2 目录）：Diag Tools；Rénovation maison Bordeaux
+- `agent jeni find` ×2（2 目录） 🆕：Commentify - AI Comment Agent for LinkedIn and X；Commentify
+- `ai dating reply` ×2（4 目录） 🆕：DateX；Rizznext Ai Dating Reply Generator
+- `busy city life` ×2（2 目录） 🆕：Kanatal | Drona Hills Resort；Resort in Kanatal | Drona Hills Resort
+- `die sch nsten` ×2（2 目录） 🆕：Beste Touren in der Schweiz individuell entdecken und erlebe；Reise in die Schweiz aus Deutschland individuell planen
+- `digital greeting card` ×2（4 目录） 🆕：Keepze；Keepze Digital greeting cards and group cards that open in a
+- `gps dog collar` ×2（2 目录） 🆕：Best GPS Dog Collar GPS dog collars compared by real three-y；Best Gps Dog Collar
+- `manufacturer consider factor` ×2（2 目录） 🆕：Leading Hygiene Products Manufacturers for Personal Care；Top Vortex Flow Meter Manufacturers for Modern Industries
+- `orlando building permit` ×2（2 目录） 🆕：PermitsToJobs；PermitsToJobs Daily Orlando building-permit leads for local 
+- `ses rubrique couvrent` ×2（2 目录） 🆕：Muscle & Fitness；Le Quartier des Écrivains
+- `slim stainless steel` ×2（2 目录） 🆕：Invisible Grills in Coimbatore – Give Your Home a Safe and E；Professional Invisible Grills for Balcony in Velachery – Qua
+- `personality trait` ×2（2 目录） 🆕：Football Manager Profile Generator；SinMirror
+- `second 1080p` ×2（2 目录） 🆕：Higgsfield MAGI 2 Text-to-Video Generator；Magi 2
+- `answer five` ×2（2 目录） 🆕：Cantesse；RoamQuiz
 
 微赛道归纳:
 
-- AI视频生成与特效：dialogue lip sync、second 1080p video、unlimited generation、builder video ads —— 利用AI技术实现口型同步、高清视频生成及自动化视频广告制作
-- 税务与薪酬计算工具：tax national insurance、income tax national —— 提供基于英国PAYE体系的个税与国家保险在线计算器
-- 任务与项目协作管理：track task —— 提供客户端通道管理及类似Confluence的任务追踪与协作功能
-- 视觉设计与创意工具：visual design、developer alike —— 提供在线视觉设计框架及面向开发者的免费在线工具集
-- 房地产AI改造与本地洞察：exterior redesign mls、mls safe virtual、local market insight —— 结合MLS数据提供AI房屋外观改造方案及本地房产市场洞察
-- 垂直行业B2B服务与营销：bajaj three wheeler、wheeler spare part、advanced care book、apollo reach nsr、ear wax removal、legal template、instantjob reality checker、billing tier —— 涵盖三轮车配件出口、医院预约、听力服务、法律模板、招聘真实性检查及SaaS计
+- AI社交评论代理：commentify ai、agent jeni find、ai commenting、agent jeni —— 利用AI自动生成LinkedIn和X平台的社交评论与互动内容
+- AI约会回复助手：ai dating reply、dating reply —— 为约会应用提供AI生成的回复建议以提升互动率
+- 瑞士定制旅行规划：die sch nsten、private rundfahrten individuelle、ses rubrique couvrent —— 提供瑞士个性化徒步路线发现及私人定制旅行服务
+- 数字贺卡与社交互动：digital greeting card、personality trait、answer five —— 提供可在线打开的数字贺卡及基于人格特质或问答的趣味社交工具
+- 智能宠物与家居硬件：gps dog collar、slim stainless steel、second 1080p —— 涵盖GPS宠物追踪项圈、隐形不锈钢防护栏及高清视频生成工具
+- 本地商业与制造服务：orlando building permit、manufacturer consider factor、busy city life、compare three、magazine ditorial ind —— 提供建筑许可线索、工业制造商对比及本地生活与SEO服务
 
-完整报告: [reports/2026-11-28.md](reports/2026-11-28.md)
+完整报告: [reports/2026-11-29.md](reports/2026-11-29.md)
 <!-- LATEST:END -->
 
 ## 筛查概况 Screening summary
