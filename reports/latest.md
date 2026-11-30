@@ -1,27 +1,27 @@
-# 每日目录雷达 2026-11-29
+# 每日目录雷达 2026-11-30
 
-- 监控目录 197 / 筛查目录 478；今日成功 170，失败 27；连续失败预警：canadawebdir-com, canadiandirectory-org, sitelike-org, hyzenpro-com, madewithstack-com, promoteindex-com, foundr-ai, aiagentautomation-site, apprater-net, discoverly-tech, dowseai-com, listai-cc, nextweekai-com, phototoolfinder-com, trillionagent-com, webinhalt-de
-- 今日新增条目 **1242**（去重后 1138）；7 天基线 7956，30 天基线 35985
-- 语料 50088 个产品；出现率超过阈值的泛词与 `generic_terms.txt` 中的大词已被抑制。AI 相关占比：今日 0.25，30天 0.25
+- 监控目录 197 / 筛查目录 478；今日成功 175，失败 22；连续失败预警：canadawebdir-com, canadiandirectory-org, sitelike-org, hyzenpro-com, madewithstack-com, promoteindex-com, foundr-ai, verzeichnis4you-de, aiagentautomation-site, apprater-net, discoverly-tech, dowseai-com, listai-cc, nextweekai-com, phototoolfinder-com, trillionagent-com, webinhalt-de
+- 今日新增条目 **1304**（去重后 1211）；7 天基线 8026，30 天基线 35736
+- 语料 51083 个产品；出现率超过阈值的泛词与 `generic_terms.txt` 中的大词已被抑制。AI 相关占比：今日 0.27，30天 0.25
 
 ## 微赛道归纳（LLM）
 
-- AI社交评论代理：commentify ai、agent jeni find、ai commenting、agent jeni —— 利用AI自动生成LinkedIn和X平台的社交评论与互动内容
-- AI约会回复助手：ai dating reply、dating reply —— 为约会应用提供AI生成的回复建议以提升互动率
-- 瑞士定制旅行规划：die sch nsten、private rundfahrten individuelle、ses rubrique couvrent —— 提供瑞士个性化徒步路线发现及私人定制旅行服务
-- 数字贺卡与社交互动：digital greeting card、personality trait、answer five —— 提供可在线打开的数字贺卡及基于人格特质或问答的趣味社交工具
-- 智能宠物与家居硬件：gps dog collar、slim stainless steel、second 1080p —— 涵盖GPS宠物追踪项圈、隐形不锈钢防护栏及高清视频生成工具
-- 本地商业与制造服务：orlando building permit、manufacturer consider factor、busy city life、compare three、magazine ditorial ind —— 提供建筑许可线索、工业制造商对比及本地生活与SEO服务
+- AI视频与图像工具：dia ditorial ind、ind pendant sans、magazine ditorial ind、pendant sans boutique —— 提供AI视频生成、透明背景处理等创意内容制作服务
+- 医疗康复与护理：family researching stroke、researching stroke treatment —— 聚焦中风治疗、家庭护理及患者回归日常生活的解决方案
+- 生活教练与教育平台：affordable client practice、approved life coach、independent custom courseware —— 提供生活教练工作空间及定制化课程学习管理系统
+- 车辆与商业保险：commercial vehicle fleet、fleet insurance guidance、customer seeking dependable —— 针对商业车队提供保险服务及可靠供应商/承包商推荐
+- 开发者API与社交自动化：developer intelligence api、intelligence api hub、find relevant linkedin —— 提供开发者智能API接口及LinkedIn/X平台AI评论生成工具
+- 本地生活与消费服务：ind pendant qui、kerala lottery、hair styling appliance、available hair styling、photo background transparent —— 涵盖房屋翻新、彩票查询、美发产品购买及本地生活服务
 
 ## 信号 Signals
 
-- 小词「commentify ai」今日 5 个产品/3 个目录：Commentify - AI Comment Agent for LinkedIn and X、Commentify - AI Comments for LinkedIn and X
-- 小词「magazine ditorial ind」今日 4 个产品/2 个目录：Diag Tools、Rénovation maison Bordeaux
-- 小词「agent jeni find」今日 2 个产品/2 个目录：Commentify - AI Comment Agent for LinkedIn and X、Commentify
-- 同日小簇「commentify ai」5 个相似产品：Commentify | AI Auto-Commenting for LinkedIn & X — score 45/、Commentify - AI Comment Agent for LinkedIn and X、Commentify - AI Comments for LinkedIn and X
-- 同日小簇「magazine ditorial ind」4 个相似产品：Diag Tools、IA pour écrire、Laparolefaitlhomme
-- 跨目录同时出现：scoolin.com（3 个目录）
-- 跨目录同时出现：stylemirrorai.com（3 个目录）
+- 小词「dia ditorial ind」今日 12 个产品/3 个目录：Meilleur Architecte、Citation LLM
+- 小词「ind pendant qui」今日 11 个产品/2 个目录：Industrie Environnement、Rénovation maison Bordeaux
+- 小词「ind pendant sans」今日 7 个产品/3 个目录：Meilleur Architecte、Générateur Vidéo IA
+- 同日小簇「ind pendant sans」7 个相似产品：Binglytics、Couvert De Table、Family Boost
+- 同日小簇「family researching stroke」3 个相似产品：Stroke Treatment in Kerala: Family and Caregiver Involvement、Stroke Treatment in Kerala: Helping Patients Return to Daily、Stroke Treatment in Kerala: The Role of Physiotherapy in Reh
+- 跨目录同时出现：carvideoai.com（4 个目录）
+- 跨目录同时出现：outlierduel.com（4 个目录）
 
 ## 聚焦小词 Top 15
 
@@ -29,75 +29,75 @@
 
 | # | 词 | 今日 | 目录数 | vs30d | 示例产品 |
 |---|---|---|---|---|---|
-| 1 | **commentify ai** | 5 | 3 | 🆕 | [Commentify - AI Comment Agent for LinkedIn and X](https://exampledir.com/listing/commentify--ai-comment-agent-for-linkedin-and-x-316718)；[Commentify - AI Comments for LinkedIn and X](https://huludirectory.com/listing/commentify--ai-comments-for-linkedin-and-x-2264715)；[Commentify - AI LinkedIn and X Commenting Agent](https://huludirectory.com/listing/commentify--ai-linkedin-and-x-commenting-agent-2264714) |
-| 2 | **magazine ditorial ind** | 4 | 2 | 84.3x | [Diag Tools](https://exampledir.com/listing/diag-tools-316723)；[Rénovation maison Bordeaux](https://aweblist.org/listing/renovation-maison-bordeaux-980033)；[Laparolefaitlhomme](https://aweblist.org/listing/laparolefaitlhomme-980032) |
-| 3 | **agent jeni find** | 2 | 2 | 🆕 | [Commentify - AI Comment Agent for LinkedIn and X](https://exampledir.com/listing/commentify--ai-comment-agent-for-linkedin-and-x-316718)；[Commentify](https://huludirectory.com/listing/commentify-2264713) |
-| 4 | **ai dating reply** | 2 | 4 | 🆕 | [DateX](https://nextool.ai/tools/datex-mx17ilz6)；[Rizznext Ai Dating Reply Generator](https://dang.ai/tool/rizznext-ai-dating-reply-generator) |
-| 5 | **busy city life** | 2 | 2 | 🆕 | [Kanatal | Drona Hills Resort](https://aweblist.org/listing/kanatal-drona-hills-resort-979986)；[Resort in Kanatal | Drona Hills Resort](https://huludirectory.com/listing/resort-in-kanatal-drona-hills-resort-2264700) |
-| 6 | **die sch nsten** | 2 | 2 | 🆕 | [Beste Touren in der Schweiz individuell entdecken und erlebe](https://huludirectory.com/listing/beste-touren-in-der-schweiz-individuell-entdecken-und-erleben-2264719)；[Reise in die Schweiz aus Deutschland individuell planen](https://exampledir.com/listing/reise-in-die-schweiz-aus-deutschland-individuell-planen-316730) |
-| 7 | **digital greeting card** | 2 | 4 | 🆕 | [Keepze](https://postlaunchkit.com/directory/keepze)；[Keepze Digital greeting cards and group cards that open in a](https://thehackstack.com/s/keepze) |
-| 8 | **gps dog collar** | 2 | 2 | 🆕 | [Best GPS Dog Collar GPS dog collars compared by real three-y](https://thehackstack.com/s/bestgpsdogcollar)；[Best Gps Dog Collar](https://sideprojects.net/projects/best-gps-dog-collar) |
-| 9 | **manufacturer consider factor** | 2 | 2 | 🆕 | [Leading Hygiene Products Manufacturers for Personal Care](https://exampledir.com/listing/leading-hygiene-products-manufacturers-for-personal-care-316694)；[Top Vortex Flow Meter Manufacturers for Modern Industries](https://exampledir.com/listing/top-vortex-flow-meter-manufacturers-for-modern-industries-316696) |
-| 10 | **orlando building permit** | 2 | 2 | 🆕 | [PermitsToJobs](https://azn8.com/listing/permitstojobs)；[PermitsToJobs Daily Orlando building-permit leads for local ](https://thehackstack.com/s/permitstojobs) |
-| 11 | **ses rubrique couvrent** | 2 | 2 | 🆕 | [Muscle & Fitness](https://exampledir.com/listing/muscle-and-fitness-316709)；[Le Quartier des Écrivains](https://aweblist.org/listing/le-quartier-des-ecrivains-979994) |
-| 12 | **slim stainless steel** | 2 | 2 | 🆕 | [Invisible Grills in Coimbatore – Give Your Home a Safe and E](https://huludirectory.com/listing/invisible-grills-in-coimbatore-–-give-your-home-a-safe-and-elegant-look-2264717)；[Professional Invisible Grills for Balcony in Velachery – Qua](https://aweblist.org/listing/professional-invisible-grills-for-balcony-in-velachery-–-quality-installation-by-gsa-enterprises-980015) |
-| 13 | **personality trait** | 2 | 2 | 🆕 | [Football Manager Profile Generator](https://10015.io/tools/football-manager-profile-generator)；[SinMirror](https://sinmirror.com/) |
-| 14 | **second 1080p** | 2 | 2 | 🆕 | [Higgsfield MAGI 2 Text-to-Video Generator](https://genjutsu.studio/magi-2)；[Magi 2](https://magi-2.si/) |
-| 15 | **answer five** | 2 | 2 | 🆕 | [Cantesse](https://zearches.com/site/software-saas/cantesse-com-53233dd00c)；[RoamQuiz](https://postlaunchkit.com/directory/roamquiz) |
+| 1 | **dia ditorial ind** | 12 | 3 | 64.4x | [Meilleur Architecte](https://a2place.com/listing/meilleur-architecte-719603)；[Citation LLM](https://a2place.com/listing/citation-llm-719605)；[Agenceweb Experte](https://exampledir.com/listing/agenceweb-experte-316787) |
+| 2 | **ind pendant qui** | 11 | 2 | 49.9x | [Industrie Environnement](https://exampledir.com/listing/industrie-environnement-316759)；[Rénovation maison Bordeaux](https://exampledir.com/listing/renovation-maison-bordeaux-316771)；[Citation LLM](https://a2place.com/listing/citation-llm-719605) |
+| 3 | **ind pendant sans** | 7 | 3 | 82.6x | [Meilleur Architecte](https://a2place.com/listing/meilleur-architecte-719603)；[Générateur Vidéo IA](https://a2place.com/listing/generateur-video-ia-719573)；[Binglytics](https://a2place.com/listing/binglytics-719574) |
+| 4 | **family researching stroke** | 3 | 3 | 🆕 | [Stroke Treatment in Kerala: Family and Caregiver Involvement](https://huludirectory.com/listing/stroke-treatment-in-kerala-family-and-caregiver-involvement-in-recovery-2264823)；[Stroke Treatment in Kerala: Helping Patients Return to Daily](https://directory6.org/listing/stroke-treatment-in-kerala-helping-patients-return-to-daily-activities-727713)；[Stroke Treatment in Kerala: The Role of Physiotherapy in Reh](https://aweblist.org/listing/stroke-treatment-in-kerala-the-role-of-physiotherapy-in-rehabilitation-980217) |
+| 5 | **hair styling appliance** | 3 | 3 | 🆕 | [Hair Dryer Price in Zambia | Cartrite](https://exampledir.com/listing/hair-dryer-price-in-zambia-cartrite-316775)；[Shop Hair Dryers Online at Cartrite Zambia](https://huludirectory.com/listing/shop-hair-dryers-online-at-cartrite-zambia-2264779)；[Where to Buy Hair Dryers in Zambia Online](https://directory6.org/listing/where-to-buy-hair-dryers-in-zambia-online-727702) |
+| 6 | **kerala lottery** | 5 | 2 | 🆕 | [Kerala lottery check online](https://aweblist.org/listing/kerala-lottery-check-online-980206)；[Kerala lottery head office number](https://aweblist.org/listing/kerala-lottery-head-office-number-980209)；[Kerala lottery result today](https://aweblist.org/listing/kerala-lottery-result-today-980203) |
+| 7 | **magazine ditorial ind** | 5 | 2 | 26.8x | [Rénovation maison Bordeaux](https://exampledir.com/listing/renovation-maison-bordeaux-316771)；[Laparolefaitlhomme](https://exampledir.com/listing/laparolefaitlhomme-316770)；[Comparatif Imprimantes](https://a2place.com/listing/comparatif-imprimantes-719572) |
+| 8 | **multi chain dex** | 2 | 2 | 🆕 | [0FEE — 0% Platform Fee Multi-Chain DEX](https://a2place.com/listing/0fee-—-0%-platform-fee-multi-chain-dex-719591)；[0FEE](https://0feeswap.com/) |
+| 9 | **photo background transparent** | 2 | 2 | 🆕 | [ClearRemover](https://postlaunchkit.com/directory/clearremover)；[Transparent Background Maker – Free, No Watermark | KillBG —](https://nothumansearch.ai/site/killbg.com) |
+| 10 | **affordable client practice** | 2 | 2 | 🆕 | [Approved Life Coach](https://azn8.com/listing/approved-life-coach)；[Approved Life Coach Affordable client & practice workspace f](https://thehackstack.com/s/approvedlifecoach) |
+| 11 | **commercial vehicle fleet** | 2 | 2 | 🆕 | [Fleet Insurance Company | Kabra Logitech](https://huludirectory.com/listing/fleet-insurance-company-kabra-logitech-2264817)；[kabralogitech.in/services/fleet-cargo-insurance](https://directory6.org/listing/kabralogitechinservicesfleet-cargo-insurance-727710) |
+| 12 | **customer seeking dependable** | 2 | 2 | 🆕 | [Fabric Suppliers In India | Aadiveer Fab India LLP](https://huludirectory.com/listing/fabric-suppliers-in-india--aadiveer-fab-india-llp-2264786)；[Reliable Roofing Contractors | O’Neill’s Roofing Ltd](https://aweblist.org/listing/reliable-roofing-contractors-o’neill’s-roofing-ltd-980216) |
+| 13 | **developer intelligence api** | 2 | 2 | 🆕 | [RungLab Developer Intelligence API Hub — 14 Zero-Proxy Secur](https://nothumansearch.ai/site/hub.runglab.dev)；[Runglab Developer Intelligence Api Hub](https://llmslist.com/sites/runglab-developer-intelligence-api-hub) |
+| 14 | **find relevant linkedin** | 2 | 2 | 🆕 | [Commentify](https://agentic.ai/t/commentify)；[Commentify - AI comments on LinkedIn and X in your voice](https://exampledir.com/listing/commentify--ai-comments-on-linkedin-and-x-in-your-voice-316754) |
+| 15 | **independent custom courseware** | 2 | 2 | 🆕 | [Cyberwisdom](https://zearches.com/site/software-saas/cyberwisdom-com-hk-2e54c27235)；[UpLearn LMS 7.0](https://cyberwisdom.com.hk/) |
 
 ## 新出现的词 New terms（30 天基线中从未出现）
 
-- **ai commenting** × 4（4 个目录）：[Commentify](https://exampledir.com/listing/commentify-316717)；[Commentify - AI Comments for LinkedIn and X](https://huludirectory.com/listing/commentify--ai-comments-for-linkedin-and-x-2264715)；[Commentify - AI LinkedIn and X Commenting Agent](https://huludirectory.com/listing/commentify--ai-linkedin-and-x-commenting-agent-2264714)
-- **comfort warm hospitality** × 2（2 个目录）：[Kanatal | Drona Hills Resort](https://aweblist.org/listing/kanatal-drona-hills-resort-979986)；[Resort in Kanatal | Drona Hills Resort](https://huludirectory.com/listing/resort-in-kanatal-drona-hills-resort-2264700)
-- **private rundfahrten individuelle** × 2（2 个目录）：[Beste Touren in der Schweiz individuell entdecken und erlebe](https://huludirectory.com/listing/beste-touren-in-der-schweiz-individuell-entdecken-und-erleben-2264719)；[Reise in die Schweiz aus Deutschland individuell planen](https://exampledir.com/listing/reise-in-die-schweiz-aus-deutschland-individuell-planen-316730)
-- **agent jeni** × 2（2 个目录）：[Commentify - AI Comment Agent for LinkedIn and X](https://exampledir.com/listing/commentify--ai-comment-agent-for-linkedin-and-x-316718)；[Commentify](https://huludirectory.com/listing/commentify-2264713)
-- **dating reply** × 2（4 个目录）：[DateX](https://nextool.ai/tools/datex-mx17ilz6)；[Rizznext Ai Dating Reply Generator](https://dang.ai/tool/rizznext-ai-dating-reply-generator)
-- **compare three** × 2（2 个目录）：[SEO Package Price: Build a Package, See the Monthly Range — ](https://nothumansearch.ai/site/seopackageprice.com)；[StencilTrace](https://zearches.com/site/software-saas/stenciltrace-com-a09a6e1e7b)
-- **digital greeting** × 2（4 个目录）：[Keepze](https://postlaunchkit.com/directory/keepze)；[Keepze Digital greeting cards and group cards that open in a](https://thehackstack.com/s/keepze)
-- **dog collar** × 2（2 个目录）：[Best GPS Dog Collar GPS dog collars compared by real three-y](https://thehackstack.com/s/bestgpsdogcollar)；[Best Gps Dog Collar](https://sideprojects.net/projects/best-gps-dog-collar)
-- **generating song** × 2（2 个目录）：[Creatune](https://exampledir.com/listing/creatune-316702)；[add vocals or instruments to an existing song](https://huludirectory.com/listing/add-vocals-or-instruments-to-an-existing-song-2264698)
-- **goblin farm** × 2（2 个目录）：[Goblins Farm](https://whatareyoubuilding.ai/product/qckK0uq56oDz2yOHuuqP)；[Goblins Farm The Clash of Clans farming bot for PC and Mac, ](https://thehackstack.com/s/goblinsfarm)
+- **pendant sans boutique** × 3（2 个目录）：[Générateur Vidéo IA](https://a2place.com/listing/generateur-video-ia-719573)；[Wod Sport](https://a2place.com/listing/wod-sport-719577)；[Couvert De Table](https://a2place.com/listing/couvert-de-table-719607)
+- **researching stroke treatment** × 3（3 个目录）：[Stroke Treatment in Kerala: Family and Caregiver Involvement](https://huludirectory.com/listing/stroke-treatment-in-kerala-family-and-caregiver-involvement-in-recovery-2264823)；[Stroke Treatment in Kerala: Helping Patients Return to Daily](https://directory6.org/listing/stroke-treatment-in-kerala-helping-patients-return-to-daily-activities-727713)；[Stroke Treatment in Kerala: The Role of Physiotherapy in Reh](https://aweblist.org/listing/stroke-treatment-in-kerala-the-role-of-physiotherapy-in-rehabilitation-980217)
+- **approved life coach** × 2（2 个目录）：[Approved Life Coach](https://azn8.com/listing/approved-life-coach)；[Approved Life Coach Affordable client & practice workspace f](https://thehackstack.com/s/approvedlifecoach)
+- **available hair styling** × 2（2 个目录）：[Shop Hair Dryers Online at Cartrite Zambia](https://huludirectory.com/listing/shop-hair-dryers-online-at-cartrite-zambia-2264779)；[Where to Buy Hair Dryers in Zambia Online](https://directory6.org/listing/where-to-buy-hair-dryers-in-zambia-online-727702)
+- **fleet insurance guidance** × 2（2 个目录）：[Fleet Insurance Company | Kabra Logitech](https://huludirectory.com/listing/fleet-insurance-company-kabra-logitech-2264817)；[kabralogitech.in/services/fleet-cargo-insurance](https://directory6.org/listing/kabralogitechinservicesfleet-cargo-insurance-727710)
+- **intelligence api hub** × 2（2 个目录）：[RungLab Developer Intelligence API Hub — 14 Zero-Proxy Secur](https://nothumansearch.ai/site/hub.runglab.dev)；[Runglab Developer Intelligence Api Hub](https://llmslist.com/sites/runglab-developer-intelligence-api-hub)
+- **pendant sans produit** × 2（2 个目录）：[Binglytics](https://a2place.com/listing/binglytics-719574)；[Family Boost](https://aweblist.org/listing/family-boost-980192)
+- **programme d'entra nement** × 2（2 个目录）：[Planet Gym](https://a2place.com/listing/planet-gym-719602)；[Wod Sport](https://a2place.com/listing/wod-sport-719577)
+- **runglab devtool mcp** × 2（2 个目录）：[RungLab DevTools MCP — Zero-Key Streamable HTTP MCP — score ](https://nothumansearch.ai/site/mcp-server.runglab.dev)；[Runglab Devtools Mcp](https://llmslist.com/sites/runglab-devtools-mcp)
+- **ureteric stone treatment** × 2（2 个目录）：[Ureter Stone Treatment in Pune – Expert Urologist Dr. Rakshi](https://directory6.org/listing/ureter-stone-treatment-in-pune-–-expert-urologist-dr-rakshit-ahuja-727707)；[Ureteric Stone Treatment in Pune | Dr. Rakshit Ahuja](https://aweblist.org/listing/ureteric-stone-treatment-in-pune-dr-rakshit-ahuja-980210)
 
 ## 同日小簇（3-10 个相似产品）
 
-- **commentify ai** × 5（3 个目录）：[Commentify | AI Auto-Commenting for LinkedIn & X — score 45/](https://nothumansearch.ai/site/commentify.co)；[Commentify - AI Comment Agent for LinkedIn and X](https://exampledir.com/listing/commentify--ai-comment-agent-for-linkedin-and-x-316718)；[Commentify - AI Comments for LinkedIn and X](https://huludirectory.com/listing/commentify--ai-comments-for-linkedin-and-x-2264715)；[Commentify: AI comments on LinkedIn and X in your voice](https://huludirectory.com/listing/commentify-ai-comments-on-linkedin-and-x-in-your-voice-2264716)
-- **magazine ditorial ind** × 4（2 个目录）：[Diag Tools](https://exampledir.com/listing/diag-tools-316723)；[IA pour écrire](https://exampledir.com/listing/ia-pour-ecrire-316741)；[Laparolefaitlhomme](https://aweblist.org/listing/laparolefaitlhomme-980032)；[Rénovation maison Bordeaux](https://aweblist.org/listing/renovation-maison-bordeaux-980033)
-- **donne pas** × 3（2 个目录）：[Guide Assurance Vie Santé](https://aweblist.org/listing/guide-assurance-vie-sante-980016)；[Le Manifeste](https://aweblist.org/listing/le-manifeste-980014)；[Ostéo Chambéry](https://exampledir.com/listing/osteo-chambery-316722)
-- **adult exploring** × 3（2 个目录）：[Bengaluru Escort 9098957425](https://exampledir.com/listing/bengaluru-escort-9098957425-316703)；[Coimbatore Escort 9098957425](https://exampledir.com/listing/coimbatore-escort-9098957425-316706)；[Coimbatore Escort Service 9098957425](https://aweblist.org/listing/coimbatore-escort-service-9098957425-979985)
-- **dere test** × 3（3 个目录）：[Dere Test](https://aweblist.org/listing/dere-test-980007)；[Dere Test 2](https://sideprojects.net/projects/dere-test-2)；[Dere Type Quiz](https://deretypesquiz.com/)
-- **dere type** × 3（3 个目录）：[Dere Test](https://aweblist.org/listing/dere-test-980007)；[Dere Type Quiz](https://deretypesquiz.com/)；[Dere Type Studio](https://llmslist.com/sites/dere-type-studio)
-- **ligne consacr** × 3（2 个目录）：[Industrie Qualité](https://exampledir.com/listing/industrie-qualite-316719)；[Le Quartier des Écrivains](https://aweblist.org/listing/le-quartier-des-ecrivains-979994)；[Muscle & Fitness](https://exampledir.com/listing/muscle-and-fitness-316709)
-- **avec des** × 7（2 个目录）：[Becovers](https://aweblist.org/listing/becovers-979993)；[BJS Info](https://exampledir.com/listing/bjs-info-316725)；[Le Manifeste](https://aweblist.org/listing/le-manifeste-980014)；[Le Quartier des Écrivains](https://aweblist.org/listing/le-quartier-des-ecrivains-979994)
+- **ind pendant sans** × 7（3 个目录）：[Binglytics](https://a2place.com/listing/binglytics-719574)；[Couvert De Table](https://a2place.com/listing/couvert-de-table-719607)；[Family Boost](https://aweblist.org/listing/family-boost-980192)；[Générateur Vidéo IA](https://a2place.com/listing/generateur-video-ia-719573)
+- **family researching stroke** × 3（3 个目录）：[Stroke Treatment in Kerala: Family and Caregiver Involvement](https://huludirectory.com/listing/stroke-treatment-in-kerala-family-and-caregiver-involvement-in-recovery-2264823)；[Stroke Treatment in Kerala: Helping Patients Return to Daily](https://directory6.org/listing/stroke-treatment-in-kerala-helping-patients-return-to-daily-activities-727713)；[Stroke Treatment in Kerala: The Role of Physiotherapy in Reh](https://aweblist.org/listing/stroke-treatment-in-kerala-the-role-of-physiotherapy-in-rehabilitation-980217)
+- **hair styling appliance** × 3（3 个目录）：[Hair Dryer Price in Zambia | Cartrite](https://exampledir.com/listing/hair-dryer-price-in-zambia-cartrite-316775)；[Shop Hair Dryers Online at Cartrite Zambia](https://huludirectory.com/listing/shop-hair-dryers-online-at-cartrite-zambia-2264779)；[Where to Buy Hair Dryers in Zambia Online](https://directory6.org/listing/where-to-buy-hair-dryers-in-zambia-online-727702)
+- **kerala lottery** × 5（2 个目录）：[Kerala lottery check online](https://aweblist.org/listing/kerala-lottery-check-online-980206)；[Kerala lottery head office number](https://aweblist.org/listing/kerala-lottery-head-office-number-980209)；[Kerala lottery result today](https://aweblist.org/listing/kerala-lottery-result-today-980203)；[Kerala lottery today result](https://aweblist.org/listing/kerala-lottery-today-result-980207)
+- **magazine ditorial ind** × 5（2 个目录）：[Comparatif Imprimantes](https://a2place.com/listing/comparatif-imprimantes-719572)；[Générateur Vidéo IA](https://a2place.com/listing/generateur-video-ia-719573)；[Laparolefaitlhomme](https://exampledir.com/listing/laparolefaitlhomme-316770)；[Lpfh](https://a2place.com/listing/lpfh-719597)
+- **vend aucun** × 8（2 个目录）：[Agenceweb Experte](https://exampledir.com/listing/agenceweb-experte-316787)；[Autobodyshop](https://exampledir.com/listing/autobodyshop-316792)；[BraceletHomme.net](https://a2place.com/listing/bracelethommenet-719601)；[Comparatif Imprimantes](https://a2place.com/listing/comparatif-imprimantes-719572)
+- **vendorready sbom** × 3（2 个目录）：[RungLab Studio — Official MCP Server, Developer Audit & API ](https://nothumansearch.ai/site/runglab.dev)；[Vendorready Sbom By Runglab](https://llmslist.com/sites/vendorready-sbom-by-runglab)；[VendorReady SBOM by RungLab — SOC 2 & Enterprise Procurement](https://nothumansearch.ai/site/sbom.runglab.dev)
+- **dia ind pendant** × 9（2 个目录）：[Autobodyshop](https://exampledir.com/listing/autobodyshop-316792)；[Becovers](https://a2place.com/listing/becovers-719583)；[Binglytics](https://a2place.com/listing/binglytics-719574)；[Boutique Connectique](https://a2place.com/listing/boutique-connectique-719563)
 
 ## 各目录今日新增与热门分类
 
 | 目录 | 新增 | 热门分类 |
 |---|---|---|
-| listedstartups.com | 100 | AI, Energy, Infrastructure, SaaS(2)、Productivity(2)、Fintech, SaaS, B2B(2) |
-| curlship.com | 97 | l(97) |
-| navs.site | 94 | website(89) |
-| canopystack.dev | 81 | Other(37)、SaaS(32)、Dev tool(5) |
+| listedstartups.com | 100 | Industrial Software, Engineering Tools, Process Control(10)、Defense Tech, Communications, Hardware(2)、Cybersecurity, Compliance, GovTech(2) |
+| canopystack.dev | 84 | Other(42)、SaaS(34)、Dev tool(5) |
+| shipboard.live | 74 | s(70) |
+| llmslist.com | 51 | sites(49) |
 | thehackstack.com | 51 |  |
+| a2place.com | 50 |  |
 | aweblist.org | 50 |  |
+| directory6.org | 50 |  |
 | exampledir.com | 50 |  |
 | huludirectory.com | 50 |  |
-| zearches.com | 50 |  |
-| postlaunchkit.com | 47 | games(11)、utilities(7)、ai-agents(6) |
-| thewebisfree.com | 40 | hp_listing(40) |
-| clapstorm.com | 37 | p(36) |
+| planet-ai.net | 50 | ContentCategory.RESEARCH(38)、ContentCategory.NEWS(7)、ContentCategory.ENGINEERING(2) |
+| postlaunchkit.com | 50 | design-media(12)、ai-agents(9)、education(5) |
 
 ## 跨目录重复 Cross-listing（历史累计，同一产品域名出现在 ≥2 个目录）
 
-- scoolin.com（Scoolin）：canopystack.dev, launch.ignlab.net, listedstartups.com
-- stylemirrorai.com（StyleMirror AI）：canopystack.dev, listedstartups.com, worthtotry.com
-- techcrunch.com（DeepSeek raises $15B right after Washington tells agencies to drop it）：bestaitools.com, listedstartups.com, planet-ai.net
-- umevo.ai（UMEVO）：canopystack.dev, listedstartups.com, zearches.com
-- aicustomsong.com（Sonvori）：canopystack.dev, listedstartups.com
-- aimangatranslator.online（AI Manga Translator）：canopystack.dev, listedstartups.com
-- aiquizfrompdf.com（PDF Quiz Desk）：canopystack.dev, worthtotry.com
-- boardclash.com（BoardClash）：canopystack.dev, listedstartups.com
-- bucketlist.us（Bucketlist.us）：canopystack.dev, webgora.com
-- burningbridgesai.com（Burning Bridges AI）：canopystack.dev, listedstartups.com
+- carvideoai.com（CarVideoAI）：canopystack.dev, hyzenpro.com, listedstartups.com, webgora.com
+- outlierduel.com（Outlier Duel）：canopystack.dev, launch.ignlab.net, listedstartups.com, zearches.com
+- payhip.com（）：canopystack.dev, hyzenpro.com, listedstartups.com, zearches.com
+- textremover.video（TextRemover.video）：canopystack.dev, launch.ignlab.net, listedstartups.com, zearches.com
+- scribeany.ai（ScribeAny）：canopystack.dev, launch.ignlab.net, madewithstack.com
+- tracetify.com（）：hyzenpro.com, launch.ignlab.net, listedstartups.com
+- tryonanytime.com（TryOnAnytime）：canopystack.dev, listedstartups.com, worthtotry.com
+- x-twitter-viewer.com（Twitter Viewer）：canopystack.dev, listedstartups.com, zearches.com
+- addrbase.com（AddrBase）：canopystack.dev, launch.ignlab.net
+- aichristmas.io（AI Christmas）：launch.ignlab.net, worthtotry.com
 
 ## 我们的站点已被目录公开展示
 
@@ -114,32 +114,27 @@
 
 ## 今日失败的来源
 
-- canadawebdir-com: RuntimeError: http 403（连续 36 天）
-- canadiandirectory-org: RuntimeError: http 403（连续 36 天）
-- sitelike-org: RuntimeError: http 403（连续 36 天）
-- aimojo-io: JSONDecodeError: Expecting value: line 1 column 1 (char 0)（连续 2 天）
-- hyzenpro-com: JSONDecodeError: Unterminated string starting at: line 1 column 6007667 (char 6007666)（连续 22 天）
-- madewithstack-com: RetryError: HTTPSConnectionPool(host='www.madewithstack.com', port=443): Max retries exceeded with url: /api/products (Caused by ResponseError('too many 503 error responses'))（连续 10 天）
-- promoteindex-com: RetryError: HTTPSConnectionPool(host='promoteindex.com', port=443): Max retries exceeded with url: /api/v1/trending (Caused by ResponseError('too many 429 error responses'))（连续 29 天）
-- a2place-com: RuntimeError: 0 entries parsed（连续 2 天）
-- directory6-org: RuntimeError: 0 entries parsed（连续 2 天）
-- foundr-ai: RuntimeError: http 403（连续 36 天）
-- tagshub-com: RuntimeError: 0 entries parsed（连续 2 天）
-- verzeichnis4you-de: ConnectionError: HTTPSConnectionPool(host='verzeichnis4you.de', port=443): Max retries exceeded with url: /feed (Caused by NameResolutionError("HTTPSConnection(host='verzeichnis4you.de', port=443): Fa（连续 2 天）
-- aiagentautomation-site: RuntimeError: sitemap http 403（连续 36 天）
-- aiimagegenerator-io: RuntimeError: not a sitemap (HTML interstitial / bot challenge?)（连续 2 天）
-- apprater-net: RuntimeError: sitemap http 403（连续 36 天）
-- blogs-collection-com: RuntimeError: not a sitemap (HTML interstitial / bot challenge?)（连续 2 天）
-- businessfreedirectory-biz: RuntimeError: not a sitemap (HTML interstitial / bot challenge?)（连续 2 天）
-- catalogo-ia-com: RuntimeError: not a sitemap (HTML interstitial / bot challenge?)（连续 2 天）
-- discoverly-tech: RuntimeError: sitemap http 403（连续 26 天）
-- dowseai-com: RuntimeError: 0 entries parsed（连续 16 天）
-- justbuildapps-com: RuntimeError: 0 entries parsed（连续 1 天）
-- listai-cc: ConnectTimeout: HTTPSConnectionPool(host='listai.cc', port=443): Max retries exceeded with url: /sitemap.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='listai.cc', port=443) at 0x7fdb91cc2f（连续 33 天）
-- nextweekai-com: RuntimeError: sitemap http 403（连续 36 天）
-- phototoolfinder-com: RuntimeError: sitemap http 403（连续 36 天）
-- toolmaticai-com: RuntimeError: not a sitemap (HTML interstitial / bot challenge?)（连续 2 天）
-- trillionagent-com: RuntimeError: sitemap http 403（连续 36 天）
-- webinhalt-de: RuntimeError: 0 entries parsed（连续 21 天）
+- canadawebdir-com: RuntimeError: http 403（连续 37 天）
+- canadiandirectory-org: RuntimeError: http 403（连续 37 天）
+- sitelike-org: RuntimeError: http 403（连续 37 天）
+- hyzenpro-com: JSONDecodeError: Unterminated string starting at: line 1 column 6025059 (char 6025058)（连续 23 天）
+- madewithstack-com: RetryError: HTTPSConnectionPool(host='www.madewithstack.com', port=443): Max retries exceeded with url: /api/products (Caused by ResponseError('too many 503 error responses'))（连续 11 天）
+- promoteindex-com: RetryError: HTTPSConnectionPool(host='promoteindex.com', port=443): Max retries exceeded with url: /api/v1/trending (Caused by ResponseError('too many 429 error responses'))（连续 30 天）
+- foundr-ai: RuntimeError: http 403（连续 37 天）
+- startfa-st: RetryError: HTTPSConnectionPool(host='startfa.st', port=443): Max retries exceeded with url: /rss.xml (Caused by ResponseError('too many 503 error responses'))（连续 1 天）
+- startups-snapmunk-com: RuntimeError: http 403（连续 1 天）
+- verzeichnis4you-de: ConnectionError: HTTPSConnectionPool(host='verzeichnis4you.de', port=443): Max retries exceeded with url: /feed (Caused by NameResolutionError("HTTPSConnection(host='verzeichnis4you.de', port=443): Fa（连续 3 天）
+- aiagentautomation-site: RuntimeError: sitemap http 403（连续 37 天）
+- apprater-net: RuntimeError: sitemap http 403（连续 37 天）
+- discoverly-tech: RuntimeError: sitemap http 403（连续 27 天）
+- dowseai-com: RuntimeError: 0 entries parsed（连续 17 天）
+- listai-cc: ConnectTimeout: HTTPSConnectionPool(host='listai.cc', port=443): Max retries exceeded with url: /sitemap.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='listai.cc', port=443) at 0x7effa8b39e（连续 34 天）
+- nextweekai-com: RuntimeError: sitemap http 403（连续 37 天）
+- openfuture-ai: RuntimeError: sitemap http 403（连续 1 天）
+- phototoolfinder-com: RuntimeError: sitemap http 403（连续 37 天）
+- saasworthy-com: RuntimeError: sitemap http 403（连续 1 天）
+- softwareworld-co: RuntimeError: sitemap http 403（连续 1 天）
+- trillionagent-com: RuntimeError: sitemap http 403（连续 37 天）
+- webinhalt-de: RuntimeError: 0 entries parsed（连续 22 天）
 
 仓库 Repo: https://github.com/i3u8/launch-directory-radar

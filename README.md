@@ -7,36 +7,36 @@
 ## 最新结果 Latest
 
 <!-- LATEST:START -->
-**2026-11-29** · 新增 1242 · 监控 197 个目录（今日成功 170）
+**2026-11-30** · 新增 1304 · 监控 197 个目录（今日成功 175）
 
 聚焦小词 Top 15:
 
-- `commentify ai` ×5（3 目录） 🆕：Commentify - AI Comment Agent for LinkedIn and X；Commentify - AI Comments for LinkedIn and X
-- `magazine ditorial ind` ×4（2 目录）：Diag Tools；Rénovation maison Bordeaux
-- `agent jeni find` ×2（2 目录） 🆕：Commentify - AI Comment Agent for LinkedIn and X；Commentify
-- `ai dating reply` ×2（4 目录） 🆕：DateX；Rizznext Ai Dating Reply Generator
-- `busy city life` ×2（2 目录） 🆕：Kanatal | Drona Hills Resort；Resort in Kanatal | Drona Hills Resort
-- `die sch nsten` ×2（2 目录） 🆕：Beste Touren in der Schweiz individuell entdecken und erlebe；Reise in die Schweiz aus Deutschland individuell planen
-- `digital greeting card` ×2（4 目录） 🆕：Keepze；Keepze Digital greeting cards and group cards that open in a
-- `gps dog collar` ×2（2 目录） 🆕：Best GPS Dog Collar GPS dog collars compared by real three-y；Best Gps Dog Collar
-- `manufacturer consider factor` ×2（2 目录） 🆕：Leading Hygiene Products Manufacturers for Personal Care；Top Vortex Flow Meter Manufacturers for Modern Industries
-- `orlando building permit` ×2（2 目录） 🆕：PermitsToJobs；PermitsToJobs Daily Orlando building-permit leads for local 
-- `ses rubrique couvrent` ×2（2 目录） 🆕：Muscle & Fitness；Le Quartier des Écrivains
-- `slim stainless steel` ×2（2 目录） 🆕：Invisible Grills in Coimbatore – Give Your Home a Safe and E；Professional Invisible Grills for Balcony in Velachery – Qua
-- `personality trait` ×2（2 目录） 🆕：Football Manager Profile Generator；SinMirror
-- `second 1080p` ×2（2 目录） 🆕：Higgsfield MAGI 2 Text-to-Video Generator；Magi 2
-- `answer five` ×2（2 目录） 🆕：Cantesse；RoamQuiz
+- `dia ditorial ind` ×12（3 目录）：Meilleur Architecte；Citation LLM
+- `ind pendant qui` ×11（2 目录）：Industrie Environnement；Rénovation maison Bordeaux
+- `ind pendant sans` ×7（3 目录）：Meilleur Architecte；Générateur Vidéo IA
+- `family researching stroke` ×3（3 目录） 🆕：Stroke Treatment in Kerala: Family and Caregiver Involvement；Stroke Treatment in Kerala: Helping Patients Return to Daily
+- `hair styling appliance` ×3（3 目录） 🆕：Hair Dryer Price in Zambia | Cartrite；Shop Hair Dryers Online at Cartrite Zambia
+- `kerala lottery` ×5（2 目录） 🆕：Kerala lottery check online；Kerala lottery head office number
+- `magazine ditorial ind` ×5（2 目录）：Rénovation maison Bordeaux；Laparolefaitlhomme
+- `multi chain dex` ×2（2 目录） 🆕：0FEE — 0% Platform Fee Multi-Chain DEX；0FEE
+- `photo background transparent` ×2（2 目录） 🆕：ClearRemover；Transparent Background Maker – Free, No Watermark | KillBG —
+- `affordable client practice` ×2（2 目录） 🆕：Approved Life Coach；Approved Life Coach Affordable client & practice workspace f
+- `commercial vehicle fleet` ×2（2 目录） 🆕：Fleet Insurance Company | Kabra Logitech；kabralogitech.in/services/fleet-cargo-insurance
+- `customer seeking dependable` ×2（2 目录） 🆕：Fabric Suppliers In India | Aadiveer Fab India LLP；Reliable Roofing Contractors | O’Neill’s Roofing Ltd
+- `developer intelligence api` ×2（2 目录） 🆕：RungLab Developer Intelligence API Hub — 14 Zero-Proxy Secur；Runglab Developer Intelligence Api Hub
+- `find relevant linkedin` ×2（2 目录） 🆕：Commentify；Commentify - AI comments on LinkedIn and X in your voice
+- `independent custom courseware` ×2（2 目录） 🆕：Cyberwisdom；UpLearn LMS 7.0
 
 微赛道归纳:
 
-- AI社交评论代理：commentify ai、agent jeni find、ai commenting、agent jeni —— 利用AI自动生成LinkedIn和X平台的社交评论与互动内容
-- AI约会回复助手：ai dating reply、dating reply —— 为约会应用提供AI生成的回复建议以提升互动率
-- 瑞士定制旅行规划：die sch nsten、private rundfahrten individuelle、ses rubrique couvrent —— 提供瑞士个性化徒步路线发现及私人定制旅行服务
-- 数字贺卡与社交互动：digital greeting card、personality trait、answer five —— 提供可在线打开的数字贺卡及基于人格特质或问答的趣味社交工具
-- 智能宠物与家居硬件：gps dog collar、slim stainless steel、second 1080p —— 涵盖GPS宠物追踪项圈、隐形不锈钢防护栏及高清视频生成工具
-- 本地商业与制造服务：orlando building permit、manufacturer consider factor、busy city life、compare three、magazine ditorial ind —— 提供建筑许可线索、工业制造商对比及本地生活与SEO服务
+- AI视频与图像工具：dia ditorial ind、ind pendant sans、magazine ditorial ind、pendant sans boutique —— 提供AI视频生成、透明背景处理等创意内容制作服务
+- 医疗康复与护理：family researching stroke、researching stroke treatment —— 聚焦中风治疗、家庭护理及患者回归日常生活的解决方案
+- 生活教练与教育平台：affordable client practice、approved life coach、independent custom courseware —— 提供生活教练工作空间及定制化课程学习管理系统
+- 车辆与商业保险：commercial vehicle fleet、fleet insurance guidance、customer seeking dependable —— 针对商业车队提供保险服务及可靠供应商/承包商推荐
+- 开发者API与社交自动化：developer intelligence api、intelligence api hub、find relevant linkedin —— 提供开发者智能API接口及LinkedIn/X平台AI评论生成工具
+- 本地生活与消费服务：ind pendant qui、kerala lottery、hair styling appliance、available hair styling、photo background transparent —— 涵盖房屋翻新、彩票查询、美发产品购买及本地生活服务
 
-完整报告: [reports/2026-11-29.md](reports/2026-11-29.md)
+完整报告: [reports/2026-11-30.md](reports/2026-11-30.md)
 <!-- LATEST:END -->
 
 ## 筛查概况 Screening summary

@@ -1,0 +1,703 @@
+{
+ "date": "2026-11-30",
+ "sources_total": 478,
+ "sources_enabled": 197,
+ "sources_ok": 175,
+ "sources_failed": 22,
+ "failed_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "hyzenpro-com",
+  "madewithstack-com",
+  "promoteindex-com",
+  "foundr-ai",
+  "startfa-st",
+  "startups-snapmunk-com",
+  "verzeichnis4you-de",
+  "aiagentautomation-site",
+  "apprater-net",
+  "discoverly-tech",
+  "dowseai-com",
+  "listai-cc",
+  "nextweekai-com",
+  "openfuture-ai",
+  "phototoolfinder-com",
+  "saasworthy-com",
+  "softwareworld-co"
+ ],
+ "flagged_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "hyzenpro-com",
+  "madewithstack-com",
+  "promoteindex-com",
+  "foundr-ai",
+  "verzeichnis4you-de",
+  "aiagentautomation-site",
+  "apprater-net",
+  "discoverly-tech",
+  "dowseai-com",
+  "listai-cc",
+  "nextweekai-com",
+  "phototoolfinder-com",
+  "trillionagent-com",
+  "webinhalt-de"
+ ],
+ "new_today": 1304,
+ "new_today_unique": 1211,
+ "ai_share_today": 0.27,
+ "ai_share_30d": 0.25,
+ "niche_terms": [
+  {
+   "term": "dia ditorial ind",
+   "count": 12,
+   "sources": 3,
+   "ratio": 64.4,
+   "new": false,
+   "examples": [
+    {
+     "name": "Meilleur Architecte",
+     "url": "https://a2place.com/listing/meilleur-architecte-719603"
+    },
+    {
+     "name": "Citation LLM",
+     "url": "https://a2place.com/listing/citation-llm-719605"
+    },
+    {
+     "name": "Agenceweb Experte",
+     "url": "https://exampledir.com/listing/agenceweb-experte-316787"
+    }
+   ]
+  },
+  {
+   "term": "ind pendant qui",
+   "count": 11,
+   "sources": 2,
+   "ratio": 49.9,
+   "new": false,
+   "examples": [
+    {
+     "name": "Industrie Environnement",
+     "url": "https://exampledir.com/listing/industrie-environnement-316759"
+    },
+    {
+     "name": "Rénovation maison Bordeaux",
+     "url": "https://exampledir.com/listing/renovation-maison-bordeaux-316771"
+    },
+    {
+     "name": "Citation LLM",
+     "url": "https://a2place.com/listing/citation-llm-719605"
+    }
+   ]
+  },
+  {
+   "term": "ind pendant sans",
+   "count": 7,
+   "sources": 3,
+   "ratio": 82.6,
+   "new": false,
+   "examples": [
+    {
+     "name": "Meilleur Architecte",
+     "url": "https://a2place.com/listing/meilleur-architecte-719603"
+    },
+    {
+     "name": "Générateur Vidéo IA",
+     "url": "https://a2place.com/listing/generateur-video-ia-719573"
+    },
+    {
+     "name": "Binglytics",
+     "url": "https://a2place.com/listing/binglytics-719574"
+    }
+   ]
+  },
+  {
+   "term": "family researching stroke",
+   "count": 3,
+   "sources": 3,
+   "ratio": 177.1,
+   "new": true,
+   "examples": [
+    {
+     "name": "Stroke Treatment in Kerala: Family and Caregiver Involvement",
+     "url": "https://huludirectory.com/listing/stroke-treatment-in-kerala-family-and-caregiver-involvement-in-recovery-2264823"
+    },
+    {
+     "name": "Stroke Treatment in Kerala: Helping Patients Return to Daily",
+     "url": "https://directory6.org/listing/stroke-treatment-in-kerala-helping-patients-return-to-daily-activities-727713"
+    },
+    {
+     "name": "Stroke Treatment in Kerala: The Role of Physiotherapy in Reh",
+     "url": "https://aweblist.org/listing/stroke-treatment-in-kerala-the-role-of-physiotherapy-in-rehabilitation-980217"
+    }
+   ]
+  },
+  {
+   "term": "hair styling appliance",
+   "count": 3,
+   "sources": 3,
+   "ratio": 177.1,
+   "new": true,
+   "examples": [
+    {
+     "name": "Hair Dryer Price in Zambia | Cartrite",
+     "url": "https://exampledir.com/listing/hair-dryer-price-in-zambia-cartrite-316775"
+    },
+    {
+     "name": "Shop Hair Dryers Online at Cartrite Zambia",
+     "url": "https://huludirectory.com/listing/shop-hair-dryers-online-at-cartrite-zambia-2264779"
+    },
+    {
+     "name": "Where to Buy Hair Dryers in Zambia Online",
+     "url": "https://directory6.org/listing/where-to-buy-hair-dryers-in-zambia-online-727702"
+    }
+   ]
+  },
+  {
+   "term": "kerala lottery",
+   "count": 5,
+   "sources": 2,
+   "ratio": 295.1,
+   "new": true,
+   "examples": [
+    {
+     "name": "Kerala lottery check online",
+     "url": "https://aweblist.org/listing/kerala-lottery-check-online-980206"
+    },
+    {
+     "name": "Kerala lottery head office number",
+     "url": "https://aweblist.org/listing/kerala-lottery-head-office-number-980209"
+    },
+    {
+     "name": "Kerala lottery result today",
+     "url": "https://aweblist.org/listing/kerala-lottery-result-today-980203"
+    }
+   ]
+  },
+  {
+   "term": "magazine ditorial ind",
+   "count": 5,
+   "sources": 2,
+   "ratio": 26.8,
+   "new": false,
+   "examples": [
+    {
+     "name": "Rénovation maison Bordeaux",
+     "url": "https://exampledir.com/listing/renovation-maison-bordeaux-316771"
+    },
+    {
+     "name": "Laparolefaitlhomme",
+     "url": "https://exampledir.com/listing/laparolefaitlhomme-316770"
+    },
+    {
+     "name": "Comparatif Imprimantes",
+     "url": "https://a2place.com/listing/comparatif-imprimantes-719572"
+    }
+   ]
+  },
+  {
+   "term": "multi chain dex",
+   "count": 2,
+   "sources": 2,
+   "ratio": 118.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "0FEE — 0% Platform Fee Multi-Chain DEX",
+     "url": "https://a2place.com/listing/0fee-—-0%-platform-fee-multi-chain-dex-719591"
+    },
+    {
+     "name": "0FEE",
+     "url": "https://0feeswap.com/"
+    }
+   ]
+  },
+  {
+   "term": "photo background transparent",
+   "count": 2,
+   "sources": 2,
+   "ratio": 118.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "ClearRemover",
+     "url": "https://postlaunchkit.com/directory/clearremover"
+    },
+    {
+     "name": "Transparent Background Maker – Free, No Watermark | KillBG —",
+     "url": "https://nothumansearch.ai/site/killbg.com"
+    }
+   ]
+  },
+  {
+   "term": "affordable client practice",
+   "count": 2,
+   "sources": 2,
+   "ratio": 118.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Approved Life Coach",
+     "url": "https://azn8.com/listing/approved-life-coach"
+    },
+    {
+     "name": "Approved Life Coach Affordable client & practice workspace f",
+     "url": "https://thehackstack.com/s/approvedlifecoach"
+    }
+   ]
+  },
+  {
+   "term": "commercial vehicle fleet",
+   "count": 2,
+   "sources": 2,
+   "ratio": 118.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Fleet Insurance Company | Kabra Logitech",
+     "url": "https://huludirectory.com/listing/fleet-insurance-company-kabra-logitech-2264817"
+    },
+    {
+     "name": "kabralogitech.in/services/fleet-cargo-insurance",
+     "url": "https://directory6.org/listing/kabralogitechinservicesfleet-cargo-insurance-727710"
+    }
+   ]
+  },
+  {
+   "term": "customer seeking dependable",
+   "count": 2,
+   "sources": 2,
+   "ratio": 118.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Fabric Suppliers In India | Aadiveer Fab India LLP",
+     "url": "https://huludirectory.com/listing/fabric-suppliers-in-india--aadiveer-fab-india-llp-2264786"
+    },
+    {
+     "name": "Reliable Roofing Contractors | O’Neill’s Roofing Ltd",
+     "url": "https://aweblist.org/listing/reliable-roofing-contractors-o’neill’s-roofing-ltd-980216"
+    }
+   ]
+  },
+  {
+   "term": "developer intelligence api",
+   "count": 2,
+   "sources": 2,
+   "ratio": 118.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "RungLab Developer Intelligence API Hub — 14 Zero-Proxy Secur",
+     "url": "https://nothumansearch.ai/site/hub.runglab.dev"
+    },
+    {
+     "name": "Runglab Developer Intelligence Api Hub",
+     "url": "https://llmslist.com/sites/runglab-developer-intelligence-api-hub"
+    }
+   ]
+  },
+  {
+   "term": "find relevant linkedin",
+   "count": 2,
+   "sources": 2,
+   "ratio": 118.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Commentify",
+     "url": "https://agentic.ai/t/commentify"
+    },
+    {
+     "name": "Commentify - AI comments on LinkedIn and X in your voice",
+     "url": "https://exampledir.com/listing/commentify--ai-comments-on-linkedin-and-x-in-your-voice-316754"
+    }
+   ]
+  },
+  {
+   "term": "independent custom courseware",
+   "count": 2,
+   "sources": 2,
+   "ratio": 118.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Cyberwisdom",
+     "url": "https://zearches.com/site/software-saas/cyberwisdom-com-hk-2e54c27235"
+    },
+    {
+     "name": "UpLearn LMS 7.0",
+     "url": "https://cyberwisdom.com.hk/"
+    }
+   ]
+  }
+ ],
+ "new_terms": [
+  {
+   "term": "pendant sans boutique",
+   "count": 3,
+   "sources": 2,
+   "ratio": 177.1,
+   "new": true,
+   "examples": [
+    {
+     "name": "Générateur Vidéo IA",
+     "url": "https://a2place.com/listing/generateur-video-ia-719573"
+    },
+    {
+     "name": "Wod Sport",
+     "url": "https://a2place.com/listing/wod-sport-719577"
+    },
+    {
+     "name": "Couvert De Table",
+     "url": "https://a2place.com/listing/couvert-de-table-719607"
+    }
+   ]
+  },
+  {
+   "term": "researching stroke treatment",
+   "count": 3,
+   "sources": 3,
+   "ratio": 177.1,
+   "new": true,
+   "examples": [
+    {
+     "name": "Stroke Treatment in Kerala: Family and Caregiver Involvement",
+     "url": "https://huludirectory.com/listing/stroke-treatment-in-kerala-family-and-caregiver-involvement-in-recovery-2264823"
+    },
+    {
+     "name": "Stroke Treatment in Kerala: Helping Patients Return to Daily",
+     "url": "https://directory6.org/listing/stroke-treatment-in-kerala-helping-patients-return-to-daily-activities-727713"
+    },
+    {
+     "name": "Stroke Treatment in Kerala: The Role of Physiotherapy in Reh",
+     "url": "https://aweblist.org/listing/stroke-treatment-in-kerala-the-role-of-physiotherapy-in-rehabilitation-980217"
+    }
+   ]
+  },
+  {
+   "term": "approved life coach",
+   "count": 2,
+   "sources": 2,
+   "ratio": 118.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Approved Life Coach",
+     "url": "https://azn8.com/listing/approved-life-coach"
+    },
+    {
+     "name": "Approved Life Coach Affordable client & practice workspace f",
+     "url": "https://thehackstack.com/s/approvedlifecoach"
+    }
+   ]
+  },
+  {
+   "term": "available hair styling",
+   "count": 2,
+   "sources": 2,
+   "ratio": 118.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Shop Hair Dryers Online at Cartrite Zambia",
+     "url": "https://huludirectory.com/listing/shop-hair-dryers-online-at-cartrite-zambia-2264779"
+    },
+    {
+     "name": "Where to Buy Hair Dryers in Zambia Online",
+     "url": "https://directory6.org/listing/where-to-buy-hair-dryers-in-zambia-online-727702"
+    }
+   ]
+  },
+  {
+   "term": "fleet insurance guidance",
+   "count": 2,
+   "sources": 2,
+   "ratio": 118.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Fleet Insurance Company | Kabra Logitech",
+     "url": "https://huludirectory.com/listing/fleet-insurance-company-kabra-logitech-2264817"
+    },
+    {
+     "name": "kabralogitech.in/services/fleet-cargo-insurance",
+     "url": "https://directory6.org/listing/kabralogitechinservicesfleet-cargo-insurance-727710"
+    }
+   ]
+  },
+  {
+   "term": "intelligence api hub",
+   "count": 2,
+   "sources": 2,
+   "ratio": 118.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "RungLab Developer Intelligence API Hub — 14 Zero-Proxy Secur",
+     "url": "https://nothumansearch.ai/site/hub.runglab.dev"
+    },
+    {
+     "name": "Runglab Developer Intelligence Api Hub",
+     "url": "https://llmslist.com/sites/runglab-developer-intelligence-api-hub"
+    }
+   ]
+  },
+  {
+   "term": "pendant sans produit",
+   "count": 2,
+   "sources": 2,
+   "ratio": 118.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Binglytics",
+     "url": "https://a2place.com/listing/binglytics-719574"
+    },
+    {
+     "name": "Family Boost",
+     "url": "https://aweblist.org/listing/family-boost-980192"
+    }
+   ]
+  },
+  {
+   "term": "programme d'entra nement",
+   "count": 2,
+   "sources": 2,
+   "ratio": 118.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Planet Gym",
+     "url": "https://a2place.com/listing/planet-gym-719602"
+    },
+    {
+     "name": "Wod Sport",
+     "url": "https://a2place.com/listing/wod-sport-719577"
+    }
+   ]
+  },
+  {
+   "term": "runglab devtool mcp",
+   "count": 2,
+   "sources": 2,
+   "ratio": 118.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "RungLab DevTools MCP — Zero-Key Streamable HTTP MCP — score ",
+     "url": "https://nothumansearch.ai/site/mcp-server.runglab.dev"
+    },
+    {
+     "name": "Runglab Devtools Mcp",
+     "url": "https://llmslist.com/sites/runglab-devtools-mcp"
+    }
+   ]
+  },
+  {
+   "term": "ureteric stone treatment",
+   "count": 2,
+   "sources": 2,
+   "ratio": 118.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Ureter Stone Treatment in Pune – Expert Urologist Dr. Rakshi",
+     "url": "https://directory6.org/listing/ureter-stone-treatment-in-pune-–-expert-urologist-dr-rakshit-ahuja-727707"
+    },
+    {
+     "name": "Ureteric Stone Treatment in Pune | Dr. Rakshit Ahuja",
+     "url": "https://aweblist.org/listing/ureteric-stone-treatment-in-pune-dr-rakshit-ahuja-980210"
+    }
+   ]
+  }
+ ],
+ "clusters": [
+  {
+   "term": "ind pendant sans",
+   "size": 7,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Binglytics",
+     "url": "https://a2place.com/listing/binglytics-719574"
+    },
+    {
+     "name": "Couvert De Table",
+     "url": "https://a2place.com/listing/couvert-de-table-719607"
+    },
+    {
+     "name": "Family Boost",
+     "url": "https://aweblist.org/listing/family-boost-980192"
+    },
+    {
+     "name": "Générateur Vidéo IA",
+     "url": "https://a2place.com/listing/generateur-video-ia-719573"
+    }
+   ]
+  },
+  {
+   "term": "family researching stroke",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Stroke Treatment in Kerala: Family and Caregiver Involvement",
+     "url": "https://huludirectory.com/listing/stroke-treatment-in-kerala-family-and-caregiver-involvement-in-recovery-2264823"
+    },
+    {
+     "name": "Stroke Treatment in Kerala: Helping Patients Return to Daily",
+     "url": "https://directory6.org/listing/stroke-treatment-in-kerala-helping-patients-return-to-daily-activities-727713"
+    },
+    {
+     "name": "Stroke Treatment in Kerala: The Role of Physiotherapy in Reh",
+     "url": "https://aweblist.org/listing/stroke-treatment-in-kerala-the-role-of-physiotherapy-in-rehabilitation-980217"
+    }
+   ]
+  },
+  {
+   "term": "hair styling appliance",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Hair Dryer Price in Zambia | Cartrite",
+     "url": "https://exampledir.com/listing/hair-dryer-price-in-zambia-cartrite-316775"
+    },
+    {
+     "name": "Shop Hair Dryers Online at Cartrite Zambia",
+     "url": "https://huludirectory.com/listing/shop-hair-dryers-online-at-cartrite-zambia-2264779"
+    },
+    {
+     "name": "Where to Buy Hair Dryers in Zambia Online",
+     "url": "https://directory6.org/listing/where-to-buy-hair-dryers-in-zambia-online-727702"
+    }
+   ]
+  },
+  {
+   "term": "kerala lottery",
+   "size": 5,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Kerala lottery check online",
+     "url": "https://aweblist.org/listing/kerala-lottery-check-online-980206"
+    },
+    {
+     "name": "Kerala lottery head office number",
+     "url": "https://aweblist.org/listing/kerala-lottery-head-office-number-980209"
+    },
+    {
+     "name": "Kerala lottery result today",
+     "url": "https://aweblist.org/listing/kerala-lottery-result-today-980203"
+    },
+    {
+     "name": "Kerala lottery today result",
+     "url": "https://aweblist.org/listing/kerala-lottery-today-result-980207"
+    }
+   ]
+  },
+  {
+   "term": "magazine ditorial ind",
+   "size": 5,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Comparatif Imprimantes",
+     "url": "https://a2place.com/listing/comparatif-imprimantes-719572"
+    },
+    {
+     "name": "Générateur Vidéo IA",
+     "url": "https://a2place.com/listing/generateur-video-ia-719573"
+    },
+    {
+     "name": "Laparolefaitlhomme",
+     "url": "https://exampledir.com/listing/laparolefaitlhomme-316770"
+    },
+    {
+     "name": "Lpfh",
+     "url": "https://a2place.com/listing/lpfh-719597"
+    }
+   ]
+  },
+  {
+   "term": "vend aucun",
+   "size": 8,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Agenceweb Experte",
+     "url": "https://exampledir.com/listing/agenceweb-experte-316787"
+    },
+    {
+     "name": "Autobodyshop",
+     "url": "https://exampledir.com/listing/autobodyshop-316792"
+    },
+    {
+     "name": "BraceletHomme.net",
+     "url": "https://a2place.com/listing/bracelethommenet-719601"
+    },
+    {
+     "name": "Comparatif Imprimantes",
+     "url": "https://a2place.com/listing/comparatif-imprimantes-719572"
+    }
+   ]
+  },
+  {
+   "term": "vendorready sbom",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "RungLab Studio — Official MCP Server, Developer Audit & API ",
+     "url": "https://nothumansearch.ai/site/runglab.dev"
+    },
+    {
+     "name": "Vendorready Sbom By Runglab",
+     "url": "https://llmslist.com/sites/vendorready-sbom-by-runglab"
+    },
+    {
+     "name": "VendorReady SBOM by RungLab — SOC 2 & Enterprise Procurement",
+     "url": "https://nothumansearch.ai/site/sbom.runglab.dev"
+    }
+   ]
+  },
+  {
+   "term": "dia ind pendant",
+   "size": 9,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Autobodyshop",
+     "url": "https://exampledir.com/listing/autobodyshop-316792"
+    },
+    {
+     "name": "Becovers",
+     "url": "https://a2place.com/listing/becovers-719583"
+    },
+    {
+     "name": "Binglytics",
+     "url": "https://a2place.com/listing/binglytics-719574"
+    },
+    {
+     "name": "Boutique Connectique",
+     "url": "https://a2place.com/listing/boutique-connectique-719563"
+    }
+   ]
+  }
+ ],
+ "signals": [
+  "小词「dia ditorial ind」今日 12 个产品/3 个目录：Meilleur Architecte、Citation LLM",
+  "小词「ind pendant qui」今日 11 个产品/2 个目录：Industrie Environnement、Rénovation maison Bordeaux",
+  "小词「ind pendant sans」今日 7 个产品/3 个目录：Meilleur Architecte、Générateur Vidéo IA",
+  "同日小簇「ind pendant sans」7 个相似产品：Binglytics、Couvert De Table、Family Boost",
+  "同日小簇「family researching stroke」3 个相似产品：Stroke Treatment in Kerala: Family and Caregiver Involvement、Stroke Treatment in Kerala: Helping Patients Return to Daily、Stroke Treatment in Kerala: The Role of Physiotherapy in Reh",
+  "跨目录同时出现：carvideoai.com（4 个目录）",
+  "跨目录同时出现：outlierduel.com（4 个目录）"
+ ],
+ "repo": "https://github.com/i3u8/launch-directory-radar",
+ "report_url": "https://github.com/i3u8/launch-directory-radar/blob/main/reports/2026-11-30.md",
+ "niche_groups": "- AI视频与图像工具：dia ditorial ind、ind pendant sans、magazine ditorial ind、pendant sans boutique —— 提供AI视频生成、透明背景处理等创意内容制作服务\n- 医疗康复与护理：family researching stroke、researching stroke treatment —— 聚焦中风治疗、家庭护理及患者回归日常生活的解决方案\n- 生活教练与教育平台：affordable client practice、approved life coach、independent custom courseware —— 提供生活教练工作空间及定制化课程学习管理系统\n- 车辆与商业保险：commercial vehicle fleet、fleet insurance guidance、customer seeking dependable —— 针对商业车队提供保险服务及可靠供应商/承包商推荐\n- 开发者API与社交自动化：developer intelligence api、intelligence api hub、find relevant linkedin —— 提供开发者智能API接口及LinkedIn/X平台AI评论生成工具\n- 本地生活与消费服务：ind pendant qui、kerala lottery、hair styling appliance、available hair styling、photo background transparent —— 涵盖房屋翻新、彩票查询、美发产品购买及本地生活服务"
+}
