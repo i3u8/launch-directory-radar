@@ -7,36 +7,36 @@
 ## 最新结果 Latest
 
 <!-- LATEST:START -->
-**2026-11-30** · 新增 1304 · 监控 197 个目录（今日成功 175）
+**2026-12-01** · 新增 1712 · 监控 197 个目录（今日成功 178）
 
 聚焦小词 Top 15:
 
-- `dia ditorial ind` ×12（3 目录）：Meilleur Architecte；Citation LLM
-- `ind pendant qui` ×11（2 目录）：Industrie Environnement；Rénovation maison Bordeaux
-- `ind pendant sans` ×7（3 目录）：Meilleur Architecte；Générateur Vidéo IA
-- `family researching stroke` ×3（3 目录） 🆕：Stroke Treatment in Kerala: Family and Caregiver Involvement；Stroke Treatment in Kerala: Helping Patients Return to Daily
-- `hair styling appliance` ×3（3 目录） 🆕：Hair Dryer Price in Zambia | Cartrite；Shop Hair Dryers Online at Cartrite Zambia
-- `kerala lottery` ×5（2 目录） 🆕：Kerala lottery check online；Kerala lottery head office number
-- `magazine ditorial ind` ×5（2 目录）：Rénovation maison Bordeaux；Laparolefaitlhomme
-- `multi chain dex` ×2（2 目录） 🆕：0FEE — 0% Platform Fee Multi-Chain DEX；0FEE
-- `photo background transparent` ×2（2 目录） 🆕：ClearRemover；Transparent Background Maker – Free, No Watermark | KillBG —
-- `affordable client practice` ×2（2 目录） 🆕：Approved Life Coach；Approved Life Coach Affordable client & practice workspace f
-- `commercial vehicle fleet` ×2（2 目录） 🆕：Fleet Insurance Company | Kabra Logitech；kabralogitech.in/services/fleet-cargo-insurance
-- `customer seeking dependable` ×2（2 目录） 🆕：Fabric Suppliers In India | Aadiveer Fab India LLP；Reliable Roofing Contractors | O’Neill’s Roofing Ltd
-- `developer intelligence api` ×2（2 目录） 🆕：RungLab Developer Intelligence API Hub — 14 Zero-Proxy Secur；Runglab Developer Intelligence Api Hub
-- `find relevant linkedin` ×2（2 目录） 🆕：Commentify；Commentify - AI comments on LinkedIn and X in your voice
-- `independent custom courseware` ×2（2 目录） 🆕：Cyberwisdom；UpLearn LMS 7.0
+- `baidu pan quark` ×4（2 目录） 🆕：Lepanso Netdisk Search Engine；Lepanso - Chinese Netdisk Search Engine
+- `labor law poster` ×4（4 目录） 🆕：Digital Labor Law Posters for Remote Work | Best Labor Law P；Online Labor Law Posters for Businesses | Best Labor Law Pos
+- `friend fill` ×4（6 目录） 🆕：Advent With Friends website；Advent With Friends
+- `digital advent calendar` ×2（3 目录） 🆕：Online Advent Calendar；Friends Advent Calendar
+- `download png jpg` ×2（2 目录） 🆕：Polaroid Maker；CutoutPic
+- `friend advent calendar` ×2（4 目录） 🆕：Advent With Friends；Friends Advent Calendar
+- `seedance kling veo` ×2（2 目录） 🆕：EveryGen AI；Seedance AI Video Generator
+- `seven deadly sins` ×5（4 目录）：Quiz Lantern: Score yourself on each of the seven deadly sin；Sins & Virtues
+- `30s uncut 1080p` ×2（2 目录） 🆕：Wan 4.0 AI Video Generator — 30s Uncut 1080p Video & Sound —；WAN 4.0 AI Studio
+- `3d skin render` ×2（2 目录） 🆕：MCRender；MCRender Minecraft thumbnails and 3D skin renders in the bro
+- `ai front desk` ×2（2 目录） 🆕：Fufu；Growtality Restaurant Revenue Growth Platform Restaurant Ai 
+- `air cooled servo` ×2（2 目录） 🆕：Industrial Air Cooled Servo Voltage Stabilizer for Efficient；Industrial Air Cooled Servo Voltage Stabilizer for Reliable 
+- `billion insight venture` ×2（2 目录） 🆕：Billion Insights Ventures；Billion Insights Ventures Apis And Mcp Tools
+- `bracelet bangle pendant` ×2（2 目录） 🆕：Jewelry Store in New Jersey, USA | Diamond Jewelry - Maaya f；Jewelry Store in New Jersey, USA | Maaya fine Jewels
+- `chinese netdisk source` ×2（2 目录） 🆕：Aduopan - Search 12 Chinese Netdisk Sources；Lepanso - Search 12 Chinese Netdisk Sources
 
 微赛道归纳:
 
-- AI视频与图像工具：dia ditorial ind、ind pendant sans、magazine ditorial ind、pendant sans boutique —— 提供AI视频生成、透明背景处理等创意内容制作服务
-- 医疗康复与护理：family researching stroke、researching stroke treatment —— 聚焦中风治疗、家庭护理及患者回归日常生活的解决方案
-- 生活教练与教育平台：affordable client practice、approved life coach、independent custom courseware —— 提供生活教练工作空间及定制化课程学习管理系统
-- 车辆与商业保险：commercial vehicle fleet、fleet insurance guidance、customer seeking dependable —— 针对商业车队提供保险服务及可靠供应商/承包商推荐
-- 开发者API与社交自动化：developer intelligence api、intelligence api hub、find relevant linkedin —— 提供开发者智能API接口及LinkedIn/X平台AI评论生成工具
-- 本地生活与消费服务：ind pendant qui、kerala lottery、hair styling appliance、available hair styling、photo background transparent —— 涵盖房屋翻新、彩票查询、美发产品购买及本地生活服务
+- 网盘资源聚合搜索：baidu pan quark、chinese netdisk source、chinese netdisk search —— 提供百度、夸克等国内网盘资源的跨平台聚合检索服务
+- AI视频生成工具：seedance kling veo、30s uncut 1080p —— 基于Seedance、Kling等模型生成30秒未裁剪1080p高清AI视频
+- 数字节日互动日历：digital advent calendar、friend fill、friend advent calendar —— 提供在线数字倒数日历及好友间互动的节日活动平台
+- 数字合规与办公辅助：labor law poster、digital labor law、mac excel shortcut、cursive handwriting worksheet —— 提供数字版劳动法海报、Mac Excel快捷键指南及手写练习工作表
+- 工业伺服稳压设备：air cooled servo、cooled servo voltage —— 提供用于工业伺服系统的空气冷却电压稳定器
+- 3D皮肤渲染与Minecraft素材：3d skin render —— 提供Minecraft皮肤3D渲染及缩略图生成服务
 
-完整报告: [reports/2026-11-30.md](reports/2026-11-30.md)
+完整报告: [reports/2026-12-01.md](reports/2026-12-01.md)
 <!-- LATEST:END -->
 
 ## 筛查概况 Screening summary

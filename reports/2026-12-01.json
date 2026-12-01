@@ -1,0 +1,690 @@
+{
+ "date": "2026-12-01",
+ "sources_total": 478,
+ "sources_enabled": 197,
+ "sources_ok": 178,
+ "sources_failed": 19,
+ "failed_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "hyzenpro-com",
+  "madewithstack-com",
+  "promoteindex-com",
+  "foundr-ai",
+  "verzeichnis4you-de",
+  "aiagentautomation-site",
+  "aiimagetools-io",
+  "apprater-net",
+  "discoverly-tech",
+  "dowseai-com",
+  "justbuildapps-com",
+  "listai-cc",
+  "nextweekai-com",
+  "phototoolfinder-com",
+  "trillionagent-com",
+  "webinhalt-de"
+ ],
+ "flagged_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "hyzenpro-com",
+  "madewithstack-com",
+  "promoteindex-com",
+  "foundr-ai",
+  "verzeichnis4you-de",
+  "aiagentautomation-site",
+  "apprater-net",
+  "discoverly-tech",
+  "dowseai-com",
+  "listai-cc",
+  "nextweekai-com",
+  "phototoolfinder-com",
+  "trillionagent-com",
+  "webinhalt-de"
+ ],
+ "new_today": 1712,
+ "new_today_unique": 1574,
+ "ai_share_today": 0.3,
+ "ai_share_30d": 0.25,
+ "niche_terms": [
+  {
+   "term": "baidu pan quark",
+   "count": 4,
+   "sources": 2,
+   "ratio": 181.1,
+   "new": true,
+   "examples": [
+    {
+     "name": "Lepanso Netdisk Search Engine",
+     "url": "https://directory6.org/listing/lepanso-netdisk-search-engine-728098"
+    },
+    {
+     "name": "Lepanso - Chinese Netdisk Search Engine",
+     "url": "https://a2place.com/listing/lepanso--chinese-netdisk-search-engine-719631"
+    },
+    {
+     "name": "Lepanso - Search 12 Chinese Netdisk Sources",
+     "url": "https://a2place.com/listing/lepanso--search-12-chinese-netdisk-sources-719658"
+    }
+   ]
+  },
+  {
+   "term": "labor law poster",
+   "count": 4,
+   "sources": 4,
+   "ratio": 181.1,
+   "new": true,
+   "examples": [
+    {
+     "name": "Digital Labor Law Posters for Remote Work | Best Labor Law P",
+     "url": "https://exampledir.com/listing/digital-labor-law-posters-for-remote-work-best-labor-law-posters-316938"
+    },
+    {
+     "name": "Online Labor Law Posters for Businesses | Best Labor Law Pos",
+     "url": "https://directory6.org/listing/online-labor-law-posters-for-businesses-best-labor-law-posters-728099"
+    },
+    {
+     "name": "Online Labor Law Posters for Remote & Hybrid Workplaces",
+     "url": "https://aweblist.org/listing/online-labor-law-posters-for-remote-and-hybrid-workplaces-980619"
+    }
+   ]
+  },
+  {
+   "term": "friend fill",
+   "count": 4,
+   "sources": 6,
+   "ratio": 181.1,
+   "new": true,
+   "examples": [
+    {
+     "name": "Advent With Friends website",
+     "url": "https://zearches.com/site/entertainment-media/adventwithfriends-online-7cd571f3ba"
+    },
+    {
+     "name": "Advent With Friends",
+     "url": "https://postlaunchkit.com/directory/advent-with-friends"
+    },
+    {
+     "name": "Fill My Bingo",
+     "url": "https://fillmybingo.com/"
+    }
+   ]
+  },
+  {
+   "term": "digital advent calendar",
+   "count": 2,
+   "sources": 3,
+   "ratio": 90.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "Online Advent Calendar",
+     "url": "https://postlaunchkit.com/directory/online-advent-calendar"
+    },
+    {
+     "name": "Friends Advent Calendar",
+     "url": "https://friendsadventcalendar.org/"
+    }
+   ]
+  },
+  {
+   "term": "download png jpg",
+   "count": 2,
+   "sources": 2,
+   "ratio": 90.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "Polaroid Maker",
+     "url": "https://10015.io/tools/polaroid-maker"
+    },
+    {
+     "name": "CutoutPic",
+     "url": "https://postlaunchkit.com/directory/cutoutpic"
+    }
+   ]
+  },
+  {
+   "term": "friend advent calendar",
+   "count": 2,
+   "sources": 4,
+   "ratio": 90.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "Advent With Friends",
+     "url": "https://adventwithfriends.site/"
+    },
+    {
+     "name": "Friends Advent Calendar",
+     "url": "https://postlaunchkit.com/directory/friends-advent-calendar"
+    }
+   ]
+  },
+  {
+   "term": "seedance kling veo",
+   "count": 2,
+   "sources": 2,
+   "ratio": 90.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "EveryGen AI",
+     "url": "https://gateofai.com/community-tools/everygen-ai"
+    },
+    {
+     "name": "Seedance AI Video Generator",
+     "url": "https://whatareyoubuilding.ai/product/i8dS89c3mVIBqjsl3fTC"
+    }
+   ]
+  },
+  {
+   "term": "seven deadly sins",
+   "count": 5,
+   "sources": 4,
+   "ratio": 20.6,
+   "new": false,
+   "examples": [
+    {
+     "name": "Quiz Lantern: Score yourself on each of the seven deadly sin",
+     "url": "https://saasolution.io/tool/quiz-lantern"
+    },
+    {
+     "name": "Sins & Virtues",
+     "url": "https://postlaunchkit.com/directory/sins-virtues"
+    },
+    {
+     "name": "Your Deadly Sins",
+     "url": "https://zearches.com/site/entertainment-media/yourdeadlysins-com-27cca2f08a"
+    }
+   ]
+  },
+  {
+   "term": "30s uncut 1080p",
+   "count": 2,
+   "sources": 2,
+   "ratio": 90.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "Wan 4.0 AI Video Generator — 30s Uncut 1080p Video & Sound —",
+     "url": "https://nothumansearch.ai/site/wan40.org"
+    },
+    {
+     "name": "WAN 4.0 AI Studio",
+     "url": "https://wan40.org/"
+    }
+   ]
+  },
+  {
+   "term": "3d skin render",
+   "count": 2,
+   "sources": 2,
+   "ratio": 90.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "MCRender",
+     "url": "https://zearches.com/site/entertainment-media/mcrender-net-915130af81"
+    },
+    {
+     "name": "MCRender Minecraft thumbnails and 3D skin renders in the bro",
+     "url": "https://thehackstack.com/s/mcrender"
+    }
+   ]
+  },
+  {
+   "term": "ai front desk",
+   "count": 2,
+   "sources": 2,
+   "ratio": 90.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "Fufu",
+     "url": "https://gateofai.com/community-tools/fufu"
+    },
+    {
+     "name": "Growtality Restaurant Revenue Growth Platform Restaurant Ai ",
+     "url": "https://yo.directory/tool/growtality-restaurant-revenue-growth-platform-restaurant-ai-front-desk"
+    }
+   ]
+  },
+  {
+   "term": "air cooled servo",
+   "count": 2,
+   "sources": 2,
+   "ratio": 90.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "Industrial Air Cooled Servo Voltage Stabilizer for Efficient",
+     "url": "https://aweblist.org/listing/industrial-air-cooled-servo-voltage-stabilizer-for-efficient-industrial-power-regulation-980596"
+    },
+    {
+     "name": "Industrial Air Cooled Servo Voltage Stabilizer for Reliable ",
+     "url": "https://directory6.org/listing/industrial-air-cooled-servo-voltage-stabilizer-for-reliable-power-management-in-industries-728076"
+    }
+   ]
+  },
+  {
+   "term": "billion insight venture",
+   "count": 2,
+   "sources": 2,
+   "ratio": 90.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "Billion Insights Ventures",
+     "url": "https://billioninsightsventures.com/"
+    },
+    {
+     "name": "Billion Insights Ventures Apis And Mcp Tools",
+     "url": "https://agents-launch.lovable.app/agents/billion-insights-ventures-apis-and-mcp-tools"
+    }
+   ]
+  },
+  {
+   "term": "bracelet bangle pendant",
+   "count": 2,
+   "sources": 2,
+   "ratio": 90.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "Jewelry Store in New Jersey, USA | Diamond Jewelry - Maaya f",
+     "url": "https://directory6.org/listing/jewelry-store-in-new-jersey-usa-diamond-jewelry--maaya-fine-jewels-728075"
+    },
+    {
+     "name": "Jewelry Store in New Jersey, USA | Maaya fine Jewels",
+     "url": "https://huludirectory.com/listing/jewelry-store-in-new-jersey-usa-maaya-fine-jewels-2265017"
+    }
+   ]
+  },
+  {
+   "term": "chinese netdisk source",
+   "count": 2,
+   "sources": 2,
+   "ratio": 90.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "Aduopan - Search 12 Chinese Netdisk Sources",
+     "url": "https://directory6.org/listing/aduopan--search-12-chinese-netdisk-sources-728065"
+    },
+    {
+     "name": "Lepanso - Search 12 Chinese Netdisk Sources",
+     "url": "https://a2place.com/listing/lepanso--search-12-chinese-netdisk-sources-719658"
+    }
+   ]
+  }
+ ],
+ "new_terms": [
+  {
+   "term": "chinese netdisk search",
+   "count": 4,
+   "sources": 2,
+   "ratio": 181.1,
+   "new": true,
+   "examples": [
+    {
+     "name": "Lepanso Netdisk Search Engine",
+     "url": "https://directory6.org/listing/lepanso-netdisk-search-engine-728098"
+    },
+    {
+     "name": "Lepanso - Chinese Netdisk Search Engine",
+     "url": "https://a2place.com/listing/lepanso--chinese-netdisk-search-engine-719631"
+    },
+    {
+     "name": "Lepanso - Search 12 Chinese Netdisk Sources",
+     "url": "https://a2place.com/listing/lepanso--search-12-chinese-netdisk-sources-719658"
+    }
+   ]
+  },
+  {
+   "term": "digital labor law",
+   "count": 3,
+   "sources": 3,
+   "ratio": 135.8,
+   "new": true,
+   "examples": [
+    {
+     "name": "Digital Labor Law Posters for Remote Work | Best Labor Law P",
+     "url": "https://exampledir.com/listing/digital-labor-law-posters-for-remote-work-best-labor-law-posters-316938"
+    },
+    {
+     "name": "Online Labor Law Posters for Businesses | Best Labor Law Pos",
+     "url": "https://directory6.org/listing/online-labor-law-posters-for-businesses-best-labor-law-posters-728099"
+    },
+    {
+     "name": "State & Federal Digital Labor Law Posters | Best Labor Law P",
+     "url": "https://huludirectory.com/listing/state-and-federal-digital-labor-law-posters-best-labor-law-posters-2265023"
+    }
+   ]
+  },
+  {
+   "term": "cooled servo voltage",
+   "count": 2,
+   "sources": 2,
+   "ratio": 90.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "Industrial Air Cooled Servo Voltage Stabilizer for Efficient",
+     "url": "https://aweblist.org/listing/industrial-air-cooled-servo-voltage-stabilizer-for-efficient-industrial-power-regulation-980596"
+    },
+    {
+     "name": "Industrial Air Cooled Servo Voltage Stabilizer for Reliable ",
+     "url": "https://directory6.org/listing/industrial-air-cooled-servo-voltage-stabilizer-for-reliable-power-management-in-industries-728076"
+    }
+   ]
+  },
+  {
+   "term": "cursive handwriting worksheet",
+   "count": 2,
+   "sources": 2,
+   "ratio": 90.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "CursivePDF",
+     "url": "https://cursivepdf.com/"
+    },
+    {
+     "name": "CursivePDF Free printable cursive handwriting worksheets 💬 0",
+     "url": "https://thehackstack.com/s/cursivepdf"
+    }
+   ]
+  },
+  {
+   "term": "diamond necklace earring",
+   "count": 2,
+   "sources": 2,
+   "ratio": 90.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "Jewelry Store in New Jersey, USA | Diamond Jewelry - Maaya f",
+     "url": "https://directory6.org/listing/jewelry-store-in-new-jersey-usa-diamond-jewelry--maaya-fine-jewels-728075"
+    },
+    {
+     "name": "Jewelry Store in New Jersey, USA | Maaya fine Jewels",
+     "url": "https://huludirectory.com/listing/jewelry-store-in-new-jersey-usa-maaya-fine-jewels-2265017"
+    }
+   ]
+  },
+  {
+   "term": "mac excel shortcut",
+   "count": 2,
+   "sources": 2,
+   "ratio": 90.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "Mac Excel Shortcuts",
+     "url": "https://whatareyoubuilding.ai/product/QBsMWUZVcR3V2sNmScPV"
+    },
+    {
+     "name": "Mac Excel Shortcuts Windows Excel shortcuts on your Mac, no ",
+     "url": "https://thehackstack.com/s/maccove"
+    }
+   ]
+  },
+  {
+   "term": "mep contractor dubai",
+   "count": 2,
+   "sources": 2,
+   "ratio": 90.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "MEP Contractor Dubai for Renovation and Building Upgrades",
+     "url": "https://exampledir.com/listing/mep-contractor-dubai-for-renovation-and-building-upgrades-316903"
+    },
+    {
+     "name": "MEP Contractor Dubai for Property Developers",
+     "url": "https://a2place.com/listing/mep-contractor-dubai-for-property-developers-719638"
+    }
+   ]
+  },
+  {
+   "term": "photo video gifs",
+   "count": 2,
+   "sources": 2,
+   "ratio": 90.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "FaceSwapAI - Free Online AI Face Swap for Photos, Videos & G",
+     "url": "https://a2place.com/listing/faceswapai--free-online-ai-face-swap-for-photos-videos-and-gifs-719648"
+    },
+    {
+     "name": "FaceSwapAI - AI Face Swap for Photos, Videos & GIFs",
+     "url": "https://exampledir.com/listing/faceswapai--ai-face-swap-for-photos-videos-and-gifs-316921"
+    }
+   ]
+  },
+  {
+   "term": "second 1080p video",
+   "count": 2,
+   "sources": 2,
+   "ratio": 90.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "MAGI-2",
+     "url": "https://magi-2-ai.net/"
+    },
+    {
+     "name": "Magi2",
+     "url": "https://tooltrove.net/magi2"
+    }
+   ]
+  },
+  {
+   "term": "style graphing calculator",
+   "count": 2,
+   "sources": 5,
+   "ratio": 90.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "TI-84 Calculator Online",
+     "url": "https://exampledir.com/listing/ti-84-calculator-online-316934"
+    },
+    {
+     "name": "TI-84 Calculator Online Free TI-84 style graphing calculator",
+     "url": "https://thehackstack.com/s/ti84calculator"
+    }
+   ]
+  }
+ ],
+ "clusters": [
+  {
+   "term": "baidu pan quark",
+   "size": 4,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Lepanso - Chinese Netdisk Search Engine",
+     "url": "https://a2place.com/listing/lepanso--chinese-netdisk-search-engine-719631"
+    },
+    {
+     "name": "Lepanso Netdisk Search Engine",
+     "url": "https://a2place.com/listing/lepanso-netdisk-search-engine-719657"
+    },
+    {
+     "name": "Lepanso Netdisk Search Engine 2",
+     "url": "https://a2place.com/listing/lepanso-netdisk-search-engine-2-719659"
+    },
+    {
+     "name": "Lepanso - Search 12 Chinese Netdisk Sources",
+     "url": "https://a2place.com/listing/lepanso--search-12-chinese-netdisk-sources-719658"
+    }
+   ]
+  },
+  {
+   "term": "labor law poster",
+   "size": 4,
+   "sources": 4,
+   "examples": [
+    {
+     "name": "Digital Labor Law Posters for Remote Work | Best Labor Law P",
+     "url": "https://exampledir.com/listing/digital-labor-law-posters-for-remote-work-best-labor-law-posters-316938"
+    },
+    {
+     "name": "Online Labor Law Posters for Businesses | Best Labor Law Pos",
+     "url": "https://directory6.org/listing/online-labor-law-posters-for-businesses-best-labor-law-posters-728099"
+    },
+    {
+     "name": "Online Labor Law Posters for Remote & Hybrid Workplaces",
+     "url": "https://aweblist.org/listing/online-labor-law-posters-for-remote-and-hybrid-workplaces-980619"
+    },
+    {
+     "name": "State & Federal Digital Labor Law Posters | Best Labor Law P",
+     "url": "https://huludirectory.com/listing/state-and-federal-digital-labor-law-posters-best-labor-law-posters-2265023"
+    }
+   ]
+  },
+  {
+   "term": "friend fill",
+   "size": 4,
+   "sources": 6,
+   "examples": [
+    {
+     "name": "Advent With Friends",
+     "url": "https://adventfriends.org/"
+    },
+    {
+     "name": "Advent With Friends The advent calendar your friends fill, o",
+     "url": "https://thehackstack.com/s/adventwithfriends"
+    },
+    {
+     "name": "Advent With Friends website",
+     "url": "https://zearches.com/site/entertainment-media/adventwithfriends-online-7cd571f3ba"
+    },
+    {
+     "name": "Fill My Bingo",
+     "url": "https://fillmybingo.com/"
+    }
+   ]
+  },
+  {
+   "term": "seven deadly sins",
+   "size": 5,
+   "sources": 4,
+   "examples": [
+    {
+     "name": "Quiz Lantern: Score yourself on each of the seven deadly sin",
+     "url": "https://saasolution.io/tool/quiz-lantern"
+    },
+    {
+     "name": "Seven Deadly Sins Origin Player Guide",
+     "url": "https://7sinsorigin.com/"
+    },
+    {
+     "name": "Seven Deadly Sins Test",
+     "url": "https://seven-deadly-sins-test.org/"
+    },
+    {
+     "name": "Sins & Virtues",
+     "url": "https://postlaunchkit.com/directory/sins-virtues"
+    }
+   ]
+  },
+  {
+   "term": "breath testing",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "FoodMarble",
+     "url": "https://foodmarble.com/"
+    },
+    {
+     "name": "FoodMarble raises $8.9M to use breath tests and AI to decode",
+     "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome"
+    },
+    {
+     "name": "MedAIRE 2",
+     "url": "https://foodmarble.com/gi"
+    }
+   ]
+  },
+  {
+   "term": "sans offre commerciale",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Agence Web Creative",
+     "url": "https://a2place.com/listing/agence-web-creative-719650"
+    },
+    {
+     "name": "Agenceweb Design",
+     "url": "https://a2place.com/listing/agenceweb-design-719627"
+    },
+    {
+     "name": "Citation LLM",
+     "url": "https://exampledir.com/listing/citation-llm-316907"
+    }
+   ]
+  },
+  {
+   "term": "advent calendar",
+   "size": 5,
+   "sources": 7,
+   "examples": [
+    {
+     "name": "Advent with Friend",
+     "url": "https://adventwithfriend.org/"
+    },
+    {
+     "name": "Advent With Friends",
+     "url": "https://adventfriends.org/"
+    },
+    {
+     "name": "Advent With Friends The advent calendar your friends fill, o",
+     "url": "https://thehackstack.com/s/adventwithfriends"
+    },
+    {
+     "name": "Friends Advent Calendar",
+     "url": "https://friendsadventcalendar.org/"
+    }
+   ]
+  },
+  {
+   "term": "media data api",
+   "size": 3,
+   "sources": 4,
+   "examples": [
+    {
+     "name": "Social Media Data API for Developers & AI Agents — score 45/",
+     "url": "https://nothumansearch.ai/site/socialmediascraper.org"
+    },
+    {
+     "name": "Social Media Scraper",
+     "url": "https://socialmediascraper.org/"
+    },
+    {
+     "name": "Xtikapi",
+     "url": "https://www.clapstorm.com/p/xtikapi"
+    }
+   ]
+  }
+ ],
+ "signals": [
+  "小词「baidu pan quark」今日 4 个产品/2 个目录：Lepanso Netdisk Search Engine、Lepanso - Chinese Netdisk Search Engine",
+  "小词「labor law poster」今日 4 个产品/4 个目录：Digital Labor Law Posters for Remote Work | Best Labor Law P、Online Labor Law Posters for Businesses | Best Labor Law Pos",
+  "小词「friend fill」今日 4 个产品/6 个目录：Advent With Friends website、Advent With Friends",
+  "同日小簇「baidu pan quark」4 个相似产品：Lepanso - Chinese Netdisk Search Engine、Lepanso Netdisk Search Engine、Lepanso Netdisk Search Engine 2",
+  "同日小簇「labor law poster」4 个相似产品：Digital Labor Law Posters for Remote Work | Best Labor Law P、Online Labor Law Posters for Businesses | Best Labor Law Pos、Online Labor Law Posters for Remote & Hybrid Workplaces",
+  "我们的站点上线：wallpapermakerai.com @ canopystack.dev",
+  "跨目录同时出现：deepseek.com（3 个目录）"
+ ],
+ "repo": "https://github.com/i3u8/launch-directory-radar",
+ "report_url": "https://github.com/i3u8/launch-directory-radar/blob/main/reports/2026-12-01.md",
+ "niche_groups": "- 网盘资源聚合搜索：baidu pan quark、chinese netdisk source、chinese netdisk search —— 提供百度、夸克等国内网盘资源的跨平台聚合检索服务\n- AI视频生成工具：seedance kling veo、30s uncut 1080p —— 基于Seedance、Kling等模型生成30秒未裁剪1080p高清AI视频\n- 数字节日互动日历：digital advent calendar、friend fill、friend advent calendar —— 提供在线数字倒数日历及好友间互动的节日活动平台\n- 数字合规与办公辅助：labor law poster、digital labor law、mac excel shortcut、cursive handwriting worksheet —— 提供数字版劳动法海报、Mac Excel快捷键指南及手写练习工作表\n- 工业伺服稳压设备：air cooled servo、cooled servo voltage —— 提供用于工业伺服系统的空气冷却电压稳定器\n- 3D皮肤渲染与Minecraft素材：3d skin render —— 提供Minecraft皮肤3D渲染及缩略图生成服务"
+}
