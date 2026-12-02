@@ -1,0 +1,676 @@
+{
+ "date": "2026-12-02",
+ "sources_total": 478,
+ "sources_enabled": 197,
+ "sources_ok": 180,
+ "sources_failed": 17,
+ "failed_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "hyzenpro-com",
+  "madewithstack-com",
+  "promoteindex-com",
+  "foundr-ai",
+  "verzeichnis4you-de",
+  "aiagentautomation-site",
+  "apprater-net",
+  "discoverly-tech",
+  "dowseai-com",
+  "listai-cc",
+  "nextweekai-com",
+  "phototoolfinder-com",
+  "trillionagent-com",
+  "webinhalt-de"
+ ],
+ "flagged_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "hyzenpro-com",
+  "madewithstack-com",
+  "promoteindex-com",
+  "foundr-ai",
+  "verzeichnis4you-de",
+  "aiagentautomation-site",
+  "apprater-net",
+  "discoverly-tech",
+  "dowseai-com",
+  "listai-cc",
+  "nextweekai-com",
+  "phototoolfinder-com",
+  "trillionagent-com",
+  "webinhalt-de"
+ ],
+ "new_today": 1483,
+ "new_today_unique": 1360,
+ "ai_share_today": 0.28,
+ "ai_share_30d": 0.25,
+ "niche_terms": [
+  {
+   "term": "advent calendar maker",
+   "count": 3,
+   "sources": 5,
+   "ratio": 158.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Advent Calendar For Friends Online",
+     "url": "https://postlaunchkit.com/directory/advent-calendar-for-friends-online"
+    },
+    {
+     "name": "Advent With Friends 2026",
+     "url": "https://adventwithfriends2026.com/"
+    },
+    {
+     "name": "Online Advent Calendar Maker",
+     "url": "https://launchsignal.ai/l/online-advent-calendar-maker"
+    }
+   ]
+  },
+  {
+   "term": "astrocartography chart calculator",
+   "count": 3,
+   "sources": 2,
+   "ratio": 158.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Astrocartography Chart Calculator",
+     "url": "https://whatareyoubuilding.ai/product/1wbMi2lbpcRR8Q7g051x"
+    },
+    {
+     "name": "Astrocartography Chart Calculator Free astrocartography map ",
+     "url": "https://thehackstack.com/s/astrocartographychart-6"
+    },
+    {
+     "name": "Astrocartography Chart Calculator See where your planets ris",
+     "url": "https://thehackstack.com/s/astrocartographychart-3"
+    }
+   ]
+  },
+  {
+   "term": "clean clear property",
+   "count": 3,
+   "sources": 4,
+   "ratio": 158.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Furniture Moving North Charleston SC",
+     "url": "https://aweblist.org/listing/furniture-moving-north-charleston-sc-980948"
+    },
+    {
+     "name": "Moving And Storage Companies North Charleston SC",
+     "url": "https://exampledir.com/listing/moving-and-storage-companies-north-charleston-sc-317086"
+    },
+    {
+     "name": "Moving And Storage Services North Charleston SC",
+     "url": "https://huludirectory.com/listing/moving-and-storage-services-north-charleston-sc-2265229"
+    }
+   ]
+  },
+  {
+   "term": "dermatology clinic rank",
+   "count": 3,
+   "sources": 2,
+   "ratio": 158.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "SEO Services for Dermatologists Downtown Dubai | Socialsect",
+     "url": "https://aweblist.org/listing/seo-services-for-dermatologists-downtown-dubai-socialsect-980924"
+    },
+    {
+     "name": "SEO Services for Dermatologists Dubai Marina | Socialsect",
+     "url": "https://aweblist.org/listing/seo-services-for-dermatologists-dubai-marina-socialsect-980923"
+    },
+    {
+     "name": "SEO Services for Dermatologists Dubai | Dermatology SEO Agen",
+     "url": "https://aweblist.org/listing/seo-services-for-dermatologists-dubai-dermatology-seo-agency-980922"
+    }
+   ]
+  },
+  {
+   "term": "arama motorlar nda",
+   "count": 2,
+   "sources": 2,
+   "ratio": 105.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "Seo Ajansı",
+     "url": "https://exampledir.com/listing/seo-ajansi-317079"
+    },
+    {
+     "name": "Seo Firmaları",
+     "url": "https://huludirectory.com/listing/seo-firmalari-2265211"
+    }
+   ]
+  },
+  {
+   "term": "booking customer reply",
+   "count": 2,
+   "sources": 2,
+   "ratio": 105.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "Kadaleo",
+     "url": "https://huludirectory.com/listing/kadaleo-2265232"
+    },
+    {
+     "name": "Kadaleo - AI platform for local businesses",
+     "url": "https://directory6.org/listing/kadaleo--ai-platform-for-local-businesses-728509"
+    }
+   ]
+  },
+  {
+   "term": "expert market analysis",
+   "count": 2,
+   "sources": 3,
+   "ratio": 105.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "Elite Crypto Signal – Forex, Gold & Cryptocurrency Trading S",
+     "url": "https://aweblist.org/listing/elite-crypto-signal-–-forex-gold-and-cryptocurrency-trading-signals-980909"
+    },
+    {
+     "name": "XAUUSD Signals",
+     "url": "https://directory6.org/listing/xauusd-signals-728481"
+    }
+   ]
+  },
+  {
+   "term": "friendship advent calendar",
+   "count": 2,
+   "sources": 2,
+   "ratio": 105.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "Advent With Friends",
+     "url": "https://adventnotes.app/"
+    },
+    {
+     "name": "Friendship Advent Calendar",
+     "url": "https://friendshipadventcalendar.com/"
+    }
+   ]
+  },
+  {
+   "term": "maco window ios",
+   "count": 2,
+   "sources": 2,
+   "ratio": 105.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "OLVA.ai",
+     "url": "https://gateofai.com/community-tools/olva-ai"
+    },
+    {
+     "name": "use.fo: Talk into any text box on your computer or phone and",
+     "url": "https://saasolution.io/tool/use-fo"
+    }
+   ]
+  },
+  {
+   "term": "age height weight",
+   "count": 2,
+   "sources": 2,
+   "ratio": 105.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "MacroArc",
+     "url": "https://whatareyoubuilding.ai/product/C2MbQ1uaGTNLfdO38pO3"
+    },
+    {
+     "name": "Baseball Bat Size Calculator",
+     "url": "https://10015.io/tools/baseball-bat-size-calculator"
+    }
+   ]
+  },
+  {
+   "term": "ai visibility delivered",
+   "count": 2,
+   "sources": 2,
+   "ratio": 105.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "AEO API",
+     "url": "https://azn8.com/listing/aeo-api"
+    },
+    {
+     "name": "AEO API AI visibility, delivered as an API. 💬 0 Comments",
+     "url": "https://thehackstack.com/s/aeoapi"
+    }
+   ]
+  },
+  {
+   "term": "basketball shot chart",
+   "count": 2,
+   "sources": 2,
+   "ratio": 105.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "Basketball Shot Chart",
+     "url": "https://10015.io/tools/basketball-shot-chart"
+    },
+    {
+     "name": "See what 14 builders are making with Gemini 4 models",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects"
+    }
+   ]
+  },
+  {
+   "term": "calendar invite friend",
+   "count": 2,
+   "sources": 2,
+   "ratio": 105.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "Advent Calendar For Friends Online",
+     "url": "https://postlaunchkit.com/directory/advent-calendar-for-friends-online"
+    },
+    {
+     "name": "Advent With Friends",
+     "url": "https://advent-withfriends.run/"
+    }
+   ]
+  },
+  {
+   "term": "google ranking attract",
+   "count": 2,
+   "sources": 2,
+   "ratio": 105.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "How Can Real Estate SEO Help Property Businesses Get More On",
+     "url": "https://aweblist.org/listing/how-can-real-estate-seo-help-property-businesses-get-more-online-leads-980919"
+    },
+    {
+     "name": "SEO for Restaurants: Effective Strategies to Improve Google ",
+     "url": "https://directory6.org/listing/seo-for-restaurants-effective-strategies-to-improve-google-rankings-728497"
+    }
+   ]
+  },
+  {
+   "term": "graphic design video",
+   "count": 2,
+   "sources": 2,
+   "ratio": 105.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "Flumenx",
+     "url": "https://a2place.com/listing/flumenx-719693"
+    },
+    {
+     "name": "Gendia",
+     "url": "https://aitoolsdirectory.com/tool/gendia"
+    }
+   ]
+  }
+ ],
+ "new_terms": [
+  {
+   "term": "clear property management",
+   "count": 3,
+   "sources": 4,
+   "ratio": 158.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Furniture Moving North Charleston SC",
+     "url": "https://aweblist.org/listing/furniture-moving-north-charleston-sc-980948"
+    },
+    {
+     "name": "Moving And Storage Companies North Charleston SC",
+     "url": "https://exampledir.com/listing/moving-and-storage-companies-north-charleston-sc-317086"
+    },
+    {
+     "name": "Moving And Storage Services North Charleston SC",
+     "url": "https://huludirectory.com/listing/moving-and-storage-services-north-charleston-sc-2265229"
+    }
+   ]
+  },
+  {
+   "term": "customer reply payment",
+   "count": 2,
+   "sources": 2,
+   "ratio": 105.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "Kadaleo",
+     "url": "https://huludirectory.com/listing/kadaleo-2265232"
+    },
+    {
+     "name": "Kadaleo - AI platform for local businesses",
+     "url": "https://directory6.org/listing/kadaleo--ai-platform-for-local-businesses-728509"
+    }
+   ]
+  },
+  {
+   "term": "dermatologist seo dubai",
+   "count": 2,
+   "sources": 2,
+   "ratio": 105.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "SEO Services for Dermatologists Dubai Marina | Socialsect",
+     "url": "https://aweblist.org/listing/seo-services-for-dermatologists-dubai-marina-socialsect-980923"
+    },
+    {
+     "name": "SEO Services for Dermatologists Dubai | Dermatology SEO Agen",
+     "url": "https://aweblist.org/listing/seo-services-for-dermatologists-dubai-dermatology-seo-agency-980922"
+    }
+   ]
+  },
+  {
+   "term": "n11 notice ontario",
+   "count": 2,
+   "sources": 2,
+   "ratio": 105.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "How Does an N11 Notice Work in Ontario for Landlords and Ten",
+     "url": "https://directory6.org/listing/how-does-an-n11-notice-work-in-ontario-for-landlords-and-tenants-728504"
+    },
+    {
+     "name": "N11 Notice Ontario: Understanding the Agreement to End a Ten",
+     "url": "https://aweblist.org/listing/n11-notice-ontario-understanding-the-agreement-to-end-a-tenancy-980937"
+    }
+   ]
+  },
+  {
+   "term": "specialized dermatologist seo",
+   "count": 2,
+   "sources": 2,
+   "ratio": 105.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "SEO Services for Dermatologists Downtown Dubai | Socialsect",
+     "url": "https://aweblist.org/listing/seo-services-for-dermatologists-downtown-dubai-socialsect-980924"
+    },
+    {
+     "name": "SEO Services for Dermatologists Dubai Marina | Socialsect",
+     "url": "https://aweblist.org/listing/seo-services-for-dermatologists-dubai-marina-socialsect-980923"
+    }
+   ]
+  },
+  {
+   "term": "targeted keyword research",
+   "count": 2,
+   "sources": 2,
+   "ratio": 105.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "How Can Real Estate SEO Help Property Businesses Get More On",
+     "url": "https://aweblist.org/listing/how-can-real-estate-seo-help-property-businesses-get-more-online-leads-980919"
+    },
+    {
+     "name": "SEO Services for Dermatologists Downtown Dubai | Socialsect",
+     "url": "https://aweblist.org/listing/seo-services-for-dermatologists-downtown-dubai-socialsect-980924"
+    }
+   ]
+  },
+  {
+   "term": "window broker pro",
+   "count": 2,
+   "sources": 2,
+   "ratio": 105.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "Best Window Quoting Software for Window & Door Companies | W",
+     "url": "https://nothumansearch.ai/site/bestwindowquotingsoftware.windowbroker.ca"
+    },
+    {
+     "name": "Window Broker Pro",
+     "url": "https://bestwindowquotingsoftware.windowbroker.ca/"
+    }
+   ]
+  },
+  {
+   "term": "seo ajan",
+   "count": 3,
+   "sources": 3,
+   "ratio": 158.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Seo Ajansı",
+     "url": "https://exampledir.com/listing/seo-ajansi-317079"
+    },
+    {
+     "name": "Seo Firmaları",
+     "url": "https://huludirectory.com/listing/seo-firmalari-2265211"
+    },
+    {
+     "name": "Kadıköy Web Tasarım",
+     "url": "https://a2place.com/listing/kadikoey-web-tasarim-719709"
+    }
+   ]
+  },
+  {
+   "term": "age height",
+   "count": 3,
+   "sources": 2,
+   "ratio": 158.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "MacroArc",
+     "url": "https://whatareyoubuilding.ai/product/C2MbQ1uaGTNLfdO38pO3"
+    },
+    {
+     "name": "Fastpitch Bat Size Chart",
+     "url": "https://10015.io/tools/fastpitch-bat-size-chart"
+    },
+    {
+     "name": "Baseball Bat Size Calculator",
+     "url": "https://10015.io/tools/baseball-bat-size-calculator"
+    }
+   ]
+  },
+  {
+   "term": "amazon ergo",
+   "count": 3,
+   "sources": 3,
+   "ratio": 158.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Amazon Ergo is a fast, cheap open-weights agent model, but K",
+     "url": "https://aboutamazon.com/amazon-ergo"
+    },
+    {
+     "name": "Ergo AI Model: 1M-Context Coding & Agent Guide | ergo ai — s",
+     "url": "https://nothumansearch.ai/site/ergoaimodel.com"
+    },
+    {
+     "name": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In",
+     "url": "https://interconnects.ai/p/podcast-21-amazons-ergo-open-model"
+    }
+   ]
+  }
+ ],
+ "clusters": [
+  {
+   "term": "advent calendar maker",
+   "size": 3,
+   "sources": 5,
+   "examples": [
+    {
+     "name": "Advent Calendar For Friends Online",
+     "url": "https://adventcalendarforfriendsonline.com/"
+    },
+    {
+     "name": "Advent With Friends 2026",
+     "url": "https://adventwithfriends2026.com/"
+    },
+    {
+     "name": "Online Advent Calendar Maker",
+     "url": "https://launchsignal.ai/l/online-advent-calendar-maker"
+    }
+   ]
+  },
+  {
+   "term": "astrocartography chart calculator",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Astrocartography Chart Calculator",
+     "url": "https://whatareyoubuilding.ai/product/1wbMi2lbpcRR8Q7g051x"
+    },
+    {
+     "name": "Astrocartography Chart Calculator Free astrocartography map ",
+     "url": "https://thehackstack.com/s/astrocartographychart-6"
+    },
+    {
+     "name": "Astrocartography Chart Calculator See where your planets ris",
+     "url": "https://thehackstack.com/s/astrocartographychart-3"
+    }
+   ]
+  },
+  {
+   "term": "clean clear property",
+   "size": 3,
+   "sources": 4,
+   "examples": [
+    {
+     "name": "Furniture Moving North Charleston SC",
+     "url": "https://aweblist.org/listing/furniture-moving-north-charleston-sc-980948"
+    },
+    {
+     "name": "Moving And Storage Companies North Charleston SC",
+     "url": "https://exampledir.com/listing/moving-and-storage-companies-north-charleston-sc-317086"
+    },
+    {
+     "name": "Moving And Storage Services North Charleston SC",
+     "url": "https://huludirectory.com/listing/moving-and-storage-services-north-charleston-sc-2265229"
+    }
+   ]
+  },
+  {
+   "term": "dermatology clinic rank",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "SEO Services for Dermatologists Downtown Dubai | Socialsect",
+     "url": "https://aweblist.org/listing/seo-services-for-dermatologists-downtown-dubai-socialsect-980924"
+    },
+    {
+     "name": "SEO Services for Dermatologists Dubai | Dermatology SEO Agen",
+     "url": "https://aweblist.org/listing/seo-services-for-dermatologists-dubai-dermatology-seo-agency-980922"
+    },
+    {
+     "name": "SEO Services for Dermatologists Dubai Marina | Socialsect",
+     "url": "https://aweblist.org/listing/seo-services-for-dermatologists-dubai-marina-socialsect-980923"
+    }
+   ]
+  },
+  {
+   "term": "booking customer",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Kadaleo",
+     "url": "https://huludirectory.com/listing/kadaleo-2265232"
+    },
+    {
+     "name": "Kadaleo - AI platform for local businesses",
+     "url": "https://directory6.org/listing/kadaleo--ai-platform-for-local-businesses-728509"
+    },
+    {
+     "name": "Self drive car rentals in hyderabad for outstation",
+     "url": "https://exampledir.com/listing/self-drive-car-rentals-in-hyderabad-for-outstation-317040"
+    }
+   ]
+  },
+  {
+   "term": "seo ajan",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Kadıköy Web Tasarım",
+     "url": "https://a2place.com/listing/kadikoey-web-tasarim-719709"
+    },
+    {
+     "name": "Seo Ajansı",
+     "url": "https://exampledir.com/listing/seo-ajansi-317079"
+    },
+    {
+     "name": "Seo Firmaları",
+     "url": "https://aweblist.org/listing/seo-firmalari-980912"
+    }
+   ]
+  },
+  {
+   "term": "age height",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Baseball Bat Size Calculator",
+     "url": "https://10015.io/tools/baseball-bat-size-calculator"
+    },
+    {
+     "name": "Fastpitch Bat Size Chart",
+     "url": "https://10015.io/tools/fastpitch-bat-size-chart"
+    },
+    {
+     "name": "MacroArc",
+     "url": "https://whatareyoubuilding.ai/product/C2MbQ1uaGTNLfdO38pO3"
+    }
+   ]
+  },
+  {
+   "term": "amazon ergo",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Amazon Ergo is a fast, cheap open-weights agent model, but K",
+     "url": "https://aboutamazon.com/amazon-ergo"
+    },
+    {
+     "name": "Ergo AI Model: 1M-Context Coding & Agent Guide | ergo ai — s",
+     "url": "https://nothumansearch.ai/site/ergoaimodel.com"
+    },
+    {
+     "name": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In",
+     "url": "https://interconnects.ai/p/podcast-21-amazons-ergo-open-model"
+    }
+   ]
+  }
+ ],
+ "signals": [
+  "小词「advent calendar maker」今日 3 个产品/5 个目录：Advent Calendar For Friends Online、Advent With Friends 2026",
+  "小词「astrocartography chart calculator」今日 3 个产品/2 个目录：Astrocartography Chart Calculator、Astrocartography Chart Calculator Free astrocartography map ",
+  "小词「clean clear property」今日 3 个产品/4 个目录：Furniture Moving North Charleston SC、Moving And Storage Companies North Charleston SC",
+  "同日小簇「advent calendar maker」3 个相似产品：Advent Calendar For Friends Online、Advent With Friends 2026、Online Advent Calendar Maker",
+  "同日小簇「astrocartography chart calculator」3 个相似产品：Astrocartography Chart Calculator、Astrocartography Chart Calculator Free astrocartography map 、Astrocartography Chart Calculator See where your planets ris",
+  "跨目录同时出现：blog.google（5 个目录）",
+  "跨目录同时出现：digibouquetai.com（4 个目录）"
+ ],
+ "repo": "https://github.com/i3u8/launch-directory-radar",
+ "report_url": "https://github.com/i3u8/launch-directory-radar/blob/main/reports/2026-12-02.md",
+ "niche_groups": "- 圣诞倒数日历工具：advent calendar maker、friendship advent calendar、calendar invite friend —— 提供在线生成和分享圣诞倒数日历的互动功能\n- 占星与星图计算：astrocartography chart calculator —— 计算个人占星图及地理占星地图\n- 本地生活AI客服：booking customer reply、customer reply payment、maco window ios —— 为本地商家提供AI自动回复、预约及支付集成服务\n- 垂直行业SEO服务：dermatology clinic rank、dermatologist seo dubai、specialized dermatologist seo、google ranking attract、targeted keyword research、arama motorlar nda、ai visibility delivered —— 针对皮肤科、房地产等特定行业提供搜\n- 房产与搬家服务：clean clear property、clear property management、n11 notice ontario —— 提供搬家存储、物业管理及特定地区（如安大略省）租户通知处理\n- 体育与个人数据工具：basketball shot chart、age height weight、expert market analysis —— 提供篮球投篮图表、身体尺寸计算器及金融交易信号分析"
+}

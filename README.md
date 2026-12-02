@@ -7,36 +7,36 @@
 ## 最新结果 Latest
 
 <!-- LATEST:START -->
-**2026-12-01** · 新增 1712 · 监控 197 个目录（今日成功 178）
+**2026-12-02** · 新增 1483 · 监控 197 个目录（今日成功 180）
 
 聚焦小词 Top 15:
 
-- `baidu pan quark` ×4（2 目录） 🆕：Lepanso Netdisk Search Engine；Lepanso - Chinese Netdisk Search Engine
-- `labor law poster` ×4（4 目录） 🆕：Digital Labor Law Posters for Remote Work | Best Labor Law P；Online Labor Law Posters for Businesses | Best Labor Law Pos
-- `friend fill` ×4（6 目录） 🆕：Advent With Friends website；Advent With Friends
-- `digital advent calendar` ×2（3 目录） 🆕：Online Advent Calendar；Friends Advent Calendar
-- `download png jpg` ×2（2 目录） 🆕：Polaroid Maker；CutoutPic
-- `friend advent calendar` ×2（4 目录） 🆕：Advent With Friends；Friends Advent Calendar
-- `seedance kling veo` ×2（2 目录） 🆕：EveryGen AI；Seedance AI Video Generator
-- `seven deadly sins` ×5（4 目录）：Quiz Lantern: Score yourself on each of the seven deadly sin；Sins & Virtues
-- `30s uncut 1080p` ×2（2 目录） 🆕：Wan 4.0 AI Video Generator — 30s Uncut 1080p Video & Sound —；WAN 4.0 AI Studio
-- `3d skin render` ×2（2 目录） 🆕：MCRender；MCRender Minecraft thumbnails and 3D skin renders in the bro
-- `ai front desk` ×2（2 目录） 🆕：Fufu；Growtality Restaurant Revenue Growth Platform Restaurant Ai 
-- `air cooled servo` ×2（2 目录） 🆕：Industrial Air Cooled Servo Voltage Stabilizer for Efficient；Industrial Air Cooled Servo Voltage Stabilizer for Reliable 
-- `billion insight venture` ×2（2 目录） 🆕：Billion Insights Ventures；Billion Insights Ventures Apis And Mcp Tools
-- `bracelet bangle pendant` ×2（2 目录） 🆕：Jewelry Store in New Jersey, USA | Diamond Jewelry - Maaya f；Jewelry Store in New Jersey, USA | Maaya fine Jewels
-- `chinese netdisk source` ×2（2 目录） 🆕：Aduopan - Search 12 Chinese Netdisk Sources；Lepanso - Search 12 Chinese Netdisk Sources
+- `advent calendar maker` ×3（5 目录） 🆕：Advent Calendar For Friends Online；Advent With Friends 2026
+- `astrocartography chart calculator` ×3（2 目录） 🆕：Astrocartography Chart Calculator；Astrocartography Chart Calculator Free astrocartography map 
+- `clean clear property` ×3（4 目录） 🆕：Furniture Moving North Charleston SC；Moving And Storage Companies North Charleston SC
+- `dermatology clinic rank` ×3（2 目录） 🆕：SEO Services for Dermatologists Downtown Dubai | Socialsect；SEO Services for Dermatologists Dubai Marina | Socialsect
+- `arama motorlar nda` ×2（2 目录） 🆕：Seo Ajansı；Seo Firmaları
+- `booking customer reply` ×2（2 目录） 🆕：Kadaleo；Kadaleo - AI platform for local businesses
+- `expert market analysis` ×2（3 目录） 🆕：Elite Crypto Signal – Forex, Gold & Cryptocurrency Trading S；XAUUSD Signals
+- `friendship advent calendar` ×2（2 目录） 🆕：Advent With Friends；Friendship Advent Calendar
+- `maco window ios` ×2（2 目录） 🆕：OLVA.ai；use.fo: Talk into any text box on your computer or phone and
+- `age height weight` ×2（2 目录） 🆕：MacroArc；Baseball Bat Size Calculator
+- `ai visibility delivered` ×2（2 目录） 🆕：AEO API；AEO API AI visibility, delivered as an API. 💬 0 Comments
+- `basketball shot chart` ×2（2 目录） 🆕：Basketball Shot Chart；See what 14 builders are making with Gemini 4 models
+- `calendar invite friend` ×2（2 目录） 🆕：Advent Calendar For Friends Online；Advent With Friends
+- `google ranking attract` ×2（2 目录） 🆕：How Can Real Estate SEO Help Property Businesses Get More On；SEO for Restaurants: Effective Strategies to Improve Google 
+- `graphic design video` ×2（2 目录） 🆕：Flumenx；Gendia
 
 微赛道归纳:
 
-- 网盘资源聚合搜索：baidu pan quark、chinese netdisk source、chinese netdisk search —— 提供百度、夸克等国内网盘资源的跨平台聚合检索服务
-- AI视频生成工具：seedance kling veo、30s uncut 1080p —— 基于Seedance、Kling等模型生成30秒未裁剪1080p高清AI视频
-- 数字节日互动日历：digital advent calendar、friend fill、friend advent calendar —— 提供在线数字倒数日历及好友间互动的节日活动平台
-- 数字合规与办公辅助：labor law poster、digital labor law、mac excel shortcut、cursive handwriting worksheet —— 提供数字版劳动法海报、Mac Excel快捷键指南及手写练习工作表
-- 工业伺服稳压设备：air cooled servo、cooled servo voltage —— 提供用于工业伺服系统的空气冷却电压稳定器
-- 3D皮肤渲染与Minecraft素材：3d skin render —— 提供Minecraft皮肤3D渲染及缩略图生成服务
+- 圣诞倒数日历工具：advent calendar maker、friendship advent calendar、calendar invite friend —— 提供在线生成和分享圣诞倒数日历的互动功能
+- 占星与星图计算：astrocartography chart calculator —— 计算个人占星图及地理占星地图
+- 本地生活AI客服：booking customer reply、customer reply payment、maco window ios —— 为本地商家提供AI自动回复、预约及支付集成服务
+- 垂直行业SEO服务：dermatology clinic rank、dermatologist seo dubai、specialized dermatologist seo、google ranking attract、targeted keyword research、arama motorlar nda、ai visibility delivered —— 针对皮肤科、房地产等特定行业提供搜
+- 房产与搬家服务：clean clear property、clear property management、n11 notice ontario —— 提供搬家存储、物业管理及特定地区（如安大略省）租户通知处理
+- 体育与个人数据工具：basketball shot chart、age height weight、expert market analysis —— 提供篮球投篮图表、身体尺寸计算器及金融交易信号分析
 
-完整报告: [reports/2026-12-01.md](reports/2026-12-01.md)
+完整报告: [reports/2026-12-02.md](reports/2026-12-02.md)
 <!-- LATEST:END -->
 
 ## 筛查概况 Screening summary
