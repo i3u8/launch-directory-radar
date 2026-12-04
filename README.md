@@ -7,36 +7,36 @@
 ## 最新结果 Latest
 
 <!-- LATEST:START -->
-**2026-12-02** · 新增 1483 · 监控 197 个目录（今日成功 180）
+**2026-12-04** · 新增 1634 · 监控 197 个目录（今日成功 177）
 
 聚焦小词 Top 15:
 
-- `advent calendar maker` ×3（5 目录） 🆕：Advent Calendar For Friends Online；Advent With Friends 2026
-- `astrocartography chart calculator` ×3（2 目录） 🆕：Astrocartography Chart Calculator；Astrocartography Chart Calculator Free astrocartography map 
-- `clean clear property` ×3（4 目录） 🆕：Furniture Moving North Charleston SC；Moving And Storage Companies North Charleston SC
-- `dermatology clinic rank` ×3（2 目录） 🆕：SEO Services for Dermatologists Downtown Dubai | Socialsect；SEO Services for Dermatologists Dubai Marina | Socialsect
-- `arama motorlar nda` ×2（2 目录） 🆕：Seo Ajansı；Seo Firmaları
-- `booking customer reply` ×2（2 目录） 🆕：Kadaleo；Kadaleo - AI platform for local businesses
-- `expert market analysis` ×2（3 目录） 🆕：Elite Crypto Signal – Forex, Gold & Cryptocurrency Trading S；XAUUSD Signals
-- `friendship advent calendar` ×2（2 目录） 🆕：Advent With Friends；Friendship Advent Calendar
-- `maco window ios` ×2（2 目录） 🆕：OLVA.ai；use.fo: Talk into any text box on your computer or phone and
-- `age height weight` ×2（2 目录） 🆕：MacroArc；Baseball Bat Size Calculator
-- `ai visibility delivered` ×2（2 目录） 🆕：AEO API；AEO API AI visibility, delivered as an API. 💬 0 Comments
-- `basketball shot chart` ×2（2 目录） 🆕：Basketball Shot Chart；See what 14 builders are making with Gemini 4 models
-- `calendar invite friend` ×2（2 目录） 🆕：Advent Calendar For Friends Online；Advent With Friends
-- `google ranking attract` ×2（2 目录） 🆕：How Can Real Estate SEO Help Property Businesses Get More On；SEO for Restaurants: Effective Strategies to Improve Google 
-- `graphic design video` ×2（2 目录） 🆕：Flumenx；Gendia
+- `aura flex video` ×2（2 目录） 🆕：Aura Flex Trend；Flex Aura Ai Video From One Photo Aura Flex Video
+- `bottom outerwear sets` ×2（2 目录） 🆕：Try On Up；Try On Up: AI Virtual Fitting Room
+- `friend fill together` ×2（2 目录） 🆕：Advent With Friends；Gift a Door An online advent calendar your friends fill toge
+- `mp4 mov webm` ×2（2 目录） 🆕：VideoCompress；VideoCompress.io
+- `rewrite ai assisted` ×2（2 目录） 🆕：Pain in the Agent；Pain in the Agent Text Watermark Remover
+- `australian ai roi` ×2（2 目录） 🆕：The AI Consultancy；The AI Consultancy Australian AI ROI calculator and 90-day r
+- `buying car spare` ×2（2 目录） 🆕：A Complete Guide to Buying Quality Car Spare Parts in Qatar；Where to Buy Reliable Car Spare Parts in Qatar Without Overs
+- `frame insulated panel` ×2（2 目录） 🆕：Security Cabin Solutions for Residential and Commercial Spac；Security Guard Cabin for Offices, Factories and Housing Soci
+- `journey shopping trip` ×2（2 目录） 🆕：Flexible Purley Minicab for All Travel Plans；South Croydon Minicab – Your Trusted Local Taxi Service
+- `mars rally championship` ×2（2 目录） 🆕：Mars Rally Championship；Mars Rally Championship Free Mars rally racing simulator in 
+- `playable roblox game` ×2（2 目录） 🆕：Free Roblox AI Game Maker；AIGameMakers
+- `seo geo aeo` ×2（2 目录） 🆕：NovaReach；Sustenta Web
+- `stl obj glb` ×2（2 目录） 🆕：3D Converter: Convert 3D models between formats and see what；MeshOdyssey
+- `shared advent calendar` ×3（3 目录）：Advent With Friends；Advent with Friend
+- `attachment style test` ×3（4 目录）：ECRtest: See how you handle closeness with a partner and the；Attachment Style Test
 
 微赛道归纳:
 
-- 圣诞倒数日历工具：advent calendar maker、friendship advent calendar、calendar invite friend —— 提供在线生成和分享圣诞倒数日历的互动功能
-- 占星与星图计算：astrocartography chart calculator —— 计算个人占星图及地理占星地图
-- 本地生活AI客服：booking customer reply、customer reply payment、maco window ios —— 为本地商家提供AI自动回复、预约及支付集成服务
-- 垂直行业SEO服务：dermatology clinic rank、dermatologist seo dubai、specialized dermatologist seo、google ranking attract、targeted keyword research、arama motorlar nda、ai visibility delivered —— 针对皮肤科、房地产等特定行业提供搜
-- 房产与搬家服务：clean clear property、clear property management、n11 notice ontario —— 提供搬家存储、物业管理及特定地区（如安大略省）租户通知处理
-- 体育与个人数据工具：basketball shot chart、age height weight、expert market analysis —— 提供篮球投篮图表、身体尺寸计算器及金融交易信号分析
+- AI虚拟试衣与穿搭：bottom outerwear sets、outerwear sets shoe —— 利用AI技术实现服装及鞋履的虚拟试穿与搭配展示
+- 视频格式转换与压缩：mp4 mov webm、mov webm mkv —— 提供多种视频格式间的转换及文件压缩功能
+- 3D模型格式互转：stl obj glb —— 支持3D模型在不同文件格式间进行转换与预览
+- AI辅助文本处理：rewrite ai assisted、show change word —— 提供AI驱动的文本重写、水印移除等辅助编辑功能
+- 本地出行与购物服务：journey shopping trip、local journey shopping —— 提供本地出租车、迷你巴士等出行及购物行程规划服务
+- AI营销与SEO工具：seo geo aeo、australian ai roi —— 提供搜索引擎优化、生成式引擎优化及AI投资回报率计算服务
 
-完整报告: [reports/2026-12-02.md](reports/2026-12-02.md)
+完整报告: [reports/2026-12-04.md](reports/2026-12-04.md)
 <!-- LATEST:END -->
 
 ## 筛查概况 Screening summary

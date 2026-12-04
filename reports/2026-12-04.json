@@ -1,0 +1,667 @@
+{
+ "date": "2026-12-04",
+ "sources_total": 478,
+ "sources_enabled": 197,
+ "sources_ok": 177,
+ "sources_failed": 20,
+ "failed_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "hyzenpro-com",
+  "madewithstack-com",
+  "promoteindex-com",
+  "foundr-ai",
+  "nextool-ai",
+  "verzeichnis4you-de",
+  "aiagentautomation-site",
+  "aiimagetools-io",
+  "apprater-net",
+  "discoverly-tech",
+  "dowseai-com",
+  "listai-cc",
+  "nextweekai-com",
+  "phototoolfinder-com",
+  "toolmaticai-com",
+  "trillionagent-com",
+  "webinhalt-de"
+ ],
+ "flagged_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "hyzenpro-com",
+  "madewithstack-com",
+  "promoteindex-com",
+  "foundr-ai",
+  "verzeichnis4you-de",
+  "aiagentautomation-site",
+  "apprater-net",
+  "discoverly-tech",
+  "dowseai-com",
+  "listai-cc",
+  "nextweekai-com",
+  "phototoolfinder-com",
+  "trillionagent-com",
+  "webinhalt-de"
+ ],
+ "new_today": 1634,
+ "new_today_unique": 1541,
+ "ai_share_today": 0.25,
+ "ai_share_30d": 0.24,
+ "niche_terms": [
+  {
+   "term": "aura flex video",
+   "count": 2,
+   "sources": 2,
+   "ratio": 90.3,
+   "new": true,
+   "examples": [
+    {
+     "name": "Aura Flex Trend",
+     "url": "https://auraflextrend.net/"
+    },
+    {
+     "name": "Flex Aura Ai Video From One Photo Aura Flex Video",
+     "url": "https://navs.site/website/flex-aura-ai-video-from-one-photo-aura-flex-video"
+    }
+   ]
+  },
+  {
+   "term": "bottom outerwear sets",
+   "count": 2,
+   "sources": 2,
+   "ratio": 90.3,
+   "new": true,
+   "examples": [
+    {
+     "name": "Try On Up",
+     "url": "https://gateofai.com/community-tools/try-on-up"
+    },
+    {
+     "name": "Try On Up: AI Virtual Fitting Room",
+     "url": "https://huludirectory.com/listing/try-on-up-ai-virtual-fitting-room-2265375"
+    }
+   ]
+  },
+  {
+   "term": "friend fill together",
+   "count": 2,
+   "sources": 2,
+   "ratio": 90.3,
+   "new": true,
+   "examples": [
+    {
+     "name": "Advent With Friends",
+     "url": "https://advent-with-friends-official.com/"
+    },
+    {
+     "name": "Gift a Door An online advent calendar your friends fill toge",
+     "url": "https://thehackstack.com/s/giftadoor"
+    }
+   ]
+  },
+  {
+   "term": "mp4 mov webm",
+   "count": 2,
+   "sources": 2,
+   "ratio": 90.3,
+   "new": true,
+   "examples": [
+    {
+     "name": "VideoCompress",
+     "url": "https://dealmyapp.com/listings/videocompress"
+    },
+    {
+     "name": "VideoCompress.io",
+     "url": "https://postlaunchkit.com/directory/videocompressio"
+    }
+   ]
+  },
+  {
+   "term": "rewrite ai assisted",
+   "count": 2,
+   "sources": 2,
+   "ratio": 90.3,
+   "new": true,
+   "examples": [
+    {
+     "name": "Pain in the Agent",
+     "url": "https://zearches.com/site/software-saas/painintheagent-com-fb4c8a2127"
+    },
+    {
+     "name": "Pain in the Agent Text Watermark Remover",
+     "url": "https://postlaunchkit.com/directory/pain-in-the-agent-text-watermark-remover"
+    }
+   ]
+  },
+  {
+   "term": "australian ai roi",
+   "count": 2,
+   "sources": 2,
+   "ratio": 90.3,
+   "new": true,
+   "examples": [
+    {
+     "name": "The AI Consultancy",
+     "url": "https://azn8.com/listing/the-ai-consultancy"
+    },
+    {
+     "name": "The AI Consultancy Australian AI ROI calculator and 90-day r",
+     "url": "https://thehackstack.com/s/theaiconsultancy"
+    }
+   ]
+  },
+  {
+   "term": "buying car spare",
+   "count": 2,
+   "sources": 2,
+   "ratio": 90.3,
+   "new": true,
+   "examples": [
+    {
+     "name": "A Complete Guide to Buying Quality Car Spare Parts in Qatar",
+     "url": "https://exampledir.com/listing/a-complete-guide-to-buying-quality-car-spare-parts-in-qatar-317185"
+    },
+    {
+     "name": "Where to Buy Reliable Car Spare Parts in Qatar Without Overs",
+     "url": "https://directory6.org/listing/where-to-buy-reliable-car-spare-parts-in-qatar-without-overspending-728755"
+    }
+   ]
+  },
+  {
+   "term": "frame insulated panel",
+   "count": 2,
+   "sources": 2,
+   "ratio": 90.3,
+   "new": true,
+   "examples": [
+    {
+     "name": "Security Cabin Solutions for Residential and Commercial Spac",
+     "url": "https://exampledir.com/listing/security-cabin-solutions-for-residential-and-commercial-spaces-317170"
+    },
+    {
+     "name": "Security Guard Cabin for Offices, Factories and Housing Soci",
+     "url": "https://huludirectory.com/listing/security-guard-cabin-for-offices-factories-and-housing-societies-2265391"
+    }
+   ]
+  },
+  {
+   "term": "journey shopping trip",
+   "count": 2,
+   "sources": 2,
+   "ratio": 90.3,
+   "new": true,
+   "examples": [
+    {
+     "name": "Flexible Purley Minicab for All Travel Plans",
+     "url": "https://exampledir.com/listing/flexible-purley-minicab-for-all-travel-plans-317178"
+    },
+    {
+     "name": "South Croydon Minicab – Your Trusted Local Taxi Service",
+     "url": "https://a2place.com/listing/south-croydon-minicab-–-your-trusted-local-taxi-service-719722"
+    }
+   ]
+  },
+  {
+   "term": "mars rally championship",
+   "count": 2,
+   "sources": 2,
+   "ratio": 90.3,
+   "new": true,
+   "examples": [
+    {
+     "name": "Mars Rally Championship",
+     "url": "https://whatareyoubuilding.ai/product/BrxY1N30Nk9TQ6VH0jk7"
+    },
+    {
+     "name": "Mars Rally Championship Free Mars rally racing simulator in ",
+     "url": "https://thehackstack.com/s/marsrallychampionship"
+    }
+   ]
+  },
+  {
+   "term": "playable roblox game",
+   "count": 2,
+   "sources": 2,
+   "ratio": 90.3,
+   "new": true,
+   "examples": [
+    {
+     "name": "Free Roblox AI Game Maker",
+     "url": "https://whatareyoubuilding.ai/product/3NheAofCxiAQOZjehdEJ"
+    },
+    {
+     "name": "AIGameMakers",
+     "url": "https://aigamemakers.com/"
+    }
+   ]
+  },
+  {
+   "term": "seo geo aeo",
+   "count": 2,
+   "sources": 2,
+   "ratio": 90.3,
+   "new": true,
+   "examples": [
+    {
+     "name": "NovaReach",
+     "url": "https://dealmyapp.com/listings/novareach"
+    },
+    {
+     "name": "Sustenta Web",
+     "url": "https://sustentaweb.cl/"
+    }
+   ]
+  },
+  {
+   "term": "stl obj glb",
+   "count": 2,
+   "sources": 2,
+   "ratio": 90.3,
+   "new": true,
+   "examples": [
+    {
+     "name": "3D Converter: Convert 3D models between formats and see what",
+     "url": "https://saasolution.io/tool/3d-converter"
+    },
+    {
+     "name": "MeshOdyssey",
+     "url": "https://zearches.com/site/software-saas/meshodyssey-com-a8d05df931"
+    }
+   ]
+  },
+  {
+   "term": "shared advent calendar",
+   "count": 3,
+   "sources": 3,
+   "ratio": 27.1,
+   "new": false,
+   "examples": [
+    {
+     "name": "Advent With Friends",
+     "url": "https://postlaunchkit.com/directory/advent-with-friends-12"
+    },
+    {
+     "name": "Advent with Friend",
+     "url": "https://adventwithfriend.org/"
+    },
+    {
+     "name": "Advent Friends",
+     "url": "https://launchingnext.com/s/advent-friends/192469"
+    }
+   ]
+  },
+  {
+   "term": "attachment style test",
+   "count": 3,
+   "sources": 4,
+   "ratio": 45.1,
+   "new": false,
+   "examples": [
+    {
+     "name": "ECRtest: See how you handle closeness with a partner and the",
+     "url": "https://saasolution.io/tool/ecrtest"
+    },
+    {
+     "name": "Attachment Style Test",
+     "url": "https://attachmentstyletest.app/"
+    },
+    {
+     "name": "Attachment Style Test Find your attachment style. 💬 0 Commen",
+     "url": "https://thehackstack.com/s/attachmentstyletest"
+    }
+   ]
+  }
+ ],
+ "new_terms": [
+  {
+   "term": "outerwear sets shoe",
+   "count": 2,
+   "sources": 2,
+   "ratio": 90.3,
+   "new": true,
+   "examples": [
+    {
+     "name": "Try On Up",
+     "url": "https://gateofai.com/community-tools/try-on-up"
+    },
+    {
+     "name": "Try On Up: AI Virtual Fitting Room",
+     "url": "https://huludirectory.com/listing/try-on-up-ai-virtual-fitting-room-2265375"
+    }
+   ]
+  },
+  {
+   "term": "show change word",
+   "count": 2,
+   "sources": 2,
+   "ratio": 90.3,
+   "new": true,
+   "examples": [
+    {
+     "name": "Pain in the Agent",
+     "url": "https://zearches.com/site/software-saas/painintheagent-com-fb4c8a2127"
+    },
+    {
+     "name": "Pain in the Agent Text Watermark Remover",
+     "url": "https://postlaunchkit.com/directory/pain-in-the-agent-text-watermark-remover"
+    }
+   ]
+  },
+  {
+   "term": "car spare part",
+   "count": 2,
+   "sources": 2,
+   "ratio": 90.3,
+   "new": true,
+   "examples": [
+    {
+     "name": "A Complete Guide to Buying Quality Car Spare Parts in Qatar",
+     "url": "https://exampledir.com/listing/a-complete-guide-to-buying-quality-car-spare-parts-in-qatar-317185"
+    },
+    {
+     "name": "Where to Buy Reliable Car Spare Parts in Qatar Without Overs",
+     "url": "https://directory6.org/listing/where-to-buy-reliable-car-spare-parts-in-qatar-without-overspending-728755"
+    }
+   ]
+  },
+  {
+   "term": "local journey shopping",
+   "count": 2,
+   "sources": 2,
+   "ratio": 90.3,
+   "new": true,
+   "examples": [
+    {
+     "name": "Flexible Purley Minicab for All Travel Plans",
+     "url": "https://exampledir.com/listing/flexible-purley-minicab-for-all-travel-plans-317178"
+    },
+    {
+     "name": "South Croydon Minicab – Your Trusted Local Taxi Service",
+     "url": "https://a2place.com/listing/south-croydon-minicab-–-your-trusted-local-taxi-service-719722"
+    }
+   ]
+  },
+  {
+   "term": "mov webm mkv",
+   "count": 2,
+   "sources": 2,
+   "ratio": 90.3,
+   "new": true,
+   "examples": [
+    {
+     "name": "VideoCompress",
+     "url": "https://dealmyapp.com/listings/videocompress"
+    },
+    {
+     "name": "VideoCompress.io",
+     "url": "https://postlaunchkit.com/directory/videocompressio"
+    }
+   ]
+  },
+  {
+   "term": "rally racing simulator",
+   "count": 2,
+   "sources": 2,
+   "ratio": 90.3,
+   "new": true,
+   "examples": [
+    {
+     "name": "Mars Rally Championship",
+     "url": "https://whatareyoubuilding.ai/product/BrxY1N30Nk9TQ6VH0jk7"
+    },
+    {
+     "name": "Mars Rally Championship Free Mars rally racing simulator in ",
+     "url": "https://thehackstack.com/s/marsrallychampionship"
+    }
+   ]
+  },
+  {
+   "term": "steel frame insulated",
+   "count": 2,
+   "sources": 2,
+   "ratio": 90.3,
+   "new": true,
+   "examples": [
+    {
+     "name": "Security Cabin Solutions for Residential and Commercial Spac",
+     "url": "https://exampledir.com/listing/security-cabin-solutions-for-residential-and-commercial-spaces-317170"
+    },
+    {
+     "name": "Security Guard Cabin for Offices, Factories and Housing Soci",
+     "url": "https://huludirectory.com/listing/security-guard-cabin-for-offices-factories-and-housing-societies-2265391"
+    }
+   ]
+  },
+  {
+   "term": "stl obj",
+   "count": 3,
+   "sources": 3,
+   "ratio": 135.4,
+   "new": true,
+   "examples": [
+    {
+     "name": "3D Converter: Convert 3D models between formats and see what",
+     "url": "https://saasolution.io/tool/3d-converter"
+    },
+    {
+     "name": "3D Converter",
+     "url": "https://postlaunchkit.com/directory/3d-converter"
+    },
+    {
+     "name": "MeshOdyssey",
+     "url": "https://zearches.com/site/software-saas/meshodyssey-com-a8d05df931"
+    }
+   ]
+  },
+  {
+   "term": "ai consultancy",
+   "count": 3,
+   "sources": 3,
+   "ratio": 135.4,
+   "new": true,
+   "examples": [
+    {
+     "name": "AI Consultancy Australia | Workflow Audits & ROI Tool — scor",
+     "url": "https://nothumansearch.ai/site/theaiconsultancy.com.au"
+    },
+    {
+     "name": "The AI Consultancy",
+     "url": "https://azn8.com/listing/the-ai-consultancy"
+    },
+    {
+     "name": "The AI Consultancy Australian AI ROI calculator and 90-day r",
+     "url": "https://thehackstack.com/s/theaiconsultancy"
+    }
+   ]
+  },
+  {
+   "term": "collect note",
+   "count": 2,
+   "sources": 2,
+   "ratio": 90.3,
+   "new": true,
+   "examples": [
+    {
+     "name": "Keepze: Send an illustrated greeting card by link that opens",
+     "url": "https://saasolution.io/tool/keepze"
+    },
+    {
+     "name": "Advent with Friend",
+     "url": "https://adventwithfriend.org/"
+    }
+   ]
+  }
+ ],
+ "clusters": [
+  {
+   "term": "friend fill",
+   "size": 7,
+   "sources": 4,
+   "examples": [
+    {
+     "name": "Advent Calendar for Friends",
+     "url": "https://adventcalendarforfriends.app/"
+    },
+    {
+     "name": "Advent Friends",
+     "url": "https://launchingnext.com/s/advent-friends/192469"
+    },
+    {
+     "name": "Advent With Friends",
+     "url": "https://advent-with-friends-official.com/"
+    },
+    {
+     "name": "Advent With Friends (Lamplit) Free online advent calendar yo",
+     "url": "https://thehackstack.com/s/adventwithfriends-3"
+    }
+   ]
+  },
+  {
+   "term": "stl obj",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "3D Converter",
+     "url": "https://postlaunchkit.com/directory/3d-converter"
+    },
+    {
+     "name": "3D Converter: Convert 3D models between formats and see what",
+     "url": "https://saasolution.io/tool/3d-converter"
+    },
+    {
+     "name": "MeshOdyssey",
+     "url": "https://zearches.com/site/software-saas/meshodyssey-com-a8d05df931"
+    }
+   ]
+  },
+  {
+   "term": "ai consultancy",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "AI Consultancy Australia | Workflow Audits & ROI Tool — scor",
+     "url": "https://nothumansearch.ai/site/theaiconsultancy.com.au"
+    },
+    {
+     "name": "The AI Consultancy",
+     "url": "https://azn8.com/listing/the-ai-consultancy"
+    },
+    {
+     "name": "The AI Consultancy Australian AI ROI calculator and 90-day r",
+     "url": "https://thehackstack.com/s/theaiconsultancy"
+    }
+   ]
+  },
+  {
+   "term": "shared advent calendar",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Advent Friends",
+     "url": "https://launchingnext.com/s/advent-friends/192469"
+    },
+    {
+     "name": "Advent with Friend",
+     "url": "https://adventwithfriend.org/"
+    },
+    {
+     "name": "Advent With Friends",
+     "url": "https://advent-with-friends-official.com/"
+    }
+   ]
+  },
+  {
+   "term": "attachment style test",
+   "size": 3,
+   "sources": 4,
+   "examples": [
+    {
+     "name": "Attachment Style Test",
+     "url": "https://attachmentstyletest.app/"
+    },
+    {
+     "name": "Attachment Style Test Find your attachment style. 💬 0 Commen",
+     "url": "https://thehackstack.com/s/attachmentstyletest"
+    },
+    {
+     "name": "ECRtest: See how you handle closeness with a partner and the",
+     "url": "https://saasolution.io/tool/ecrtest"
+    }
+   ]
+  },
+  {
+   "term": "large print",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Cribbage Online",
+     "url": "https://whatareyoubuilding.ai/product/7YZRQh0iKvUJsnVSBm3p"
+    },
+    {
+     "name": "Free Games for Seniors: Play solitaire and word games in big",
+     "url": "https://saasolution.io/tool/free-games-for-seniors"
+    },
+    {
+     "name": "HardWordSearch",
+     "url": "https://hardwordsearch.com/large-print-word-search"
+    }
+   ]
+  },
+  {
+   "term": "mov clip",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "CloneCut",
+     "url": "https://clonecut.app/"
+    },
+    {
+     "name": "RMBG Video",
+     "url": "https://a2place.com/listing/rmbg-video-719718"
+    },
+    {
+     "name": "VideoEditor AI",
+     "url": "https://gateofai.com/community-tools/videoeditor-ai"
+    }
+   ]
+  },
+  {
+   "term": "couple family",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "BonSplit: AI receipt scanner",
+     "url": "https://awesomeindie.com/product/bon-split"
+    },
+    {
+     "name": "Joint Life Insurance UK | Quotes for Couples & Families",
+     "url": "https://exampledir.com/listing/joint-life-insurance-uk-quotes-for-couples-and-families-317149"
+    },
+    {
+     "name": "Make Wedding Transportation Stress-Free and Convenient acros",
+     "url": "https://exampledir.com/listing/make-wedding-transportation-stress-free-and-convenient-across-the-bay-area-317140"
+    }
+   ]
+  }
+ ],
+ "signals": [
+  "小词「aura flex video」今日 2 个产品/2 个目录：Aura Flex Trend、Flex Aura Ai Video From One Photo Aura Flex Video",
+  "小词「bottom outerwear sets」今日 2 个产品/2 个目录：Try On Up、Try On Up: AI Virtual Fitting Room",
+  "小词「friend fill together」今日 2 个产品/2 个目录：Advent With Friends、Gift a Door An online advent calendar your friends fill toge",
+  "同日小簇「friend fill」7 个相似产品：Advent Calendar for Friends、Advent Friends、Advent With Friends",
+  "同日小簇「stl obj」3 个相似产品：3D Converter、3D Converter: Convert 3D models between formats and see what、MeshOdyssey",
+  "跨目录同时出现：blog.google（5 个目录）",
+  "跨目录同时出现：imgto-img.com（4 个目录）"
+ ],
+ "repo": "https://github.com/i3u8/launch-directory-radar",
+ "report_url": "https://github.com/i3u8/launch-directory-radar/blob/main/reports/2026-12-04.md",
+ "niche_groups": "- AI虚拟试衣与穿搭：bottom outerwear sets、outerwear sets shoe —— 利用AI技术实现服装及鞋履的虚拟试穿与搭配展示\n- 视频格式转换与压缩：mp4 mov webm、mov webm mkv —— 提供多种视频格式间的转换及文件压缩功能\n- 3D模型格式互转：stl obj glb —— 支持3D模型在不同文件格式间进行转换与预览\n- AI辅助文本处理：rewrite ai assisted、show change word —— 提供AI驱动的文本重写、水印移除等辅助编辑功能\n- 本地出行与购物服务：journey shopping trip、local journey shopping —— 提供本地出租车、迷你巴士等出行及购物行程规划服务\n- AI营销与SEO工具：seo geo aeo、australian ai roi —— 提供搜索引擎优化、生成式引擎优化及AI投资回报率计算服务"
+}
