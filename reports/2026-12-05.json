@@ -1,0 +1,674 @@
+{
+ "date": "2026-12-05",
+ "sources_total": 478,
+ "sources_enabled": 197,
+ "sources_ok": 177,
+ "sources_failed": 20,
+ "failed_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "hyzenpro-com",
+  "listedstartups-com",
+  "promoteindex-com",
+  "foundr-ai",
+  "verzeichnis4you-de",
+  "aiagentautomation-site",
+  "aiimagetools-io",
+  "apprater-net",
+  "discoverly-tech",
+  "dowseai-com",
+  "listai-cc",
+  "nextweekai-com",
+  "phototoolfinder-com",
+  "trillionagent-com",
+  "truewebdirectory-com",
+  "webdirectory-top",
+  "webinhalt-de"
+ ],
+ "flagged_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "hyzenpro-com",
+  "promoteindex-com",
+  "foundr-ai",
+  "verzeichnis4you-de",
+  "aiagentautomation-site",
+  "apprater-net",
+  "discoverly-tech",
+  "dowseai-com",
+  "listai-cc",
+  "nextweekai-com",
+  "phototoolfinder-com",
+  "trillionagent-com",
+  "webinhalt-de"
+ ],
+ "new_today": 1452,
+ "new_today_unique": 1338,
+ "ai_share_today": 0.24,
+ "ai_share_30d": 0.24,
+ "niche_terms": [
+  {
+   "term": "affordable fully furnished",
+   "count": 3,
+   "sources": 2,
+   "ratio": 156.8,
+   "new": true,
+   "examples": [
+    {
+     "name": "Business Center in Dubai | Offices for Rent in Deira",
+     "url": "https://huludirectory.com/listing/business-center-in-dubai-offices-for-rent-in-deira-2265647"
+    },
+    {
+     "name": "Business Center in Dubai | Offices for Rent in Deira, Dubai,",
+     "url": "https://directory6.org/listing/business-center-in-dubai-offices-for-rent-in-deira-dubai-uae-729032"
+    },
+    {
+     "name": "Low Cost Business Center in Dubai - Affordable Rental Office",
+     "url": "https://huludirectory.com/listing/low-cost-business-center-in-dubai--affordable-rental-offices-garhoud-2265642"
+    }
+   ]
+  },
+  {
+   "term": "corporate labor law",
+   "count": 3,
+   "sources": 5,
+   "ratio": 156.8,
+   "new": true,
+   "examples": [
+    {
+     "name": "Corporate Labor Law Compliance & Poster Management",
+     "url": "https://directory6.org/listing/corporate-labor-law-compliance-and-poster-management-729075"
+    },
+    {
+     "name": "Enterprise Labor Law Poster Management Solutions",
+     "url": "https://huludirectory.com/listing/enterprise-labor-law-poster-management-solutions-2265670"
+    },
+    {
+     "name": "Corporate Labor Law Posters & Compliance Solutions",
+     "url": "https://exampledir.com/listing/corporate-labor-law-posters-and-compliance-solutions-317295"
+    }
+   ]
+  },
+  {
+   "term": "jupiter incident ai",
+   "count": 3,
+   "sources": 3,
+   "ratio": 156.8,
+   "new": true,
+   "examples": [
+    {
+     "name": "Jupiter Incident AI",
+     "url": "https://zearches.com/site/software-saas/jupiter2011ai-com-cdd5da2fe2"
+    },
+    {
+     "name": "2011 Jupiter Incident Ai Video Studio",
+     "url": "https://yo.directory/tool/2011-jupiter-incident-ai-video-studio"
+    },
+    {
+     "name": "Jupiter Incident AI Make a 2011 Jupiter Incident crew photo ",
+     "url": "https://thehackstack.com/s/jupiter2011ai"
+    }
+   ]
+  },
+  {
+   "term": "ellaa hotel",
+   "count": 4,
+   "sources": 2,
+   "ratio": 209.1,
+   "new": true,
+   "examples": [
+    {
+     "name": "Luxury Hotel Suites and rooms in Gachibowli - Ellaa Hotels",
+     "url": "https://directory6.org/listing/luxury-hotel-suites-and-rooms-in-gachibowli--ellaa-hotels-729028"
+    },
+    {
+     "name": "Rocks | Best Wine & Dine Hotels in Gachibowli",
+     "url": "https://directory6.org/listing/rocks-best-wine-and-dine-hotels-in-gachibowli-729029"
+    },
+    {
+     "name": "Alchemy – The Lifestyle Lounge - Ellaa Hotel",
+     "url": "https://aweblist.org/listing/alchemy-–-the-lifestyle-lounge--ellaa-hotel-982130"
+    }
+   ]
+  },
+  {
+   "term": "furnished office serviced",
+   "count": 4,
+   "sources": 2,
+   "ratio": 69.7,
+   "new": false,
+   "examples": [
+    {
+     "name": "Business Center in Dubai | Offices for Rent in Deira",
+     "url": "https://huludirectory.com/listing/business-center-in-dubai-offices-for-rent-in-deira-2265647"
+    },
+    {
+     "name": "Business Center in Dubai | Offices for Rent in Deira, Dubai,",
+     "url": "https://directory6.org/listing/business-center-in-dubai-offices-for-rent-in-deira-dubai-uae-729032"
+    },
+    {
+     "name": "Dubai Business Centers | Business Center Offices",
+     "url": "https://huludirectory.com/listing/dubai-business-centers-business-center-offices-2265650"
+    }
+   ]
+  },
+  {
+   "term": "antigravity quota reset",
+   "count": 2,
+   "sources": 2,
+   "ratio": 104.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Gemini Reset",
+     "url": "https://zearches.com/site/software-saas/gemini-reset-com-da09e8e045"
+    },
+    {
+     "name": "GeminiReset",
+     "url": "https://azn8.com/listing/geminireset"
+    }
+   ]
+  },
+  {
+   "term": "camera motion control",
+   "count": 2,
+   "sources": 2,
+   "ratio": 104.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Orelon",
+     "url": "https://webrankdirectory.org/listing/orelon"
+    },
+    {
+     "name": "Stivio",
+     "url": "https://postlaunchkit.com/directory/stivio"
+    }
+   ]
+  },
+  {
+   "term": "preventive care plan",
+   "count": 2,
+   "sources": 2,
+   "ratio": 104.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Membervet",
+     "url": "https://dealmyapp.com/listings/membervet"
+    },
+    {
+     "name": "Membervet Preventive care plans with recurring card payments",
+     "url": "https://thehackstack.com/s/membervet"
+    }
+   ]
+  },
+  {
+   "term": "santa security cam",
+   "count": 2,
+   "sources": 2,
+   "ratio": 104.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "CaughtOnSantaCam",
+     "url": "https://caughtonsantacam.com/"
+    },
+    {
+     "name": "CaughtOnSantaCam Turn your room photo into 3:14 AM Santa sec",
+     "url": "https://thehackstack.com/s/caughtonsantacam"
+    }
+   ]
+  },
+  {
+   "term": "300+ apartment mixed",
+   "count": 2,
+   "sources": 5,
+   "ratio": 104.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Allison Chapleau - San Francisco Multi-Unit & Commercial Rea",
+     "url": "https://aweblist.org/listing/allison-chapleau--san-francisco-multi-unit-and-commercial-real-estate-agent-compass-982161"
+    },
+    {
+     "name": "Francisco Multi-Unit & Commercial Real Estate Agent | Compas",
+     "url": "https://a2place.com/listing/francisco-multi-unit-and-commercial-real-estate-agent-compass-719745"
+    }
+   ]
+  },
+  {
+   "term": "bis hallmarked gold",
+   "count": 2,
+   "sources": 2,
+   "ratio": 104.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "best jewellery shop kolkata",
+     "url": "https://huludirectory.com/listing/best-jewellery-shop-kolkata-2265665"
+    },
+    {
+     "name": "gold jewellery shop kolkata",
+     "url": "https://aweblist.org/listing/gold-jewellery-shop-kolkata-982159"
+    }
+   ]
+  },
+  {
+   "term": "fully furnished serviced",
+   "count": 2,
+   "sources": 2,
+   "ratio": 104.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Office Space for Rent in Dubai | Serviced, Shared & Furnishe",
+     "url": "https://directory6.org/listing/office-space-for-rent-in-dubai-serviced-shared-and-furnished-offices-729043"
+    },
+    {
+     "name": "Low Cost Business Center in Dubai - Affordable Rental Office",
+     "url": "https://huludirectory.com/listing/low-cost-business-center-in-dubai--affordable-rental-offices-garhoud-2265642"
+    }
+   ]
+  },
+  {
+   "term": "industrial storage rack",
+   "count": 2,
+   "sources": 2,
+   "ratio": 104.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Premium Quality Industrial Storage Racks in Delhi",
+     "url": "https://aweblist.org/listing/premium-quality-industrial-storage-racks-in-delhi-982150"
+    },
+    {
+     "name": "Affordable Industrial Storage Racks in Delhi",
+     "url": "https://a2place.com/listing/affordable-industrial-storage-racks-in-delhi-719758"
+    }
+   ]
+  },
+  {
+   "term": "instagram reel video",
+   "count": 2,
+   "sources": 2,
+   "ratio": 104.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "TextTranscript",
+     "url": "https://agentic.ai/t/texttranscript"
+    },
+    {
+     "name": "SuperIns",
+     "url": "https://webrankdirectory.org/listing/superins"
+    }
+   ]
+  },
+  {
+   "term": "mcp config audit",
+   "count": 2,
+   "sources": 2,
+   "ratio": 104.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "MCP Config Audit — score 60/100 (developer)",
+     "url": "https://nothumansearch.ai/site/mcp-config-audit-linjie.hklilinjie.chatgpt.site"
+    },
+    {
+     "name": "Mcp Config Audit",
+     "url": "https://agents-launch.lovable.app/agents/mcp-config-audit"
+    }
+   ]
+  }
+ ],
+ "new_terms": [
+  {
+   "term": "security cam video",
+   "count": 2,
+   "sources": 2,
+   "ratio": 104.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "CaughtOnSantaCam",
+     "url": "https://caughtonsantacam.com/"
+    },
+    {
+     "name": "CaughtOnSantaCam Turn your room photo into 3:14 AM Santa sec",
+     "url": "https://thehackstack.com/s/caughtonsantacam"
+    }
+   ]
+  },
+  {
+   "term": "commercial building sold",
+   "count": 2,
+   "sources": 5,
+   "ratio": 104.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Allison Chapleau - San Francisco Multi-Unit & Commercial Rea",
+     "url": "https://aweblist.org/listing/allison-chapleau--san-francisco-multi-unit-and-commercial-real-estate-agent-compass-982161"
+    },
+    {
+     "name": "Francisco Multi-Unit & Commercial Real Estate Agent | Compas",
+     "url": "https://a2place.com/listing/francisco-multi-unit-and-commercial-real-estate-agent-compass-719745"
+    }
+   ]
+  },
+  {
+   "term": "coworking desk virtual",
+   "count": 2,
+   "sources": 2,
+   "ratio": 104.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Business Center in Dubai | Offices for Rent in Deira",
+     "url": "https://huludirectory.com/listing/business-center-in-dubai-offices-for-rent-in-deira-2265647"
+    },
+    {
+     "name": "Business Center in Dubai | Offices for Rent in Deira, Dubai,",
+     "url": "https://directory6.org/listing/business-center-in-dubai-offices-for-rent-in-deira-dubai-uae-729032"
+    }
+   ]
+  },
+  {
+   "term": "gold igi certified",
+   "count": 2,
+   "sources": 2,
+   "ratio": 104.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "best jewellery shop kolkata",
+     "url": "https://huludirectory.com/listing/best-jewellery-shop-kolkata-2265665"
+    },
+    {
+     "name": "gold jewellery shop kolkata",
+     "url": "https://aweblist.org/listing/gold-jewellery-shop-kolkata-982159"
+    }
+   ]
+  },
+  {
+   "term": "law poster multi",
+   "count": 2,
+   "sources": 2,
+   "ratio": 104.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Corporate Labor Law Compliance & Poster Management",
+     "url": "https://a2place.com/listing/corporate-labor-law-compliance-and-poster-management-719761"
+    },
+    {
+     "name": "Enterprise Labor Law Poster Management Solutions",
+     "url": "https://huludirectory.com/listing/enterprise-labor-law-poster-management-solutions-2265670"
+    }
+   ]
+  },
+  {
+   "term": "office space meeting",
+   "count": 2,
+   "sources": 2,
+   "ratio": 104.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Dubai Business Centers | Business Center Offices",
+     "url": "https://huludirectory.com/listing/dubai-business-centers-business-center-offices-2265650"
+    },
+    {
+     "name": "Dubai Business Centers | Business Center Offices in Dubai",
+     "url": "https://directory6.org/listing/dubai-business-centers-business-center-offices-in-dubai-729036"
+    }
+   ]
+  },
+  {
+   "term": "prostorad ring size",
+   "count": 2,
+   "sources": 2,
+   "ratio": 104.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Prostorad Ring Size Finder (Russian)",
+     "url": "https://postlaunchkit.com/directory/prostorad-ring-size-finder-russian"
+    },
+    {
+     "name": "Prostorad Ring Size Finder",
+     "url": "https://zearches.com/site/resources-directories/prostorad-ru-e65c8f0302"
+    }
+   ]
+  },
+  {
+   "term": "qwen4 35b a3b",
+   "count": 2,
+   "sources": 2,
+   "ratio": 104.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Qwen4-35B-A3B: The First Open-Weight Qwen4 Model",
+     "url": "https://cellcog.ai/blog/qwen4-35b-a3b"
+    },
+    {
+     "name": "AI 早报 12月4日",
+     "url": "https://aoyii.com/zh/ai-daily-20261204"
+    }
+   ]
+  },
+  {
+   "term": "secret santa draw",
+   "count": 2,
+   "sources": 2,
+   "ratio": 104.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "KindElephant: Remember what your people like and find gifts ",
+     "url": "https://saasolution.io/tool/kindelephant"
+    },
+    {
+     "name": "Santa Drawer",
+     "url": "https://santadrawer.com/"
+    }
+   ]
+  },
+  {
+   "term": "tata truck model",
+   "count": 2,
+   "sources": 2,
+   "ratio": 104.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "TrucksBuses",
+     "url": "https://zearches.com/site/business-company/trucksbuses-com-fdb4d16877"
+    },
+    {
+     "name": "TrucksBuses - Tata Trucks",
+     "url": "https://trucksbuses.com/brand/tata/trucks"
+    }
+   ]
+  }
+ ],
+ "clusters": [
+  {
+   "term": "affordable fully furnished",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Business Center in Dubai | Offices for Rent in Deira",
+     "url": "https://huludirectory.com/listing/business-center-in-dubai-offices-for-rent-in-deira-2265647"
+    },
+    {
+     "name": "Business Center in Dubai | Offices for Rent in Deira, Dubai,",
+     "url": "https://directory6.org/listing/business-center-in-dubai-offices-for-rent-in-deira-dubai-uae-729032"
+    },
+    {
+     "name": "Low Cost Business Center in Dubai - Affordable Rental Office",
+     "url": "https://huludirectory.com/listing/low-cost-business-center-in-dubai--affordable-rental-offices-garhoud-2265642"
+    }
+   ]
+  },
+  {
+   "term": "corporate labor law",
+   "size": 3,
+   "sources": 5,
+   "examples": [
+    {
+     "name": "Corporate Labor Law Compliance & Poster Management",
+     "url": "https://a2place.com/listing/corporate-labor-law-compliance-and-poster-management-719761"
+    },
+    {
+     "name": "Corporate Labor Law Posters & Compliance Solutions",
+     "url": "https://exampledir.com/listing/corporate-labor-law-posters-and-compliance-solutions-317295"
+    },
+    {
+     "name": "Enterprise Labor Law Poster Management Solutions",
+     "url": "https://huludirectory.com/listing/enterprise-labor-law-poster-management-solutions-2265670"
+    }
+   ]
+  },
+  {
+   "term": "jupiter incident ai",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "2011 Jupiter Incident Ai Video Studio",
+     "url": "https://yo.directory/tool/2011-jupiter-incident-ai-video-studio"
+    },
+    {
+     "name": "Jupiter Incident AI",
+     "url": "https://zearches.com/site/software-saas/jupiter2011ai-com-cdd5da2fe2"
+    },
+    {
+     "name": "Jupiter Incident AI Make a 2011 Jupiter Incident crew photo ",
+     "url": "https://thehackstack.com/s/jupiter2011ai"
+    }
+   ]
+  },
+  {
+   "term": "ellaa hotel",
+   "size": 4,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Alchemy – The Lifestyle Lounge - Ellaa Hotel",
+     "url": "https://aweblist.org/listing/alchemy-–-the-lifestyle-lounge--ellaa-hotel-982130"
+    },
+    {
+     "name": "Italia – Italian Cuisine - Ellaa Hotel",
+     "url": "https://aweblist.org/listing/italia-–-italian-cuisine--ellaa-hotel-982131"
+    },
+    {
+     "name": "Luxury Hotel Suites and rooms in Gachibowli - Ellaa Hotels",
+     "url": "https://directory6.org/listing/luxury-hotel-suites-and-rooms-in-gachibowli--ellaa-hotels-729028"
+    },
+    {
+     "name": "Rocks | Best Wine & Dine Hotels in Gachibowli",
+     "url": "https://directory6.org/listing/rocks-best-wine-and-dine-hotels-in-gachibowli-729029"
+    }
+   ]
+  },
+  {
+   "term": "furnished office serviced",
+   "size": 4,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Business Center in Dubai | Offices for Rent in Deira",
+     "url": "https://huludirectory.com/listing/business-center-in-dubai-offices-for-rent-in-deira-2265647"
+    },
+    {
+     "name": "Business Center in Dubai | Offices for Rent in Deira, Dubai,",
+     "url": "https://directory6.org/listing/business-center-in-dubai-offices-for-rent-in-deira-dubai-uae-729032"
+    },
+    {
+     "name": "Dubai Business Centers | Business Center Offices",
+     "url": "https://huludirectory.com/listing/dubai-business-centers-business-center-offices-2265650"
+    },
+    {
+     "name": "Dubai Business Centers | Business Center Offices in Dubai",
+     "url": "https://directory6.org/listing/dubai-business-centers-business-center-offices-in-dubai-729036"
+    }
+   ]
+  },
+  {
+   "term": "gas flow",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Thermal Mass Flow Meter Manufacturer for Industrial Gas Flow",
+     "url": "https://huludirectory.com/listing/thermal-mass-flow-meter-manufacturer-for-industrial-gas-flow-2265634"
+    },
+    {
+     "name": "Thermal Mass Meter for Accurate Industrial Gas Flow Measurem",
+     "url": "https://huludirectory.com/listing/thermal-mass-meter-for-accurate-industrial-gas-flow-measurement-2265668"
+    },
+    {
+     "name": "Trusted Flow Meter Manufacturers for Accurate Industrial Mea",
+     "url": "https://aweblist.org/listing/trusted-flow-meter-manufacturers-for-accurate-industrial-measurement-solutions-982151"
+    }
+   ]
+  },
+  {
+   "term": "portal messenger",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Portal Messenger",
+     "url": "https://www.clapstorm.com/p/portal-messenger"
+    },
+    {
+     "name": "Portal Messenger — AI replies to your chats in your voice — ",
+     "url": "https://nothumansearch.ai/site/messenger.portal.ai"
+    },
+    {
+     "name": "Portal Messenger Your chats, answered in your voice 💬 0 Comm",
+     "url": "https://thehackstack.com/s/messenger-portal"
+    }
+   ]
+  },
+  {
+   "term": "tata truck",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Tata Truck Selection Guide by TrucksBuses",
+     "url": "https://slugpost.com/tata-truck-selection-guide-trucksbuses"
+    },
+    {
+     "name": "TrucksBuses",
+     "url": "https://zearches.com/site/business-company/trucksbuses-com-fdb4d16877"
+    },
+    {
+     "name": "TrucksBuses - Tata Trucks",
+     "url": "https://trucksbuses.com/brand/tata/trucks"
+    }
+   ]
+  }
+ ],
+ "signals": [
+  "小词「affordable fully furnished」今日 3 个产品/2 个目录：Business Center in Dubai | Offices for Rent in Deira、Business Center in Dubai | Offices for Rent in Deira, Dubai,",
+  "小词「corporate labor law」今日 3 个产品/5 个目录：Corporate Labor Law Compliance & Poster Management、Enterprise Labor Law Poster Management Solutions",
+  "小词「jupiter incident ai」今日 3 个产品/3 个目录：Jupiter Incident AI、2011 Jupiter Incident Ai Video Studio",
+  "同日小簇「affordable fully furnished」3 个相似产品：Business Center in Dubai | Offices for Rent in Deira、Business Center in Dubai | Offices for Rent in Deira, Dubai,、Low Cost Business Center in Dubai - Affordable Rental Office",
+  "同日小簇「corporate labor law」3 个相似产品：Corporate Labor Law Compliance & Poster Management、Corporate Labor Law Posters & Compliance Solutions、Enterprise Labor Law Poster Management Solutions",
+  "跨目录同时出现：payhip.com（5 个目录）",
+  "跨目录同时出现：huggingface.co（3 个目录）"
+ ],
+ "repo": "https://github.com/i3u8/launch-directory-radar",
+ "report_url": "https://github.com/i3u8/launch-directory-radar/blob/main/reports/2026-12-05.md",
+ "niche_groups": "- 迪拜商务办公空间：affordable fully furnished、furnished office serviced、fully furnished serviced、coworking desk virtual、office space meeting —— 提供迪拜地区带家具、共享及虚拟办公服务的商务中心租赁。\n- 企业合规与法律海报：corporate labor law、law poster multi —— 面向企业客户提供劳动法合规咨询及多语言法律海报管理解决方案。\n- AI视频与创意工具：jupiter incident ai、camera motion control、instagram reel video、santa security cam、security cam video —— 涵盖AI视频生成、相机运动控制、Instagram短视频制作及趣味安全摄像头视频特效。\n- 多单元商业地产：300+ apartment mixed、commercial building sold —— 专注于旧金山等多单元住宅及商业建筑的房地产代理与销售服务。\n- 认证黄金珠宝：bis hallmarked gold、gold igi certified —— 提供经过BIS印记认证或IGI认证的黄金珠宝销售服务。\n- 工业仓储与预防性护理：industrial storage rack、preventive care plan —— 分别提供德里工业仓储货架销售及宠物预防性护理订阅计划。"
+}

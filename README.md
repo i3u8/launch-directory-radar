@@ -7,36 +7,36 @@
 ## 最新结果 Latest
 
 <!-- LATEST:START -->
-**2026-12-04** · 新增 1634 · 监控 197 个目录（今日成功 177）
+**2026-12-05** · 新增 1452 · 监控 197 个目录（今日成功 177）
 
 聚焦小词 Top 15:
 
-- `aura flex video` ×2（2 目录） 🆕：Aura Flex Trend；Flex Aura Ai Video From One Photo Aura Flex Video
-- `bottom outerwear sets` ×2（2 目录） 🆕：Try On Up；Try On Up: AI Virtual Fitting Room
-- `friend fill together` ×2（2 目录） 🆕：Advent With Friends；Gift a Door An online advent calendar your friends fill toge
-- `mp4 mov webm` ×2（2 目录） 🆕：VideoCompress；VideoCompress.io
-- `rewrite ai assisted` ×2（2 目录） 🆕：Pain in the Agent；Pain in the Agent Text Watermark Remover
-- `australian ai roi` ×2（2 目录） 🆕：The AI Consultancy；The AI Consultancy Australian AI ROI calculator and 90-day r
-- `buying car spare` ×2（2 目录） 🆕：A Complete Guide to Buying Quality Car Spare Parts in Qatar；Where to Buy Reliable Car Spare Parts in Qatar Without Overs
-- `frame insulated panel` ×2（2 目录） 🆕：Security Cabin Solutions for Residential and Commercial Spac；Security Guard Cabin for Offices, Factories and Housing Soci
-- `journey shopping trip` ×2（2 目录） 🆕：Flexible Purley Minicab for All Travel Plans；South Croydon Minicab – Your Trusted Local Taxi Service
-- `mars rally championship` ×2（2 目录） 🆕：Mars Rally Championship；Mars Rally Championship Free Mars rally racing simulator in 
-- `playable roblox game` ×2（2 目录） 🆕：Free Roblox AI Game Maker；AIGameMakers
-- `seo geo aeo` ×2（2 目录） 🆕：NovaReach；Sustenta Web
-- `stl obj glb` ×2（2 目录） 🆕：3D Converter: Convert 3D models between formats and see what；MeshOdyssey
-- `shared advent calendar` ×3（3 目录）：Advent With Friends；Advent with Friend
-- `attachment style test` ×3（4 目录）：ECRtest: See how you handle closeness with a partner and the；Attachment Style Test
+- `affordable fully furnished` ×3（2 目录） 🆕：Business Center in Dubai | Offices for Rent in Deira；Business Center in Dubai | Offices for Rent in Deira, Dubai,
+- `corporate labor law` ×3（5 目录） 🆕：Corporate Labor Law Compliance & Poster Management；Enterprise Labor Law Poster Management Solutions
+- `jupiter incident ai` ×3（3 目录） 🆕：Jupiter Incident AI；2011 Jupiter Incident Ai Video Studio
+- `ellaa hotel` ×4（2 目录） 🆕：Luxury Hotel Suites and rooms in Gachibowli - Ellaa Hotels；Rocks | Best Wine & Dine Hotels in Gachibowli
+- `furnished office serviced` ×4（2 目录）：Business Center in Dubai | Offices for Rent in Deira；Business Center in Dubai | Offices for Rent in Deira, Dubai,
+- `antigravity quota reset` ×2（2 目录） 🆕：Gemini Reset；GeminiReset
+- `camera motion control` ×2（2 目录） 🆕：Orelon；Stivio
+- `preventive care plan` ×2（2 目录） 🆕：Membervet；Membervet Preventive care plans with recurring card payments
+- `santa security cam` ×2（2 目录） 🆕：CaughtOnSantaCam；CaughtOnSantaCam Turn your room photo into 3:14 AM Santa sec
+- `300+ apartment mixed` ×2（5 目录） 🆕：Allison Chapleau - San Francisco Multi-Unit & Commercial Rea；Francisco Multi-Unit & Commercial Real Estate Agent | Compas
+- `bis hallmarked gold` ×2（2 目录） 🆕：best jewellery shop kolkata；gold jewellery shop kolkata
+- `fully furnished serviced` ×2（2 目录） 🆕：Office Space for Rent in Dubai | Serviced, Shared & Furnishe；Low Cost Business Center in Dubai - Affordable Rental Office
+- `industrial storage rack` ×2（2 目录） 🆕：Premium Quality Industrial Storage Racks in Delhi；Affordable Industrial Storage Racks in Delhi
+- `instagram reel video` ×2（2 目录） 🆕：TextTranscript；SuperIns
+- `mcp config audit` ×2（2 目录） 🆕：MCP Config Audit — score 60/100 (developer)；Mcp Config Audit
 
 微赛道归纳:
 
-- AI虚拟试衣与穿搭：bottom outerwear sets、outerwear sets shoe —— 利用AI技术实现服装及鞋履的虚拟试穿与搭配展示
-- 视频格式转换与压缩：mp4 mov webm、mov webm mkv —— 提供多种视频格式间的转换及文件压缩功能
-- 3D模型格式互转：stl obj glb —— 支持3D模型在不同文件格式间进行转换与预览
-- AI辅助文本处理：rewrite ai assisted、show change word —— 提供AI驱动的文本重写、水印移除等辅助编辑功能
-- 本地出行与购物服务：journey shopping trip、local journey shopping —— 提供本地出租车、迷你巴士等出行及购物行程规划服务
-- AI营销与SEO工具：seo geo aeo、australian ai roi —— 提供搜索引擎优化、生成式引擎优化及AI投资回报率计算服务
+- 迪拜商务办公空间：affordable fully furnished、furnished office serviced、fully furnished serviced、coworking desk virtual、office space meeting —— 提供迪拜地区带家具、共享及虚拟办公服务的商务中心租赁。
+- 企业合规与法律海报：corporate labor law、law poster multi —— 面向企业客户提供劳动法合规咨询及多语言法律海报管理解决方案。
+- AI视频与创意工具：jupiter incident ai、camera motion control、instagram reel video、santa security cam、security cam video —— 涵盖AI视频生成、相机运动控制、Instagram短视频制作及趣味安全摄像头视频特效。
+- 多单元商业地产：300+ apartment mixed、commercial building sold —— 专注于旧金山等多单元住宅及商业建筑的房地产代理与销售服务。
+- 认证黄金珠宝：bis hallmarked gold、gold igi certified —— 提供经过BIS印记认证或IGI认证的黄金珠宝销售服务。
+- 工业仓储与预防性护理：industrial storage rack、preventive care plan —— 分别提供德里工业仓储货架销售及宠物预防性护理订阅计划。
 
-完整报告: [reports/2026-12-04.md](reports/2026-12-04.md)
+完整报告: [reports/2026-12-05.md](reports/2026-12-05.md)
 <!-- LATEST:END -->
 
 ## 筛查概况 Screening summary
