@@ -1,0 +1,661 @@
+{
+ "date": "2026-12-06",
+ "sources_total": 478,
+ "sources_enabled": 197,
+ "sources_ok": 179,
+ "sources_failed": 18,
+ "failed_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "hyzenpro-com",
+  "promoteindex-com",
+  "foundr-ai",
+  "verzeichnis4you-de",
+  "aiagentautomation-site",
+  "aiimagetools-io",
+  "apprater-net",
+  "blogs-collection-com",
+  "discoverly-tech",
+  "dowseai-com",
+  "listai-cc",
+  "nextweekai-com",
+  "phototoolfinder-com",
+  "trillionagent-com",
+  "webinhalt-de"
+ ],
+ "flagged_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "hyzenpro-com",
+  "promoteindex-com",
+  "foundr-ai",
+  "verzeichnis4you-de",
+  "aiagentautomation-site",
+  "aiimagetools-io",
+  "apprater-net",
+  "discoverly-tech",
+  "dowseai-com",
+  "listai-cc",
+  "nextweekai-com",
+  "phototoolfinder-com",
+  "trillionagent-com",
+  "webinhalt-de"
+ ],
+ "new_today": 1392,
+ "new_today_unique": 1295,
+ "ai_share_today": 0.22,
+ "ai_share_30d": 0.24,
+ "niche_terms": [
+  {
+   "term": "holiday group card",
+   "count": 2,
+   "sources": 2,
+   "ratio": 107.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "Wishes From Friends: Holiday Group Cards Your Friends Fill —",
+     "url": "https://nothumansearch.ai/site/wishesfromfriends.com"
+    },
+    {
+     "name": "Wishes From Friends",
+     "url": "https://wishesfromfriends.com/"
+    }
+   ]
+  },
+  {
+   "term": "profit margin calculator",
+   "count": 2,
+   "sources": 2,
+   "ratio": 107.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "Swavent Free Finance Tools",
+     "url": "https://whatareyoubuilding.ai/product/swavent-free-finance-tools"
+    },
+    {
+     "name": "3D Print Price Calc",
+     "url": "https://3dprintpricecalc.com/"
+    }
+   ]
+  },
+  {
+   "term": "side button scroll",
+   "count": 2,
+   "sources": 2,
+   "ratio": 107.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "YuvalGG Mouse Test",
+     "url": "https://postlaunchkit.com/directory/yuvalgg-mouse-test"
+    },
+    {
+     "name": "Mouse Tester",
+     "url": "https://mousetester.me/"
+    }
+   ]
+  },
+  {
+   "term": "arabic strategy optimize",
+   "count": 2,
+   "sources": 2,
+   "ratio": 107.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "SEO Agency Qatar | Local SEO, Google Maps & AI Search",
+     "url": "https://huludirectory.com/listing/seo-agency-qatar-local-seo-google-maps-and-ai-search-2265725"
+    },
+    {
+     "name": "SEO Agency for Qatar Businesses | No Lock-In Contracts",
+     "url": "https://directory6.org/listing/seo-agency-for-qatar-businesses-no-lock-in-contracts-729195"
+    }
+   ]
+  },
+  {
+   "term": "authentic indian wellness",
+   "count": 2,
+   "sources": 2,
+   "ratio": 107.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "Buy Sattu Powder Online in India",
+     "url": "https://exampledir.com/listing/buy-sattu-powder-online-in-india-317313"
+    },
+    {
+     "name": "Sattu Powder Online in India",
+     "url": "https://huludirectory.com/listing/sattu-powder-online-in-india-2265676"
+    }
+   ]
+  },
+  {
+   "term": "chatgpt whatsapp imessage",
+   "count": 2,
+   "sources": 3,
+   "ratio": 107.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "AIChatWrapped",
+     "url": "https://aichatwrapped.com/"
+    },
+    {
+     "name": "AIChatWrapped Private 2026 Chat Wrapped for ChatGPT, WhatsAp",
+     "url": "https://thehackstack.com/s/aichatwrapped"
+    }
+   ]
+  },
+  {
+   "term": "check vehicle availability",
+   "count": 2,
+   "sources": 2,
+   "ratio": 107.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "Self drive XUV700 rental in Hitec City",
+     "url": "https://huludirectory.com/listing/self-drive-xuv700-rental-in-hitec-city-2265690"
+    },
+    {
+     "name": "Self drive car for rent Hyderabad",
+     "url": "https://exampledir.com/listing/self-drive-car-for-rent-hyderabad-317300"
+    }
+   ]
+  },
+  {
+   "term": "family name group",
+   "count": 2,
+   "sources": 3,
+   "ratio": 107.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "CustomChristmasSong",
+     "url": "https://customchristmassong.com/"
+    },
+    {
+     "name": "CustomChristmasSong Turn family names & group jokes into a s",
+     "url": "https://thehackstack.com/s/customchristmassong"
+    }
+   ]
+  },
+  {
+   "term": "hdr setting calculator",
+   "count": 2,
+   "sources": 2,
+   "ratio": 107.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "VI Mapper GTA 6 HDR Settings Calculator",
+     "url": "https://postlaunchkit.com/directory/vi-mapper-gta-6-hdr-settings-calculator"
+    },
+    {
+     "name": "VI Mapper",
+     "url": "https://zearches.com/site/gaming-esports/vimapper-com-5db472cceb"
+    }
+   ]
+  },
+  {
+   "term": "image prompt library",
+   "count": 2,
+   "sources": 2,
+   "ratio": 107.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "Lovimg",
+     "url": "https://lovimg.com/"
+    },
+    {
+     "name": "Gpt Image Hub Image Prompt Library",
+     "url": "https://yo.directory/tool/gpt-image-hub-image-prompt-library"
+    }
+   ]
+  },
+  {
+   "term": "oklahoma city edmond",
+   "count": 2,
+   "sources": 3,
+   "ratio": 107.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "OKC Mobile Auto",
+     "url": "https://aweblist.org/listing/okc-mobile-auto-982248"
+    },
+    {
+     "name": "OKC Mobile Mechanic",
+     "url": "https://aweblist.org/listing/okc-mobile-mechanic-982245"
+    }
+   ]
+  },
+  {
+   "term": "planetary transit horoscope",
+   "count": 2,
+   "sources": 4,
+   "ratio": 107.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "2027 Astrology",
+     "url": "https://azn8.com/listing/2027-astrology"
+    },
+    {
+     "name": "2027 Astrology Real 2027 planetary transits, horoscopes & 30",
+     "url": "https://thehackstack.com/s/2027astrology"
+    }
+   ]
+  },
+  {
+   "term": "printable tattoo stencil",
+   "count": 3,
+   "sources": 4,
+   "ratio": 54.0,
+   "new": false,
+   "examples": [
+    {
+     "name": "Stencil Maker - Tattoo Stencil Maker for Photos",
+     "url": "https://exampledir.com/listing/stencil-maker--tattoo-stencil-maker-for-photos-317315"
+    },
+    {
+     "name": "Tattoo Stencil Maker",
+     "url": "https://postlaunchkit.com/directory/tattoo-stencil-maker"
+    },
+    {
+     "name": "Tattoo Stencil AI",
+     "url": "https://tattoostencil.ink/"
+    }
+   ]
+  },
+  {
+   "term": "post quantum",
+   "count": 5,
+   "sources": 2,
+   "ratio": 38.5,
+   "new": false,
+   "examples": [
+    {
+     "name": "Quoting Joint statement from OpenAI and Anthropic",
+     "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic"
+    },
+    {
+     "name": "Joint statement from Anthropic and OpenAI on recent advances",
+     "url": "https://anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+     "name": "Joint statement from OpenAI and Anthropic on recent advances",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    }
+   ]
+  },
+  {
+   "term": "bingo maker",
+   "count": 2,
+   "sources": 2,
+   "ratio": 107.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "2027 Astrology",
+     "url": "https://whatareyoubuilding.ai/product/2027-astrology"
+    },
+    {
+     "name": "2027 Goals Bingo Maker Client-side 2027 bingo card studio wi",
+     "url": "https://thehackstack.com/s/2027goalsbingo"
+    }
+   ]
+  }
+ ],
+ "new_terms": [
+  {
+   "term": "chasing vanity traffic",
+   "count": 2,
+   "sources": 2,
+   "ratio": 107.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "SEO Agency Qatar | Local SEO, Google Maps & AI Search",
+     "url": "https://huludirectory.com/listing/seo-agency-qatar-local-seo-google-maps-and-ai-search-2265725"
+    },
+    {
+     "name": "SEO Agency for Qatar Businesses | No Lock-In Contracts",
+     "url": "https://directory6.org/listing/seo-agency-for-qatar-businesses-no-lock-in-contracts-729195"
+    }
+   ]
+  },
+  {
+   "term": "healthy beverage mixe",
+   "count": 2,
+   "sources": 2,
+   "ratio": 107.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "Buy Sattu Powder Online in India",
+     "url": "https://exampledir.com/listing/buy-sattu-powder-online-in-india-317313"
+    },
+    {
+     "name": "Sattu Powder Online in India",
+     "url": "https://huludirectory.com/listing/sattu-powder-online-in-india-2265676"
+    }
+   ]
+  },
+  {
+   "term": "name group joke",
+   "count": 2,
+   "sources": 3,
+   "ratio": 107.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "CustomChristmasSong",
+     "url": "https://customchristmassong.com/"
+    },
+    {
+     "name": "CustomChristmasSong Turn family names & group jokes into a s",
+     "url": "https://thehackstack.com/s/customchristmassong"
+    }
+   ]
+  },
+  {
+   "term": "download editable",
+   "count": 2,
+   "sources": 2,
+   "ratio": 107.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "Unlimited SVG",
+     "url": "https://whatareyoubuilding.ai/product/unlimited-svg"
+    },
+    {
+     "name": "PPTTemplate",
+     "url": "https://ppttemplate.ai/"
+    }
+   ]
+  },
+  {
+   "term": "holiday group",
+   "count": 2,
+   "sources": 2,
+   "ratio": 107.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "Wishes From Friends: Holiday Group Cards Your Friends Fill —",
+     "url": "https://nothumansearch.ai/site/wishesfromfriends.com"
+    },
+    {
+     "name": "Wishes From Friends",
+     "url": "https://wishesfromfriends.com/"
+    }
+   ]
+  },
+  {
+   "term": "live standup",
+   "count": 2,
+   "sources": 2,
+   "ratio": 107.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "Standup Tools",
+     "url": "https://zearches.com/site/software-saas/standup-tools-052d07f742"
+    },
+    {
+     "name": "Standup Tools One shared board for live standups and speaker",
+     "url": "https://thehackstack.com/s/standup"
+    }
+   ]
+  },
+  {
+   "term": "plan pro",
+   "count": 2,
+   "sources": 2,
+   "ratio": 107.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "Reverse Engineering Solutions for Electronic Products",
+     "url": "https://huludirectory.com/listing/reverse-engineering-solutions-for-electronic-products-2265682"
+    },
+    {
+     "name": "PasteQuill",
+     "url": "https://dealmyapp.com/listings/pastequill"
+    }
+   ]
+  },
+  {
+   "term": "tiktok style",
+   "count": 2,
+   "sources": 2,
+   "ratio": 107.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "MimicZip",
+     "url": "https://mimiczip.com/"
+    },
+    {
+     "name": "MorphLab",
+     "url": "https://morphlab.site/"
+    }
+   ]
+  },
+  {
+   "term": "wish tree",
+   "count": 2,
+   "sources": 3,
+   "ratio": 107.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "Deco My Tree",
+     "url": "https://postlaunchkit.com/directory/deco-my-tree"
+    },
+    {
+     "name": "Deco My Tree Christmas Arcade",
+     "url": "https://decomytree.fun/christmas-tools"
+    }
+   ]
+  },
+  {
+   "term": "300+ directory",
+   "count": 2,
+   "sources": 2,
+   "ratio": 107.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "Instarise",
+     "url": "https://instarise.today/"
+    },
+    {
+     "name": "Instarise Submit your product to 300+ directories under 24 h",
+     "url": "https://thehackstack.com/s/instarise"
+    }
+   ]
+  }
+ ],
+ "clusters": [
+  {
+   "term": "printable tattoo stencil",
+   "size": 3,
+   "sources": 4,
+   "examples": [
+    {
+     "name": "Stencil Maker - Tattoo Stencil Maker for Photos",
+     "url": "https://exampledir.com/listing/stencil-maker--tattoo-stencil-maker-for-photos-317315"
+    },
+    {
+     "name": "Tattoo Stencil AI",
+     "url": "https://tattoostencil.ink/"
+    },
+    {
+     "name": "Tattoo Stencil Maker",
+     "url": "https://postlaunchkit.com/directory/tattoo-stencil-maker"
+    }
+   ]
+  },
+  {
+   "term": "post quantum",
+   "size": 5,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Atharv SecureTech",
+     "url": "https://atharvsecuretech.com/"
+    },
+    {
+     "name": "Atharv Vault",
+     "url": "https://telanganatoday.com/bits-pilani-hyderabad-startup-launches-quantum-resistant-encryption-app"
+    },
+    {
+     "name": "Joint statement from Anthropic and OpenAI on recent advances",
+     "url": "https://anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+     "name": "Joint statement from OpenAI and Anthropic on recent advances",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    }
+   ]
+  },
+  {
+   "term": "oklahoma city",
+   "size": 4,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "OKC Battery",
+     "url": "https://aweblist.org/listing/okc-battery-982256"
+    },
+    {
+     "name": "OKC Mobile Auto",
+     "url": "https://aweblist.org/listing/okc-mobile-auto-982248"
+    },
+    {
+     "name": "OKC Mobile Mechanic",
+     "url": "https://aweblist.org/listing/okc-mobile-mechanic-982245"
+    },
+    {
+     "name": "Rapid Repair OKC",
+     "url": "https://aweblist.org/listing/rapid-repair-okc-982244"
+    }
+   ]
+  },
+  {
+   "term": "trend template",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "hollyw ai",
+     "url": "https://whatareyoubuilding.ai/product/hollyw-ai"
+    },
+    {
+     "name": "MimicZip",
+     "url": "https://mimiczip.com/"
+    },
+    {
+     "name": "Rap Blaze",
+     "url": "https://rapblaze.com/"
+    }
+   ]
+  },
+  {
+   "term": "bds construction",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Building Construction Contractors In Bhubaneswar",
+     "url": "https://aweblist.org/listing/building-construction-contractors-in-bhubaneswar-982230"
+    },
+    {
+     "name": "Premium 3BHK Apartments in Khandagiri | BDS Construction",
+     "url": "https://huludirectory.com/listing/premium-3bhk-apartments-in-khandagiri-bds-construction-2265705"
+    },
+    {
+     "name": "Real estate construction services in Bhubaneswar",
+     "url": "https://aweblist.org/listing/real-estate-construction-services-in-bhubaneswar-982231"
+    }
+   ]
+  },
+  {
+   "term": "spotify wrapped",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Audio Twin",
+     "url": "https://audiotwin.si/"
+    },
+    {
+     "name": "Find My Audio Twin",
+     "url": "https://findmyaudiotwin.net/"
+    },
+    {
+     "name": "TwinListener",
+     "url": "https://azn8.com/listing/twinlistener"
+    }
+   ]
+  },
+  {
+   "term": "audio twin",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Audio Twin",
+     "url": "https://audiotwin.si/"
+    },
+    {
+     "name": "Find My Audio Twin",
+     "url": "https://findmyaudiotwin.net/"
+    },
+    {
+     "name": "ReplayTwin - Apple Music Audio Twin",
+     "url": "https://postlaunchkit.com/directory/replaytwin-apple-music-audio-twin"
+    }
+   ]
+  },
+  {
+   "term": "download png",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Handwritingly",
+     "url": "https://whatareyoubuilding.ai/product/handwritingly"
+    },
+    {
+     "name": "Nutrition Facts Label Maker",
+     "url": "https://10015.io/tools/nutrition-facts-label-maker"
+    },
+    {
+     "name": "Star Map Generator",
+     "url": "https://10015.io/tools/star-map-generator"
+    }
+   ]
+  }
+ ],
+ "signals": [
+  "小词「holiday group card」今日 2 个产品/2 个目录：Wishes From Friends: Holiday Group Cards Your Friends Fill —、Wishes From Friends",
+  "小词「profit margin calculator」今日 2 个产品/2 个目录：Swavent Free Finance Tools、3D Print Price Calc",
+  "小词「side button scroll」今日 2 个产品/2 个目录：YuvalGG Mouse Test、Mouse Tester",
+  "同日小簇「printable tattoo stencil」3 个相似产品：Stencil Maker - Tattoo Stencil Maker for Photos、Tattoo Stencil AI、Tattoo Stencil Maker",
+  "同日小簇「post quantum」5 个相似产品：Atharv SecureTech、Atharv Vault、Joint statement from Anthropic and OpenAI on recent advances",
+  "跨目录同时出现：allofusphoto.com（5 个目录）",
+  "跨目录同时出现：lovimg.com（4 个目录）"
+ ],
+ "repo": "https://github.com/i3u8/launch-directory-radar",
+ "report_url": "https://github.com/i3u8/launch-directory-radar/blob/main/reports/2026-12-06.md",
+ "niche_groups": "- 节日社交互动与定制：holiday group card、family name group、name group joke、holiday group —— 提供节日贺卡生成及将家庭姓名、群聊梗转化为定制歌曲或内容的社交娱乐工具\n- AI图像与提示词资源库：image prompt library、download editable —— 聚合AI图像生成提示词库及可编辑的SVG、PPT等设计素材下载\n- SEO与流量优化服务：arabic strategy optimize、chasing vanity traffic —— 针对特定地区（如卡塔尔）提供本地SEO、谷歌地图优化及AI搜索策略的代理服务\n- 汽车服务与租赁：check vehicle availability、oklahoma city edmond —— 提供特定城市（如海得拉巴、俄克拉荷马城）的自驾租车查询及移动上门汽修服务\n- 健康食品与工具：authentic indian wellness、healthy beverage mixe、profit margin calculator —— 涵盖印度传统健康食品（如Sattu粉）在线购买及财务/利润计算工具\n- 生活娱乐与实用工具：planetary transit horoscope、bingo maker、live standup、printable tattoo stencil、hdr setting calculator、side button scroll、chatgpt whatsapp imessage、post quantum —— 包含占星运势、宾果卡制作、站会协作、纹身模板、HDR设置"
+}

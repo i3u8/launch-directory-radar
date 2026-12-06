@@ -7,36 +7,36 @@
 ## 最新结果 Latest
 
 <!-- LATEST:START -->
-**2026-12-05** · 新增 1452 · 监控 197 个目录（今日成功 177）
+**2026-12-06** · 新增 1392 · 监控 197 个目录（今日成功 179）
 
 聚焦小词 Top 15:
 
-- `affordable fully furnished` ×3（2 目录） 🆕：Business Center in Dubai | Offices for Rent in Deira；Business Center in Dubai | Offices for Rent in Deira, Dubai,
-- `corporate labor law` ×3（5 目录） 🆕：Corporate Labor Law Compliance & Poster Management；Enterprise Labor Law Poster Management Solutions
-- `jupiter incident ai` ×3（3 目录） 🆕：Jupiter Incident AI；2011 Jupiter Incident Ai Video Studio
-- `ellaa hotel` ×4（2 目录） 🆕：Luxury Hotel Suites and rooms in Gachibowli - Ellaa Hotels；Rocks | Best Wine & Dine Hotels in Gachibowli
-- `furnished office serviced` ×4（2 目录）：Business Center in Dubai | Offices for Rent in Deira；Business Center in Dubai | Offices for Rent in Deira, Dubai,
-- `antigravity quota reset` ×2（2 目录） 🆕：Gemini Reset；GeminiReset
-- `camera motion control` ×2（2 目录） 🆕：Orelon；Stivio
-- `preventive care plan` ×2（2 目录） 🆕：Membervet；Membervet Preventive care plans with recurring card payments
-- `santa security cam` ×2（2 目录） 🆕：CaughtOnSantaCam；CaughtOnSantaCam Turn your room photo into 3:14 AM Santa sec
-- `300+ apartment mixed` ×2（5 目录） 🆕：Allison Chapleau - San Francisco Multi-Unit & Commercial Rea；Francisco Multi-Unit & Commercial Real Estate Agent | Compas
-- `bis hallmarked gold` ×2（2 目录） 🆕：best jewellery shop kolkata；gold jewellery shop kolkata
-- `fully furnished serviced` ×2（2 目录） 🆕：Office Space for Rent in Dubai | Serviced, Shared & Furnishe；Low Cost Business Center in Dubai - Affordable Rental Office
-- `industrial storage rack` ×2（2 目录） 🆕：Premium Quality Industrial Storage Racks in Delhi；Affordable Industrial Storage Racks in Delhi
-- `instagram reel video` ×2（2 目录） 🆕：TextTranscript；SuperIns
-- `mcp config audit` ×2（2 目录） 🆕：MCP Config Audit — score 60/100 (developer)；Mcp Config Audit
+- `holiday group card` ×2（2 目录） 🆕：Wishes From Friends: Holiday Group Cards Your Friends Fill —；Wishes From Friends
+- `profit margin calculator` ×2（2 目录） 🆕：Swavent Free Finance Tools；3D Print Price Calc
+- `side button scroll` ×2（2 目录） 🆕：YuvalGG Mouse Test；Mouse Tester
+- `arabic strategy optimize` ×2（2 目录） 🆕：SEO Agency Qatar | Local SEO, Google Maps & AI Search；SEO Agency for Qatar Businesses | No Lock-In Contracts
+- `authentic indian wellness` ×2（2 目录） 🆕：Buy Sattu Powder Online in India；Sattu Powder Online in India
+- `chatgpt whatsapp imessage` ×2（3 目录） 🆕：AIChatWrapped；AIChatWrapped Private 2026 Chat Wrapped for ChatGPT, WhatsAp
+- `check vehicle availability` ×2（2 目录） 🆕：Self drive XUV700 rental in Hitec City；Self drive car for rent Hyderabad
+- `family name group` ×2（3 目录） 🆕：CustomChristmasSong；CustomChristmasSong Turn family names & group jokes into a s
+- `hdr setting calculator` ×2（2 目录） 🆕：VI Mapper GTA 6 HDR Settings Calculator；VI Mapper
+- `image prompt library` ×2（2 目录） 🆕：Lovimg；Gpt Image Hub Image Prompt Library
+- `oklahoma city edmond` ×2（3 目录） 🆕：OKC Mobile Auto；OKC Mobile Mechanic
+- `planetary transit horoscope` ×2（4 目录） 🆕：2027 Astrology；2027 Astrology Real 2027 planetary transits, horoscopes & 30
+- `printable tattoo stencil` ×3（4 目录）：Stencil Maker - Tattoo Stencil Maker for Photos；Tattoo Stencil Maker
+- `post quantum` ×5（2 目录）：Quoting Joint statement from OpenAI and Anthropic；Joint statement from Anthropic and OpenAI on recent advances
+- `bingo maker` ×2（2 目录） 🆕：2027 Astrology；2027 Goals Bingo Maker Client-side 2027 bingo card studio wi
 
 微赛道归纳:
 
-- 迪拜商务办公空间：affordable fully furnished、furnished office serviced、fully furnished serviced、coworking desk virtual、office space meeting —— 提供迪拜地区带家具、共享及虚拟办公服务的商务中心租赁。
-- 企业合规与法律海报：corporate labor law、law poster multi —— 面向企业客户提供劳动法合规咨询及多语言法律海报管理解决方案。
-- AI视频与创意工具：jupiter incident ai、camera motion control、instagram reel video、santa security cam、security cam video —— 涵盖AI视频生成、相机运动控制、Instagram短视频制作及趣味安全摄像头视频特效。
-- 多单元商业地产：300+ apartment mixed、commercial building sold —— 专注于旧金山等多单元住宅及商业建筑的房地产代理与销售服务。
-- 认证黄金珠宝：bis hallmarked gold、gold igi certified —— 提供经过BIS印记认证或IGI认证的黄金珠宝销售服务。
-- 工业仓储与预防性护理：industrial storage rack、preventive care plan —— 分别提供德里工业仓储货架销售及宠物预防性护理订阅计划。
+- 节日社交互动与定制：holiday group card、family name group、name group joke、holiday group —— 提供节日贺卡生成及将家庭姓名、群聊梗转化为定制歌曲或内容的社交娱乐工具
+- AI图像与提示词资源库：image prompt library、download editable —— 聚合AI图像生成提示词库及可编辑的SVG、PPT等设计素材下载
+- SEO与流量优化服务：arabic strategy optimize、chasing vanity traffic —— 针对特定地区（如卡塔尔）提供本地SEO、谷歌地图优化及AI搜索策略的代理服务
+- 汽车服务与租赁：check vehicle availability、oklahoma city edmond —— 提供特定城市（如海得拉巴、俄克拉荷马城）的自驾租车查询及移动上门汽修服务
+- 健康食品与工具：authentic indian wellness、healthy beverage mixe、profit margin calculator —— 涵盖印度传统健康食品（如Sattu粉）在线购买及财务/利润计算工具
+- 生活娱乐与实用工具：planetary transit horoscope、bingo maker、live standup、printable tattoo stencil、hdr setting calculator、side button scroll、chatgpt whatsapp imessage、post quantum —— 包含占星运势、宾果卡制作、站会协作、纹身模板、HDR设置
 
-完整报告: [reports/2026-12-05.md](reports/2026-12-05.md)
+完整报告: [reports/2026-12-06.md](reports/2026-12-06.md)
 <!-- LATEST:END -->
 
 ## 筛查概况 Screening summary
