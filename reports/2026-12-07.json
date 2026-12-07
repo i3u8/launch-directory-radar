@@ -1,0 +1,663 @@
+{
+ "date": "2026-12-07",
+ "sources_total": 478,
+ "sources_enabled": 197,
+ "sources_ok": 168,
+ "sources_failed": 29,
+ "failed_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "hotweburls-com",
+  "marketinginternetdirectory-com",
+  "promotebusinessdirectory-com",
+  "sitelike-org",
+  "siteswebdirectory-com",
+  "submissionwebdirectory-com",
+  "usalistingdirectory-com",
+  "hyzenpro-com",
+  "promoteindex-com",
+  "bestaitools-com",
+  "foundr-ai",
+  "startups-snapmunk-com",
+  "verzeichnis4you-de",
+  "aiagentautomation-site",
+  "aiimagetools-io",
+  "apprater-net",
+  "discoverly-tech",
+  "dowseai-com"
+ ],
+ "flagged_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "hyzenpro-com",
+  "promoteindex-com",
+  "foundr-ai",
+  "verzeichnis4you-de",
+  "aiagentautomation-site",
+  "aiimagetools-io",
+  "apprater-net",
+  "discoverly-tech",
+  "dowseai-com",
+  "listai-cc",
+  "nextweekai-com",
+  "phototoolfinder-com",
+  "trillionagent-com",
+  "webinhalt-de"
+ ],
+ "new_today": 1405,
+ "new_today_unique": 1275,
+ "ai_share_today": 0.23,
+ "ai_share_30d": 0.24,
+ "niche_terms": [
+  {
+   "term": "sheryian coding school",
+   "count": 3,
+   "sources": 2,
+   "ratio": 163.4,
+   "new": true,
+   "examples": [
+    {
+     "name": "Sheryians Coding School",
+     "url": "https://sheryians.com/"
+    },
+    {
+     "name": "Sheryians Coding School Coding courses in India with placeme",
+     "url": "https://thehackstack.com/s/sheryians-5"
+    },
+    {
+     "name": "Sheryians Coding School Industry-ready developers trained in",
+     "url": "https://thehackstack.com/s/sheryians-4"
+    }
+   ]
+  },
+  {
+   "term": "advent calendar friend",
+   "count": 2,
+   "sources": 2,
+   "ratio": 108.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "Advent With Friends Notes",
+     "url": "https://adventwithfriendsnotes.com/"
+    },
+    {
+     "name": "CheerSeal",
+     "url": "https://postlaunchkit.com/directory/cheerseal"
+    }
+   ]
+  },
+  {
+   "term": "natural turkish voice",
+   "count": 2,
+   "sources": 4,
+   "ratio": 108.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "Quillo",
+     "url": "https://whatareyoubuilding.ai/product/quillo"
+    },
+    {
+     "name": "Quillo Listen to your PDFs in natural Turkish voice 💬 0 Comm",
+     "url": "https://thehackstack.com/s/quillo"
+    }
+   ]
+  },
+  {
+   "term": "commercial washroom designed",
+   "count": 2,
+   "sources": 2,
+   "ratio": 108.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "Mirror Defogger Supplier in Gurugram | Prox Synergy",
+     "url": "https://aweblist.org/listing/mirror-defogger-supplier-in-gurugram-prox-synergy-982454"
+    },
+    {
+     "name": "Urinal Sensor Flusher for Your luxury Washroom & Holets",
+     "url": "https://directory6.org/listing/urinal-sensor-flusher-for-your-luxury-washroom-and-holets-729413"
+    }
+   ]
+  },
+  {
+   "term": "configurable duration framing",
+   "count": 2,
+   "sources": 2,
+   "ratio": 108.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "MAGI-2",
+     "url": "https://zearches.com/site/software-saas/magi-2-ai-net-211b84a5f7"
+    },
+    {
+     "name": "MAGI-2 AI Video Generator",
+     "url": "https://a2place.com/listing/magi-2-ai-video-generator-719778"
+    }
+   ]
+  },
+  {
+   "term": "conversion focused woocommerce",
+   "count": 2,
+   "sources": 2,
+   "ratio": 108.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "XLPlugins",
+     "url": "https://xlplugins.com/"
+    },
+    {
+     "name": "XLPlugins Conversion-focused WooCommerce plugins for store o",
+     "url": "https://thehackstack.com/s/xlplugins-4"
+    }
+   ]
+  },
+  {
+   "term": "cultgrowth strategy call",
+   "count": 2,
+   "sources": 2,
+   "ratio": 108.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "CultGrowth Strategy Call",
+     "url": "https://whatareyoubuilding.ai/product/cultgrowth-strategy-call"
+    },
+    {
+     "name": "CultGrowth Strategy Call Conversion strategy calls for busin",
+     "url": "https://thehackstack.com/s/cultgrowth"
+    }
+   ]
+  },
+  {
+   "term": "hosting cloud vps",
+   "count": 2,
+   "sources": 2,
+   "ratio": 108.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "Webyne",
+     "url": "https://postlaunchkit.com/directory/webyne"
+    },
+    {
+     "name": "Webyne Data Centre Private Limited",
+     "url": "https://webyne.com/"
+    }
+   ]
+  },
+  {
+   "term": "photo verified independent",
+   "count": 2,
+   "sources": 2,
+   "ratio": 108.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "Call Girls in Rishikesh | Rishikesh Call Girl Service",
+     "url": "https://huludirectory.com/listing/call-girls-in-rishikesh-rishikesh-call-girl-service-2265837"
+    },
+    {
+     "name": "Call Girls in Rishikesh | Rishikesh Escorts",
+     "url": "https://aweblist.org/listing/call-girls-in-rishikesh-rishikesh-escorts-982449"
+    }
+   ]
+  },
+  {
+   "term": "rate quantity limit",
+   "count": 2,
+   "sources": 2,
+   "ratio": 108.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "AllSocialTrade",
+     "url": "https://exampledir.com/listing/allsocialtrade-317390"
+    },
+    {
+     "name": "FollowersssBuy",
+     "url": "https://exampledir.com/listing/followersssbuy-317389"
+    }
+   ]
+  },
+  {
+   "term": "tarapur midc india",
+   "count": 2,
+   "sources": 2,
+   "ratio": 108.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "Meyonex",
+     "url": "https://meyonex.com/"
+    },
+    {
+     "name": "Meyonex Tablets, capsules and sachets made in Tarapur MIDC, ",
+     "url": "https://thehackstack.com/s/meyonex"
+    }
+   ]
+  },
+  {
+   "term": "travel esim comparison",
+   "count": 2,
+   "sources": 2,
+   "ratio": 108.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "eSIMAdvice",
+     "url": "https://whatareyoubuilding.ai/product/esimadvice"
+    },
+    {
+     "name": "eSimNinja",
+     "url": "https://esimninja.com/"
+    }
+   ]
+  },
+  {
+   "term": "osh state university",
+   "count": 3,
+   "sources": 2,
+   "ratio": 54.5,
+   "new": false,
+   "examples": [
+    {
+     "name": "Apply for MBBS at Osh state university in Kyrgyzstan",
+     "url": "https://huludirectory.com/listing/apply-for-mbbs-at-osh-state-university-in-kyrgyzstan-2265807"
+    },
+    {
+     "name": "Explore MBBS Admission at Osh state university",
+     "url": "https://exampledir.com/listing/explore-mbbs-admission-at-osh-state-university-317383"
+    },
+    {
+     "name": "Student Guidance for Osh state university MBBS Admission",
+     "url": "https://huludirectory.com/listing/student-guidance-for-osh-state-university-mbbs-admission-2265808"
+    }
+   ]
+  },
+  {
+   "term": "calculation runs",
+   "count": 2,
+   "sources": 2,
+   "ratio": 108.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "IBAN Rechner",
+     "url": "https://whatareyoubuilding.ai/product/iban-rechner"
+    },
+    {
+     "name": "CalcMatrixPro",
+     "url": "https://zearches.com/site/resources-directories/calcmatrixpro-site-873df8d8d2"
+    }
+   ]
+  },
+  {
+   "term": "publishe plain english",
+   "count": 2,
+   "sources": 2,
+   "ratio": 36.3,
+   "new": false,
+   "examples": [
+    {
+     "name": "FactTrail",
+     "url": "https://aweblist.org/listing/facttrail-982458"
+    },
+    {
+     "name": "Web Hosting Dorks",
+     "url": "https://zearches.com/site/tech-gadgets/webhostingdorks-com-b5c987128b"
+    }
+   ]
+  }
+ ],
+ "new_terms": [
+  {
+   "term": "focused woocommerce plugin",
+   "count": 2,
+   "sources": 2,
+   "ratio": 108.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "XLPlugins",
+     "url": "https://xlplugins.com/"
+    },
+    {
+     "name": "XLPlugins Conversion-focused WooCommerce plugins for store o",
+     "url": "https://thehackstack.com/s/xlplugins-4"
+    }
+   ]
+  },
+  {
+   "term": "verified independent call",
+   "count": 2,
+   "sources": 2,
+   "ratio": 108.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "Call Girls in Rishikesh | Rishikesh Call Girl Service",
+     "url": "https://huludirectory.com/listing/call-girls-in-rishikesh-rishikesh-call-girl-service-2265837"
+    },
+    {
+     "name": "Call Girls in Rishikesh | Rishikesh Escorts",
+     "url": "https://aweblist.org/listing/call-girls-in-rishikesh-rishikesh-escorts-982449"
+    }
+   ]
+  },
+  {
+   "term": "coding school",
+   "count": 3,
+   "sources": 2,
+   "ratio": 163.4,
+   "new": true,
+   "examples": [
+    {
+     "name": "Sheryians Coding School",
+     "url": "https://sheryians.com/"
+    },
+    {
+     "name": "Sheryians Coding School Coding courses in India with placeme",
+     "url": "https://thehackstack.com/s/sheryians-5"
+    },
+    {
+     "name": "Sheryians Coding School Industry-ready developers trained in",
+     "url": "https://thehackstack.com/s/sheryians-4"
+    }
+   ]
+  },
+  {
+   "term": "calendar friend",
+   "count": 2,
+   "sources": 2,
+   "ratio": 108.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "Advent With Friends Notes",
+     "url": "https://adventwithfriendsnotes.com/"
+    },
+    {
+     "name": "CheerSeal",
+     "url": "https://postlaunchkit.com/directory/cheerseal"
+    }
+   ]
+  },
+  {
+   "term": "esim comparison",
+   "count": 2,
+   "sources": 2,
+   "ratio": 108.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "eSIMAdvice",
+     "url": "https://whatareyoubuilding.ai/product/esimadvice"
+    },
+    {
+     "name": "eSimNinja",
+     "url": "https://esimninja.com/"
+    }
+   ]
+  },
+  {
+   "term": "natural turkish",
+   "count": 2,
+   "sources": 4,
+   "ratio": 108.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "Quillo",
+     "url": "https://whatareyoubuilding.ai/product/quillo"
+    },
+    {
+     "name": "Quillo Listen to your PDFs in natural Turkish voice 💬 0 Comm",
+     "url": "https://thehackstack.com/s/quillo"
+    }
+   ]
+  },
+  {
+   "term": "animated reveal",
+   "count": 2,
+   "sources": 2,
+   "ratio": 108.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "BeforeAfterPhotoMaker",
+     "url": "https://dealmyapp.com/listings/beforeafterphotomaker"
+    },
+    {
+     "name": "Digital Love Letter",
+     "url": "https://postlaunchkit.com/directory/digital-love-letter-2"
+    }
+   ]
+  },
+  {
+   "term": "campaign ends",
+   "count": 2,
+   "sources": 2,
+   "ratio": 108.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "Kathart Studios",
+     "url": "https://kathart.studio/"
+    },
+    {
+     "name": "Kathart Studios Brands that hold their ground after the camp",
+     "url": "https://thehackstack.com/s/kathart"
+    }
+   ]
+  },
+  {
+   "term": "celebrate india",
+   "count": 2,
+   "sources": 2,
+   "ratio": 108.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "Best Indian Restaurant In Surrey BC | cuisine",
+     "url": "https://exampledir.com/listing/best-indian-restaurant-in-surrey-bc-cuisine-317401"
+    },
+    {
+     "name": "Indian Cuisine Surrey BC | cuisine",
+     "url": "https://exampledir.com/listing/indian-cuisine-surrey-bc--cuisine-317397"
+    }
+   ]
+  },
+  {
+   "term": "commercial washroom",
+   "count": 2,
+   "sources": 2,
+   "ratio": 108.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "Mirror Defogger Supplier in Gurugram | Prox Synergy",
+     "url": "https://aweblist.org/listing/mirror-defogger-supplier-in-gurugram-prox-synergy-982454"
+    },
+    {
+     "name": "Urinal Sensor Flusher for Your luxury Washroom & Holets",
+     "url": "https://directory6.org/listing/urinal-sensor-flusher-for-your-luxury-washroom-and-holets-729413"
+    }
+   ]
+  }
+ ],
+ "clusters": [
+  {
+   "term": "sheryian coding school",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Sheryians Coding School",
+     "url": "https://sheryians.com/"
+    },
+    {
+     "name": "Sheryians Coding School Coding courses in India with placeme",
+     "url": "https://thehackstack.com/s/sheryians-5"
+    },
+    {
+     "name": "Sheryians Coding School Industry-ready developers trained in",
+     "url": "https://thehackstack.com/s/sheryians-4"
+    }
+   ]
+  },
+  {
+   "term": "osh state university",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Apply for MBBS at Osh state university in Kyrgyzstan",
+     "url": "https://huludirectory.com/listing/apply-for-mbbs-at-osh-state-university-in-kyrgyzstan-2265807"
+    },
+    {
+     "name": "Explore MBBS Admission at Osh state university",
+     "url": "https://exampledir.com/listing/explore-mbbs-admission-at-osh-state-university-317383"
+    },
+    {
+     "name": "Student Guidance for Osh state university MBBS Admission",
+     "url": "https://huludirectory.com/listing/student-guidance-for-osh-state-university-mbbs-admission-2265808"
+    }
+   ]
+  },
+  {
+   "term": "b2b saas",
+   "size": 7,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "CommunityTracker",
+     "url": "https://communitytracker.ai/"
+    },
+    {
+     "name": "Healthcare with AI",
+     "url": "https://healthcarewithai.cloud/"
+    },
+    {
+     "name": "King AI",
+     "url": "https://usekingai.com/"
+    },
+    {
+     "name": "NosHost",
+     "url": "https://noshost.com/"
+    }
+   ]
+  },
+  {
+   "term": "locally owned",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Clean This Mess Junk Removal",
+     "url": "https://a2place.com/listing/clean-this-mess-junk-removal-719768"
+    },
+    {
+     "name": "Guardian Door & Gate",
+     "url": "https://aweblist.org/listing/guardian-door-and-gate-982446"
+    },
+    {
+     "name": "Pepi's Pest Control",
+     "url": "https://zearches.com/site/local-services/pepispestcontrol-com-au-f68372de19"
+    }
+   ]
+  },
+  {
+   "term": "data centre",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "ISO 20000-1 Certification in Denver",
+     "url": "https://aweblist.org/listing/iso-20000-1-certification-in-denver-982452"
+    },
+    {
+     "name": "Webyne",
+     "url": "https://postlaunchkit.com/directory/webyne"
+    },
+    {
+     "name": "Webyne Data Centre Private Limited",
+     "url": "https://webyne.com/"
+    }
+   ]
+  },
+  {
+   "term": "asset management",
+   "size": 3,
+   "sources": 4,
+   "examples": [
+    {
+     "name": "Assetly",
+     "url": "https://postlaunchkit.com/directory/assetly"
+    },
+    {
+     "name": "Can the best mutual fund software in India combine FD, NPS, ",
+     "url": "https://aweblist.org/listing/can-the-best-mutual-fund-software-in-india-combine-fd-nps-and-mf-data-982428"
+    },
+    {
+     "name": "NeuPortal",
+     "url": "https://agentic.ai/t/neuportal"
+    }
+   ]
+  },
+  {
+   "term": "ai manga",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "AI Manga Colorizer: Add automatic color to black-and-white m",
+     "url": "https://saasolution.io/tool/ai-manga-colorizer"
+    },
+    {
+     "name": "Ai Manga Translator 4",
+     "url": "https://navs.site/website/ai-manga-translator-4"
+    },
+    {
+     "name": "Ai Manga Translator Online",
+     "url": "https://aiagentsdirectory.com/agent/ai-manga-translator-online"
+    }
+   ]
+  },
+  {
+   "term": "stylish name",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Free Fire Stylish Name Generator",
+     "url": "https://10015.io/tools/free-fire-stylish-name"
+    },
+    {
+     "name": "PUBG Stylish Name Generator",
+     "url": "https://10015.io/tools/pubg-stylish-name"
+    },
+    {
+     "name": "Stylish Name Checker",
+     "url": "https://pwa.directory/directory/stylish-name-checker"
+    }
+   ]
+  }
+ ],
+ "signals": [
+  "小词「sheryian coding school」今日 3 个产品/2 个目录：Sheryians Coding School、Sheryians Coding School Coding courses in India with placeme",
+  "小词「advent calendar friend」今日 2 个产品/2 个目录：Advent With Friends Notes、CheerSeal",
+  "小词「natural turkish voice」今日 2 个产品/4 个目录：Quillo、Quillo Listen to your PDFs in natural Turkish voice 💬 0 Comm",
+  "同日小簇「sheryian coding school」3 个相似产品：Sheryians Coding School、Sheryians Coding School Coding courses in India with placeme、Sheryians Coding School Industry-ready developers trained in",
+  "同日小簇「osh state university」3 个相似产品：Apply for MBBS at Osh state university in Kyrgyzstan、Explore MBBS Admission at Osh state university、Student Guidance for Osh state university MBBS Admission",
+  "跨目录同时出现：agenttaste.dev（5 个目录）",
+  "跨目录同时出现：derivativecalculatorai.com（3 个目录）"
+ ],
+ "repo": "https://github.com/i3u8/launch-directory-radar",
+ "report_url": "https://github.com/i3u8/launch-directory-radar/blob/main/reports/2026-12-07.md",
+ "niche_groups": "- coding school：sheryian coding school、coding school —— 提供面向印度的编程课程及就业导向培训服务\n- advent calendar friend：advent calendar friend、calendar friend —— 提供节日倒数日历相关的社交互动或礼品记录工具\n- natural turkish voice：natural turkish voice、natural turkish —— 提供使用自然土耳其语语音朗读PDF等文档的AI工具\n- commercial washroom designed：commercial washroom designed —— 提供商用卫生间硬件（如防雾镜、感应冲水器）的供应与设计方案\n- configurable duration framing：configurable duration framing —— 提供可自定义视频时长框架的AI视频生成工具\n- conversion focused woocommerce：conversion focused woocommerce、focused woocommerce plugin —— 提供旨在提升转化率及优化商店运营的WooCommerce插件"
+}

@@ -7,36 +7,36 @@
 ## 最新结果 Latest
 
 <!-- LATEST:START -->
-**2026-12-06** · 新增 1392 · 监控 197 个目录（今日成功 179）
+**2026-12-07** · 新增 1405 · 监控 197 个目录（今日成功 168）
 
 聚焦小词 Top 15:
 
-- `holiday group card` ×2（2 目录） 🆕：Wishes From Friends: Holiday Group Cards Your Friends Fill —；Wishes From Friends
-- `profit margin calculator` ×2（2 目录） 🆕：Swavent Free Finance Tools；3D Print Price Calc
-- `side button scroll` ×2（2 目录） 🆕：YuvalGG Mouse Test；Mouse Tester
-- `arabic strategy optimize` ×2（2 目录） 🆕：SEO Agency Qatar | Local SEO, Google Maps & AI Search；SEO Agency for Qatar Businesses | No Lock-In Contracts
-- `authentic indian wellness` ×2（2 目录） 🆕：Buy Sattu Powder Online in India；Sattu Powder Online in India
-- `chatgpt whatsapp imessage` ×2（3 目录） 🆕：AIChatWrapped；AIChatWrapped Private 2026 Chat Wrapped for ChatGPT, WhatsAp
-- `check vehicle availability` ×2（2 目录） 🆕：Self drive XUV700 rental in Hitec City；Self drive car for rent Hyderabad
-- `family name group` ×2（3 目录） 🆕：CustomChristmasSong；CustomChristmasSong Turn family names & group jokes into a s
-- `hdr setting calculator` ×2（2 目录） 🆕：VI Mapper GTA 6 HDR Settings Calculator；VI Mapper
-- `image prompt library` ×2（2 目录） 🆕：Lovimg；Gpt Image Hub Image Prompt Library
-- `oklahoma city edmond` ×2（3 目录） 🆕：OKC Mobile Auto；OKC Mobile Mechanic
-- `planetary transit horoscope` ×2（4 目录） 🆕：2027 Astrology；2027 Astrology Real 2027 planetary transits, horoscopes & 30
-- `printable tattoo stencil` ×3（4 目录）：Stencil Maker - Tattoo Stencil Maker for Photos；Tattoo Stencil Maker
-- `post quantum` ×5（2 目录）：Quoting Joint statement from OpenAI and Anthropic；Joint statement from Anthropic and OpenAI on recent advances
-- `bingo maker` ×2（2 目录） 🆕：2027 Astrology；2027 Goals Bingo Maker Client-side 2027 bingo card studio wi
+- `sheryian coding school` ×3（2 目录） 🆕：Sheryians Coding School；Sheryians Coding School Coding courses in India with placeme
+- `advent calendar friend` ×2（2 目录） 🆕：Advent With Friends Notes；CheerSeal
+- `natural turkish voice` ×2（4 目录） 🆕：Quillo；Quillo Listen to your PDFs in natural Turkish voice 💬 0 Comm
+- `commercial washroom designed` ×2（2 目录） 🆕：Mirror Defogger Supplier in Gurugram | Prox Synergy；Urinal Sensor Flusher for Your luxury Washroom & Holets
+- `configurable duration framing` ×2（2 目录） 🆕：MAGI-2；MAGI-2 AI Video Generator
+- `conversion focused woocommerce` ×2（2 目录） 🆕：XLPlugins；XLPlugins Conversion-focused WooCommerce plugins for store o
+- `cultgrowth strategy call` ×2（2 目录） 🆕：CultGrowth Strategy Call；CultGrowth Strategy Call Conversion strategy calls for busin
+- `hosting cloud vps` ×2（2 目录） 🆕：Webyne；Webyne Data Centre Private Limited
+- `photo verified independent` ×2（2 目录） 🆕：Call Girls in Rishikesh | Rishikesh Call Girl Service；Call Girls in Rishikesh | Rishikesh Escorts
+- `rate quantity limit` ×2（2 目录） 🆕：AllSocialTrade；FollowersssBuy
+- `tarapur midc india` ×2（2 目录） 🆕：Meyonex；Meyonex Tablets, capsules and sachets made in Tarapur MIDC, 
+- `travel esim comparison` ×2（2 目录） 🆕：eSIMAdvice；eSimNinja
+- `osh state university` ×3（2 目录）：Apply for MBBS at Osh state university in Kyrgyzstan；Explore MBBS Admission at Osh state university
+- `calculation runs` ×2（2 目录） 🆕：IBAN Rechner；CalcMatrixPro
+- `publishe plain english` ×2（2 目录）：FactTrail；Web Hosting Dorks
 
 微赛道归纳:
 
-- 节日社交互动与定制：holiday group card、family name group、name group joke、holiday group —— 提供节日贺卡生成及将家庭姓名、群聊梗转化为定制歌曲或内容的社交娱乐工具
-- AI图像与提示词资源库：image prompt library、download editable —— 聚合AI图像生成提示词库及可编辑的SVG、PPT等设计素材下载
-- SEO与流量优化服务：arabic strategy optimize、chasing vanity traffic —— 针对特定地区（如卡塔尔）提供本地SEO、谷歌地图优化及AI搜索策略的代理服务
-- 汽车服务与租赁：check vehicle availability、oklahoma city edmond —— 提供特定城市（如海得拉巴、俄克拉荷马城）的自驾租车查询及移动上门汽修服务
-- 健康食品与工具：authentic indian wellness、healthy beverage mixe、profit margin calculator —— 涵盖印度传统健康食品（如Sattu粉）在线购买及财务/利润计算工具
-- 生活娱乐与实用工具：planetary transit horoscope、bingo maker、live standup、printable tattoo stencil、hdr setting calculator、side button scroll、chatgpt whatsapp imessage、post quantum —— 包含占星运势、宾果卡制作、站会协作、纹身模板、HDR设置
+- coding school：sheryian coding school、coding school —— 提供面向印度的编程课程及就业导向培训服务
+- advent calendar friend：advent calendar friend、calendar friend —— 提供节日倒数日历相关的社交互动或礼品记录工具
+- natural turkish voice：natural turkish voice、natural turkish —— 提供使用自然土耳其语语音朗读PDF等文档的AI工具
+- commercial washroom designed：commercial washroom designed —— 提供商用卫生间硬件（如防雾镜、感应冲水器）的供应与设计方案
+- configurable duration framing：configurable duration framing —— 提供可自定义视频时长框架的AI视频生成工具
+- conversion focused woocommerce：conversion focused woocommerce、focused woocommerce plugin —— 提供旨在提升转化率及优化商店运营的WooCommerce插件
 
-完整报告: [reports/2026-12-06.md](reports/2026-12-06.md)
+完整报告: [reports/2026-12-07.md](reports/2026-12-07.md)
 <!-- LATEST:END -->
 
 ## 筛查概况 Screening summary
