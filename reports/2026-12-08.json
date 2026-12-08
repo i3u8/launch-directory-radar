@@ -1,0 +1,702 @@
+{
+ "date": "2026-12-08",
+ "sources_total": 478,
+ "sources_enabled": 197,
+ "sources_ok": 178,
+ "sources_failed": 19,
+ "failed_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "hyzenpro-com",
+  "listedstartups-com",
+  "promoteindex-com",
+  "foundr-ai",
+  "verzeichnis4you-de",
+  "aiagentautomation-site",
+  "aiimagetools-io",
+  "apprater-net",
+  "discoverly-tech",
+  "dowseai-com",
+  "humanornot-co",
+  "listai-cc",
+  "nextweekai-com",
+  "phototoolfinder-com",
+  "trillionagent-com",
+  "webinhalt-de"
+ ],
+ "flagged_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "hyzenpro-com",
+  "promoteindex-com",
+  "foundr-ai",
+  "verzeichnis4you-de",
+  "aiagentautomation-site",
+  "aiimagetools-io",
+  "apprater-net",
+  "discoverly-tech",
+  "dowseai-com",
+  "listai-cc",
+  "nextweekai-com",
+  "phototoolfinder-com",
+  "trillionagent-com",
+  "webinhalt-de"
+ ],
+ "new_today": 1369,
+ "new_today_unique": 1304,
+ "ai_share_today": 0.3,
+ "ai_share_30d": 0.24,
+ "niche_terms": [
+  {
+   "term": "uae maan legacy",
+   "count": 13,
+   "sources": 2,
+   "ratio": 691.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Cross-Border Inheritance in the UAE | Maan Legacy Solutions",
+     "url": "https://huludirectory.com/listing/cross-border inheritance-in-the-uae  maan legacy-solutions-2266087"
+    },
+    {
+     "name": "Family Charters in the UAE | Maan Legacy Solutions",
+     "url": "https://huludirectory.com/listing/family charters-in-the-uae  maan legacy-solutions-2266091"
+    },
+    {
+     "name": "Family Governance in the UAE | Maan Legacy Solutions",
+     "url": "https://huludirectory.com/listing/family governance in the uae  maan legacy-solutions-2266079"
+    }
+   ]
+  },
+  {
+   "term": "coffee cafe canteen",
+   "count": 4,
+   "sources": 4,
+   "ratio": 212.8,
+   "new": true,
+   "examples": [
+    {
+     "name": "Best AC Hostel On Ajmer Road Jaipur",
+     "url": "https://huludirectory.com/listing/best-ac-hostel-on-ajmer-road-jaipur-2266107"
+    },
+    {
+     "name": "Best Hostel In Dahmi Kalan Jaipur",
+     "url": "https://aweblist.org/listing/best-hostel-in-dahmi-kalan-jaipur-982856"
+    },
+    {
+     "name": "Best PG Hostel In Dahmi Kalan Jaipur",
+     "url": "https://directory6.org/listing/best-pg-hostel-in-dahmi-kalan-jaipur-729820"
+    }
+   ]
+  },
+  {
+   "term": "crafted drink live",
+   "count": 3,
+   "sources": 4,
+   "ratio": 159.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "Best Bar in C Scheme Jaipur",
+     "url": "https://directory6.org/listing/best-bar-in-c-scheme-jaipur-729816"
+    },
+    {
+     "name": "Family Bar & Restaurant in C Scheme Jaipur",
+     "url": "https://huludirectory.com/listing/family-bar-and-restaurant-in-c-scheme-jaipur-2266110"
+    },
+    {
+     "name": "Fine Dine Bar C Scheme Jaipur",
+     "url": "https://aweblist.org/listing/fine-dine-bar-c-scheme-jaipur-982857"
+    }
+   ]
+  },
+  {
+   "term": "value relationship vision",
+   "count": 3,
+   "sources": 2,
+   "ratio": 159.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "Legacy & Estate Planning in the UAE | Maan Legacy Solutions",
+     "url": "https://huludirectory.com/listing/legacy and estate planning in the uae  maan legacy-solutions-2266078"
+    },
+    {
+     "name": "Maan Legacy Solutions",
+     "url": "https://huludirectory.com/listing/maan legacy-solutions-2266074"
+    },
+    {
+     "name": "Services | Maan Legacy Solutions",
+     "url": "https://exampledir.com/listing/services  maan legacy-solutions-317506"
+    }
+   ]
+  },
+  {
+   "term": "succession planning",
+   "count": 4,
+   "sources": 2,
+   "ratio": 212.8,
+   "new": true,
+   "examples": [
+    {
+     "name": "Family Succession Planning",
+     "url": "https://huludirectory.com/listing/family succession planning-2266102"
+    },
+    {
+     "name": "Succession Planning in the UAE",
+     "url": "https://huludirectory.com/listing/succession planning in the uae-2266101"
+    },
+    {
+     "name": "Wills & Succession Planning in UAE | Maan Legacy Solutions",
+     "url": "https://exampledir.com/listing/wills-and-succession-planning-in-uae-maan-legacy-solutions-317480"
+    }
+   ]
+  },
+  {
+   "term": "editable vector svg",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.4,
+   "new": true,
+   "examples": [
+    {
+     "name": "Unlimited-SVG: AI Image to Editable Vector SVG Converter — s",
+     "url": "https://nothumansearch.ai/site/unlimited-svg.run"
+    },
+    {
+     "name": "Unlimited-SVG",
+     "url": "https://a2place.com/listing/unlimited-svg-719784"
+    }
+   ]
+  },
+  {
+   "term": "anime dere type",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.4,
+   "new": true,
+   "examples": [
+    {
+     "name": "QuizDepth",
+     "url": "https://whatareyoubuilding.ai/product/quizdepth"
+    },
+    {
+     "name": "Dere Type Quiz: Learn which of ten anime dere types fits you",
+     "url": "https://saasolution.io/tool/dere-type-quiz"
+    }
+   ]
+  },
+  {
+   "term": "export txt srt",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.4,
+   "new": true,
+   "examples": [
+    {
+     "name": "YouTube Transcript Generator",
+     "url": "https://whatareyoubuilding.ai/product/youtube-transcript-generator"
+    },
+    {
+     "name": "Video2Text",
+     "url": "https://video2text.co/"
+    }
+   ]
+  },
+  {
+   "term": "force sensor market",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.4,
+   "new": true,
+   "examples": [
+    {
+     "name": "Force Sensors Market Scope: Technology Trends, Applications,",
+     "url": "https://aweblist.org/listing/force-sensors-market-scope-technology-trends-applications-industry-growth-and-future-opportuniti-982864"
+    },
+    {
+     "name": "Force Sensors Market Summary: Technology Advancements, Indus",
+     "url": "https://huludirectory.com/listing/force-sensors-market-summary-technology-advancements-industry-applications-and-future-growth-oppo-2266113"
+    }
+   ]
+  },
+  {
+   "term": "narrated video studio",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.4,
+   "new": true,
+   "examples": [
+    {
+     "name": "VGenFlow",
+     "url": "https://postlaunchkit.com/directory/vgenflow"
+    },
+    {
+     "name": "VGenFlow AI storyboard & narrated video studio for 1080p epi",
+     "url": "https://thehackstack.com/s/vgenflow"
+    }
+   ]
+  },
+  {
+   "term": "relevant vacancy employer",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.4,
+   "new": true,
+   "examples": [
+    {
+     "name": "Online Jobs by Location",
+     "url": "https://exampledir.com/listing/online-jobs-by-location-317514"
+    },
+    {
+     "name": "Latest Jobs in India",
+     "url": "https://aweblist.org/listing/latest-jobs-in-india-982854"
+    }
+   ]
+  },
+  {
+   "term": "minimally invasive technique",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.4,
+   "new": true,
+   "examples": [
+    {
+     "name": "Lipoma in Dubai",
+     "url": "https://aweblist.org/listing/lipoma-in-dubai-982859"
+    },
+    {
+     "name": "Laparoscopic Surgeon in Undri Pune | Dr. Chopde's Hospital",
+     "url": "https://directory6.org/listing/laparoscopic-surgeon-in-undri-pune-dr-chopdes-hospital-729832"
+    }
+   ]
+  },
+  {
+   "term": "pde5 inhibitor tadalafil",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.4,
+   "new": true,
+   "examples": [
+    {
+     "name": "Tadarise Black 80 Mg Safety Considerations Before Taking It",
+     "url": "https://exampledir.com/listing/tadarise-black-80-mg-safety-considerations-before-taking-it-317483"
+    },
+    {
+     "name": "Vidalista 5 Mg And Men's Confidence In Intimate Relationship",
+     "url": "https://directory6.org/listing/vidalista-5-mg-and-mens-confidence-in-intimate-relationships-729814"
+    }
+   ]
+  },
+  {
+   "term": "happywan api",
+   "count": 3,
+   "sources": 2,
+   "ratio": 159.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "HappyWan API — 45s AI Video Generation & Editing REST API — ",
+     "url": "https://nothumansearch.ai/site/happywanapi.net"
+    },
+    {
+     "name": "HappyWan AI Video Generator: Make 45-Second Clips Online — s",
+     "url": "https://nothumansearch.ai/site/happywan.best"
+    },
+    {
+     "name": "HappyWan API - AI Video Generator",
+     "url": "https://happywanapi.org/"
+    }
+   ]
+  },
+  {
+   "term": "gastro",
+   "count": 8,
+   "sources": 2,
+   "ratio": 425.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "Child Gastro Specialist Kondapur | Dr.Harshasree Pediatricia",
+     "url": "https://exampledir.com/listing/child-gastro-specialist-kondapur-drharshasree-pediatrician-317518"
+    },
+    {
+     "name": "FibroScan Test in Undri Pune | Dr. Chopde's Gastro & Obesity",
+     "url": "https://directory6.org/listing/fibroscan-test-in-undri-pune-dr-chopdes-gastro-and-obesity-hospital-729839"
+    },
+    {
+     "name": "Best Orthopaedic Doctor in Undri Pune | Dr. Chopde's Hospita",
+     "url": "https://directory6.org/listing/best-orthopaedic-doctor-in-undri-pune-dr-chopdes-hospital-729841"
+    }
+   ]
+  }
+ ],
+ "new_terms": [
+  {
+   "term": "maan legacy",
+   "count": 15,
+   "sources": 2,
+   "ratio": 797.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "Cross-Border Inheritance in the UAE | Maan Legacy Solutions",
+     "url": "https://huludirectory.com/listing/cross-border inheritance-in-the-uae  maan legacy-solutions-2266087"
+    },
+    {
+     "name": "Family Charters in the UAE | Maan Legacy Solutions",
+     "url": "https://huludirectory.com/listing/family charters-in-the-uae  maan legacy-solutions-2266091"
+    },
+    {
+     "name": "Family Governance in the UAE | Maan Legacy Solutions",
+     "url": "https://huludirectory.com/listing/family governance in the uae  maan legacy-solutions-2266079"
+    }
+   ]
+  },
+  {
+   "term": "gym rooftop swimming",
+   "count": 4,
+   "sources": 4,
+   "ratio": 212.8,
+   "new": true,
+   "examples": [
+    {
+     "name": "Best AC Hostel On Ajmer Road Jaipur",
+     "url": "https://huludirectory.com/listing/best-ac-hostel-on-ajmer-road-jaipur-2266107"
+    },
+    {
+     "name": "Best Hostel In Dahmi Kalan Jaipur",
+     "url": "https://aweblist.org/listing/best-hostel-in-dahmi-kalan-jaipur-982856"
+    },
+    {
+     "name": "Best PG Hostel In Dahmi Kalan Jaipur",
+     "url": "https://directory6.org/listing/best-pg-hostel-in-dahmi-kalan-jaipur-729820"
+    }
+   ]
+  },
+  {
+   "term": "delicious food crafted",
+   "count": 3,
+   "sources": 4,
+   "ratio": 159.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "Best Bar in C Scheme Jaipur",
+     "url": "https://directory6.org/listing/best-bar-in-c-scheme-jaipur-729816"
+    },
+    {
+     "name": "Family Bar & Restaurant in C Scheme Jaipur",
+     "url": "https://huludirectory.com/listing/family-bar-and-restaurant-in-c-scheme-jaipur-2266110"
+    },
+    {
+     "name": "Fine Dine Bar C Scheme Jaipur",
+     "url": "https://aweblist.org/listing/fine-dine-bar-c-scheme-jaipur-982857"
+    }
+   ]
+  },
+  {
+   "term": "vector svg converter",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.4,
+   "new": true,
+   "examples": [
+    {
+     "name": "Unlimited-SVG: AI Image to Editable Vector SVG Converter — s",
+     "url": "https://nothumansearch.ai/site/unlimited-svg.run"
+    },
+    {
+     "name": "Unlimited-SVG",
+     "url": "https://a2place.com/listing/unlimited-svg-719784"
+    }
+   ]
+  },
+  {
+   "term": "force sensor play",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.4,
+   "new": true,
+   "examples": [
+    {
+     "name": "Force Sensors Market Scope: Technology Trends, Applications,",
+     "url": "https://aweblist.org/listing/force-sensors-market-scope-technology-trends-applications-industry-growth-and-future-opportuniti-982864"
+    },
+    {
+     "name": "Force Sensors Market Summary: Technology Advancements, Indus",
+     "url": "https://huludirectory.com/listing/force-sensors-market-summary-technology-advancements-industry-applications-and-future-growth-oppo-2266113"
+    }
+   ]
+  },
+  {
+   "term": "skill experience location",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.4,
+   "new": true,
+   "examples": [
+    {
+     "name": "Online Jobs by Location",
+     "url": "https://exampledir.com/listing/online-jobs-by-location-317514"
+    },
+    {
+     "name": "Latest Jobs in India",
+     "url": "https://aweblist.org/listing/latest-jobs-in-india-982854"
+    }
+   ]
+  },
+  {
+   "term": "1080x1350 png",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.4,
+   "new": true,
+   "examples": [
+    {
+     "name": "Natal Chart Calculator",
+     "url": "https://zearches.com/site/resources-directories/natalchartcalculator-app-fd2b136bf8"
+    },
+    {
+     "name": "What Face Shape Do I Have",
+     "url": "https://whatfaceshapedoihave.com/"
+    }
+   ]
+  },
+  {
+   "term": "bundle buys",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.4,
+   "new": true,
+   "examples": [
+    {
+     "name": "Create Solana Tokens, No Code | Comet — score 50/100 (other)",
+     "url": "https://nothumansearch.ai/site/comet.app"
+    },
+    {
+     "name": "Comet",
+     "url": "https://comet.app/"
+    }
+   ]
+  },
+  {
+   "term": "preparing image",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.4,
+   "new": true,
+   "examples": [
+    {
+     "name": "CutSubject",
+     "url": "https://agentic.ai/t/cutsubject"
+    },
+    {
+     "name": "FrAIFlow",
+     "url": "https://zearches.com/site/resources-directories/fraiflow-com-980f51c418"
+    }
+   ]
+  },
+  {
+   "term": "processing runs",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.4,
+   "new": true,
+   "examples": [
+    {
+     "name": "lumli: Free image & PDF tools. Private by design.",
+     "url": "https://awesomeindie.com/product/lumli"
+    },
+    {
+     "name": "HEIC.best",
+     "url": "https://whatareyoubuilding.ai/product/heic-best"
+    }
+   ]
+  }
+ ],
+ "clusters": [
+  {
+   "term": "coffee cafe canteen",
+   "size": 4,
+   "sources": 4,
+   "examples": [
+    {
+     "name": "Best AC Hostel On Ajmer Road Jaipur",
+     "url": "https://huludirectory.com/listing/best-ac-hostel-on-ajmer-road-jaipur-2266107"
+    },
+    {
+     "name": "Best Hostel In Dahmi Kalan Jaipur",
+     "url": "https://aweblist.org/listing/best-hostel-in-dahmi-kalan-jaipur-982856"
+    },
+    {
+     "name": "Best PG Hostel In Dahmi Kalan Jaipur",
+     "url": "https://directory6.org/listing/best-pg-hostel-in-dahmi-kalan-jaipur-729820"
+    },
+    {
+     "name": "Luxury AC Hostel Near Manipal University Jaipur.",
+     "url": "https://exampledir.com/listing/luxury-ac-hostel-near-manipal-university-jaipur-317510"
+    }
+   ]
+  },
+  {
+   "term": "crafted drink live",
+   "size": 3,
+   "sources": 4,
+   "examples": [
+    {
+     "name": "Best Bar in C Scheme Jaipur",
+     "url": "https://directory6.org/listing/best-bar-in-c-scheme-jaipur-729816"
+    },
+    {
+     "name": "Family Bar & Restaurant in C Scheme Jaipur",
+     "url": "https://huludirectory.com/listing/family-bar-and-restaurant-in-c-scheme-jaipur-2266110"
+    },
+    {
+     "name": "Fine Dine Bar C Scheme Jaipur",
+     "url": "https://aweblist.org/listing/fine-dine-bar-c-scheme-jaipur-982857"
+    }
+   ]
+  },
+  {
+   "term": "value relationship vision",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Legacy & Estate Planning in the UAE | Maan Legacy Solutions",
+     "url": "https://huludirectory.com/listing/legacy and estate planning in the uae  maan legacy-solutions-2266078"
+    },
+    {
+     "name": "Maan Legacy Solutions",
+     "url": "https://huludirectory.com/listing/maan legacy-solutions-2266074"
+    },
+    {
+     "name": "Services | Maan Legacy Solutions",
+     "url": "https://exampledir.com/listing/services  maan legacy-solutions-317506"
+    }
+   ]
+  },
+  {
+   "term": "succession planning",
+   "size": 4,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Family Succession Planning",
+     "url": "https://huludirectory.com/listing/family succession planning-2266102"
+    },
+    {
+     "name": "Succession Planning in the UAE",
+     "url": "https://huludirectory.com/listing/succession planning in the uae-2266101"
+    },
+    {
+     "name": "UAE Foundations Explained: How Families Preserve Wealth",
+     "url": "https://huludirectory.com/listing/uae-foundations-explained-how-families-preserve-wealth-2266106"
+    },
+    {
+     "name": "Wills & Succession Planning in UAE | Maan Legacy Solutions",
+     "url": "https://exampledir.com/listing/wills-and-succession-planning-in-uae-maan-legacy-solutions-317480"
+    }
+   ]
+  },
+  {
+   "term": "happywan api",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "HappyWan AI Video Generator: Make 45-Second Clips Online — s",
+     "url": "https://nothumansearch.ai/site/happywan.best"
+    },
+    {
+     "name": "HappyWan API — 45s AI Video Generation & Editing REST API — ",
+     "url": "https://nothumansearch.ai/site/happywanapi.net"
+    },
+    {
+     "name": "HappyWan API - AI Video Generator",
+     "url": "https://happywanapi.org/"
+    }
+   ]
+  },
+  {
+   "term": "happy wan",
+   "size": 5,
+   "sources": 5,
+   "examples": [
+    {
+     "name": "Happy Wan",
+     "url": "https://happy-wan.app/"
+    },
+    {
+     "name": "Happy Wan Ai Video Generator",
+     "url": "https://yo.directory/tool/happy-wan-ai-video-generator"
+    },
+    {
+     "name": "Happy Wan Tv",
+     "url": "https://www.uneed.best/tool/happy-wan-tv"
+    },
+    {
+     "name": "HappyWan API — 45s AI Video Generation & Editing REST API — ",
+     "url": "https://nothumansearch.ai/site/happywanapi.net"
+    }
+   ]
+  },
+  {
+   "term": "aspiring individual startup",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "CE Mark",
+     "url": "https://exampledir.com/listing/ce-mark-317477"
+    },
+    {
+     "name": "CE Mark & ISO Certification Provider",
+     "url": "https://directory6.org/listing/ce-mark-and-iso-certification-provider-729827"
+    },
+    {
+     "name": "ISO Certification Provider",
+     "url": "https://directory6.org/listing/iso-certification-provider-729855"
+    }
+   ]
+  },
+  {
+   "term": "happywan ai",
+   "size": 4,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "HappyWan AI",
+     "url": "https://happywan.best/"
+    },
+    {
+     "name": "HappyWan AI Video Generator",
+     "url": "https://azn8.com/listing/happywan-ai-video-generator"
+    },
+    {
+     "name": "HappyWan AI Video Generator: Make 45-Second Clips Online — s",
+     "url": "https://nothumansearch.ai/site/happywan.best"
+    },
+    {
+     "name": "HappyWan AI Video Generator: Up to 45s 1080p With Sound — sc",
+     "url": "https://nothumansearch.ai/site/happywan.cool"
+    }
+   ]
+  }
+ ],
+ "signals": [
+  "小词「uae maan legacy」今日 13 个产品/2 个目录：Cross-Border Inheritance in the UAE | Maan Legacy Solutions、Family Charters in the UAE | Maan Legacy Solutions",
+  "小词「coffee cafe canteen」今日 4 个产品/4 个目录：Best AC Hostel On Ajmer Road Jaipur、Best Hostel In Dahmi Kalan Jaipur",
+  "小词「crafted drink live」今日 3 个产品/4 个目录：Best Bar in C Scheme Jaipur、Family Bar & Restaurant in C Scheme Jaipur",
+  "同日小簇「coffee cafe canteen」4 个相似产品：Best AC Hostel On Ajmer Road Jaipur、Best Hostel In Dahmi Kalan Jaipur、Best PG Hostel In Dahmi Kalan Jaipur",
+  "同日小簇「crafted drink live」3 个相似产品：Best Bar in C Scheme Jaipur、Family Bar & Restaurant in C Scheme Jaipur、Fine Dine Bar C Scheme Jaipur",
+  "跨目录同时出现：devin.ai（4 个目录）",
+  "跨目录同时出现：aigifgenerator.pro（3 个目录）"
+ ],
+ "repo": "https://github.com/i3u8/launch-directory-radar",
+ "report_url": "https://github.com/i3u8/launch-directory-radar/blob/main/reports/2026-12-08.md",
+ "niche_groups": "- 跨境家族财富与遗产传承规划：maan legacy、uae maan legacy、succession planning、value relationship vision —— 面向阿联酋高净值家庭提供跨境遗产继承、家族宪章及代际传承规划的专业服务。\n- AI视频生成与字幕转写工具：happywan api、narrated video studio、export txt srt、vector svg converter、editable vector svg —— 利用AI实现长视频自动生成、旁白配音、字幕导出及图片转可编辑矢量图等多模态内容创作。\n- 印度本地生活与住宿餐饮推荐：coffee cafe canteen、crafted drink live、delicious food crafted、gym rooftop swimming —— 围绕斋浦尔等城市聚合青旅住宿、酒吧餐厅及健身休闲等本地生活场所信息。\n- 医疗健康专科服务与药物信息：gastro、minimally invasive technique、pde5 inhibitor tadalafil、force sensor market —— 涵盖儿科消化专科、微创外科手术预约、男性健康药物科普及力传感器行业市场报告。\n- 按地理位置匹配的在线招聘平台：relevant vacancy employer、skill experience location —— 根据技能、经验和地点为用户聚合印度地区在线职位与雇主信息。\n- 二次元性格测试与互动娱乐：anime dere type —— 通过测验帮助用户匹配动漫中十种经典角色性格类型（Dere Type），属于轻量级互动娱乐产品。"
+}

@@ -7,36 +7,36 @@
 ## 最新结果 Latest
 
 <!-- LATEST:START -->
-**2026-12-07** · 新增 1405 · 监控 197 个目录（今日成功 168）
+**2026-12-08** · 新增 1369 · 监控 197 个目录（今日成功 178）
 
 聚焦小词 Top 15:
 
-- `sheryian coding school` ×3（2 目录） 🆕：Sheryians Coding School；Sheryians Coding School Coding courses in India with placeme
-- `advent calendar friend` ×2（2 目录） 🆕：Advent With Friends Notes；CheerSeal
-- `natural turkish voice` ×2（4 目录） 🆕：Quillo；Quillo Listen to your PDFs in natural Turkish voice 💬 0 Comm
-- `commercial washroom designed` ×2（2 目录） 🆕：Mirror Defogger Supplier in Gurugram | Prox Synergy；Urinal Sensor Flusher for Your luxury Washroom & Holets
-- `configurable duration framing` ×2（2 目录） 🆕：MAGI-2；MAGI-2 AI Video Generator
-- `conversion focused woocommerce` ×2（2 目录） 🆕：XLPlugins；XLPlugins Conversion-focused WooCommerce plugins for store o
-- `cultgrowth strategy call` ×2（2 目录） 🆕：CultGrowth Strategy Call；CultGrowth Strategy Call Conversion strategy calls for busin
-- `hosting cloud vps` ×2（2 目录） 🆕：Webyne；Webyne Data Centre Private Limited
-- `photo verified independent` ×2（2 目录） 🆕：Call Girls in Rishikesh | Rishikesh Call Girl Service；Call Girls in Rishikesh | Rishikesh Escorts
-- `rate quantity limit` ×2（2 目录） 🆕：AllSocialTrade；FollowersssBuy
-- `tarapur midc india` ×2（2 目录） 🆕：Meyonex；Meyonex Tablets, capsules and sachets made in Tarapur MIDC, 
-- `travel esim comparison` ×2（2 目录） 🆕：eSIMAdvice；eSimNinja
-- `osh state university` ×3（2 目录）：Apply for MBBS at Osh state university in Kyrgyzstan；Explore MBBS Admission at Osh state university
-- `calculation runs` ×2（2 目录） 🆕：IBAN Rechner；CalcMatrixPro
-- `publishe plain english` ×2（2 目录）：FactTrail；Web Hosting Dorks
+- `uae maan legacy` ×13（2 目录） 🆕：Cross-Border Inheritance in the UAE | Maan Legacy Solutions；Family Charters in the UAE | Maan Legacy Solutions
+- `coffee cafe canteen` ×4（4 目录） 🆕：Best AC Hostel On Ajmer Road Jaipur；Best Hostel In Dahmi Kalan Jaipur
+- `crafted drink live` ×3（4 目录） 🆕：Best Bar in C Scheme Jaipur；Family Bar & Restaurant in C Scheme Jaipur
+- `value relationship vision` ×3（2 目录） 🆕：Legacy & Estate Planning in the UAE | Maan Legacy Solutions；Maan Legacy Solutions
+- `succession planning` ×4（2 目录） 🆕：Family Succession Planning；Succession Planning in the UAE
+- `editable vector svg` ×2（2 目录） 🆕：Unlimited-SVG: AI Image to Editable Vector SVG Converter — s；Unlimited-SVG
+- `anime dere type` ×2（2 目录） 🆕：QuizDepth；Dere Type Quiz: Learn which of ten anime dere types fits you
+- `export txt srt` ×2（2 目录） 🆕：YouTube Transcript Generator；Video2Text
+- `force sensor market` ×2（2 目录） 🆕：Force Sensors Market Scope: Technology Trends, Applications,；Force Sensors Market Summary: Technology Advancements, Indus
+- `narrated video studio` ×2（2 目录） 🆕：VGenFlow；VGenFlow AI storyboard & narrated video studio for 1080p epi
+- `relevant vacancy employer` ×2（2 目录） 🆕：Online Jobs by Location；Latest Jobs in India
+- `minimally invasive technique` ×2（2 目录） 🆕：Lipoma in Dubai；Laparoscopic Surgeon in Undri Pune | Dr. Chopde's Hospital
+- `pde5 inhibitor tadalafil` ×2（2 目录） 🆕：Tadarise Black 80 Mg Safety Considerations Before Taking It；Vidalista 5 Mg And Men's Confidence In Intimate Relationship
+- `happywan api` ×3（2 目录） 🆕：HappyWan API — 45s AI Video Generation & Editing REST API — ；HappyWan AI Video Generator: Make 45-Second Clips Online — s
+- `gastro` ×8（2 目录） 🆕：Child Gastro Specialist Kondapur | Dr.Harshasree Pediatricia；FibroScan Test in Undri Pune | Dr. Chopde's Gastro & Obesity
 
 微赛道归纳:
 
-- coding school：sheryian coding school、coding school —— 提供面向印度的编程课程及就业导向培训服务
-- advent calendar friend：advent calendar friend、calendar friend —— 提供节日倒数日历相关的社交互动或礼品记录工具
-- natural turkish voice：natural turkish voice、natural turkish —— 提供使用自然土耳其语语音朗读PDF等文档的AI工具
-- commercial washroom designed：commercial washroom designed —— 提供商用卫生间硬件（如防雾镜、感应冲水器）的供应与设计方案
-- configurable duration framing：configurable duration framing —— 提供可自定义视频时长框架的AI视频生成工具
-- conversion focused woocommerce：conversion focused woocommerce、focused woocommerce plugin —— 提供旨在提升转化率及优化商店运营的WooCommerce插件
+- 跨境家族财富与遗产传承规划：maan legacy、uae maan legacy、succession planning、value relationship vision —— 面向阿联酋高净值家庭提供跨境遗产继承、家族宪章及代际传承规划的专业服务。
+- AI视频生成与字幕转写工具：happywan api、narrated video studio、export txt srt、vector svg converter、editable vector svg —— 利用AI实现长视频自动生成、旁白配音、字幕导出及图片转可编辑矢量图等多模态内容创作。
+- 印度本地生活与住宿餐饮推荐：coffee cafe canteen、crafted drink live、delicious food crafted、gym rooftop swimming —— 围绕斋浦尔等城市聚合青旅住宿、酒吧餐厅及健身休闲等本地生活场所信息。
+- 医疗健康专科服务与药物信息：gastro、minimally invasive technique、pde5 inhibitor tadalafil、force sensor market —— 涵盖儿科消化专科、微创外科手术预约、男性健康药物科普及力传感器行业市场报告。
+- 按地理位置匹配的在线招聘平台：relevant vacancy employer、skill experience location —— 根据技能、经验和地点为用户聚合印度地区在线职位与雇主信息。
+- 二次元性格测试与互动娱乐：anime dere type —— 通过测验帮助用户匹配动漫中十种经典角色性格类型（Dere Type），属于轻量级互动娱乐产品。
 
-完整报告: [reports/2026-12-07.md](reports/2026-12-07.md)
+完整报告: [reports/2026-12-08.md](reports/2026-12-08.md)
 <!-- LATEST:END -->
 
 ## 筛查概况 Screening summary
