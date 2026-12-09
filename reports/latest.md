@@ -1,27 +1,27 @@
-# 每日目录雷达 2026-12-08
+# 每日目录雷达 2026-12-09
 
-- 监控目录 197 / 筛查目录 478；今日成功 178，失败 19；连续失败预警：canadawebdir-com, canadiandirectory-org, sitelike-org, hyzenpro-com, promoteindex-com, foundr-ai, verzeichnis4you-de, aiagentautomation-site, aiimagetools-io, apprater-net, discoverly-tech, dowseai-com, listai-cc, nextweekai-com, phototoolfinder-com, trillionagent-com, webinhalt-de
-- 今日新增条目 **1369**（去重后 1304）；7 天基线 7903，30 天基线 34682
-- 语料 58925 个产品；出现率超过阈值的泛词与 `generic_terms.txt` 中的大词已被抑制。AI 相关占比：今日 0.3，30天 0.24
+- 监控目录 197 / 筛查目录 478；今日成功 177，失败 20；连续失败预警：canadawebdir-com, canadiandirectory-org, sitelike-org, hyzenpro-com, promoteindex-com, foundr-ai, verzeichnis4you-de, aiagentautomation-site, aiimagetools-io, apprater-net, discoverly-tech, dowseai-com, humanornot-co, listai-cc, nextweekai-com, phototoolfinder-com, trillionagent-com, webinhalt-de
+- 今日新增条目 **1368**（去重后 1284）；7 天基线 7690，30 天基线 34821
+- 语料 60031 个产品；出现率超过阈值的泛词与 `generic_terms.txt` 中的大词已被抑制。AI 相关占比：今日 0.22，30天 0.24
 
 ## 微赛道归纳（LLM）
 
-- 跨境家族财富与遗产传承规划：maan legacy、uae maan legacy、succession planning、value relationship vision —— 面向阿联酋高净值家庭提供跨境遗产继承、家族宪章及代际传承规划的专业服务。
-- AI视频生成与字幕转写工具：happywan api、narrated video studio、export txt srt、vector svg converter、editable vector svg —— 利用AI实现长视频自动生成、旁白配音、字幕导出及图片转可编辑矢量图等多模态内容创作。
-- 印度本地生活与住宿餐饮推荐：coffee cafe canteen、crafted drink live、delicious food crafted、gym rooftop swimming —— 围绕斋浦尔等城市聚合青旅住宿、酒吧餐厅及健身休闲等本地生活场所信息。
-- 医疗健康专科服务与药物信息：gastro、minimally invasive technique、pde5 inhibitor tadalafil、force sensor market —— 涵盖儿科消化专科、微创外科手术预约、男性健康药物科普及力传感器行业市场报告。
-- 按地理位置匹配的在线招聘平台：relevant vacancy employer、skill experience location —— 根据技能、经验和地点为用户聚合印度地区在线职位与雇主信息。
-- 二次元性格测试与互动娱乐：anime dere type —— 通过测验帮助用户匹配动漫中十种经典角色性格类型（Dere Type），属于轻量级互动娱乐产品。
+- 法律服务本地化获客：criminal law attorney、family law divorce、civil litigation lawyer、conveyancing lawyer、law divorce attorney、law attorney —— 围绕刑事、婚姻、民事、房产过户等法律细分领域，按地域（Johor等）做律师服务引流站群。
+- AI推理降本与数据库交互：reduce inference cost、database client —— 降低大模型推理开销（路由/评估），以及用自然语言直接查询数据库的AI工具。
+- 心理健康本地化服务：glass onion therapy、hsr layout bengaluru —— 在印度班加罗尔HSR Layout等区域落地心理健康/心理咨询服务站点。
+- 宗教朝圣与小众旅行：char dham yatra、lachen lachung yumthang、north sikkim sharing —— 围绕印度北阿坎德邦Char Dham朝圣路线及北锡金徒步线路做垂直旅行服务。
+- 印度个人理财规划：bharat sip investment、fund retirement planning —— 面向印度用户的SIP定投与退休基金规划工具。
+- 洪水灾后修复服务：backup pipe bursting、mould related problem —— 澳洲地区水灾后的管道爆裂与霉菌治理修复服务。
 
 ## 信号 Signals
 
-- 小词「uae maan legacy」今日 13 个产品/2 个目录：Cross-Border Inheritance in the UAE | Maan Legacy Solutions、Family Charters in the UAE | Maan Legacy Solutions
-- 小词「coffee cafe canteen」今日 4 个产品/4 个目录：Best AC Hostel On Ajmer Road Jaipur、Best Hostel In Dahmi Kalan Jaipur
-- 小词「crafted drink live」今日 3 个产品/4 个目录：Best Bar in C Scheme Jaipur、Family Bar & Restaurant in C Scheme Jaipur
-- 同日小簇「coffee cafe canteen」4 个相似产品：Best AC Hostel On Ajmer Road Jaipur、Best Hostel In Dahmi Kalan Jaipur、Best PG Hostel In Dahmi Kalan Jaipur
-- 同日小簇「crafted drink live」3 个相似产品：Best Bar in C Scheme Jaipur、Family Bar & Restaurant in C Scheme Jaipur、Fine Dine Bar C Scheme Jaipur
-- 跨目录同时出现：devin.ai（4 个目录）
-- 跨目录同时出现：aigifgenerator.pro（3 个目录）
+- 小词「video downloader save」今日 5 个产品/3 个目录：XtweetSaver、Instagram Video Downloader Save Instagram Reels, Stories & v
+- 小词「backup pipe bursting」今日 3 个产品/2 个目录：Flood Restoration Altona - FRM、Flood Restoration Altone - FRM
+- 小词「pdf export」今日 14 个产品/2 个目录：Free 2D/3D Floor Plan Maker & Sketch-to-CAD | PlanCaliber — 、ChatGPT to PDF Export ChatGPT threads to clean PDF, Markdown
+- 同日小簇「video downloader save」5 个相似产品：Instagram Video Downloader Save Instagram Reels, Stories & v、Patreon Video Downloader Save Patreon videos & creator clips、Reddit Video Downloader Save Reddit videos & GIFs with merge
+- 同日小簇「backup pipe bursting」3 个相似产品：Flood Restoration Altona - FRM、Flood Restoration Altone - FRM、flood restoration Box Hill - FRM
+- 跨目录同时出现：langchain.com（3 个目录）
+- 跨目录同时出现：luvvoice.com（3 个目录）
 
 ## 聚焦小词 Top 15
 
@@ -29,75 +29,75 @@
 
 | # | 词 | 今日 | 目录数 | vs30d | 示例产品 |
 |---|---|---|---|---|---|
-| 1 | **uae maan legacy** | 13 | 2 | 🆕 | [Cross-Border Inheritance in the UAE | Maan Legacy Solutions](https://huludirectory.com/listing/cross-border inheritance-in-the-uae  maan legacy-solutions-2266087)；[Family Charters in the UAE | Maan Legacy Solutions](https://huludirectory.com/listing/family charters-in-the-uae  maan legacy-solutions-2266091)；[Family Governance in the UAE | Maan Legacy Solutions](https://huludirectory.com/listing/family governance in the uae  maan legacy-solutions-2266079) |
-| 2 | **coffee cafe canteen** | 4 | 4 | 🆕 | [Best AC Hostel On Ajmer Road Jaipur](https://huludirectory.com/listing/best-ac-hostel-on-ajmer-road-jaipur-2266107)；[Best Hostel In Dahmi Kalan Jaipur](https://aweblist.org/listing/best-hostel-in-dahmi-kalan-jaipur-982856)；[Best PG Hostel In Dahmi Kalan Jaipur](https://directory6.org/listing/best-pg-hostel-in-dahmi-kalan-jaipur-729820) |
-| 3 | **crafted drink live** | 3 | 4 | 🆕 | [Best Bar in C Scheme Jaipur](https://directory6.org/listing/best-bar-in-c-scheme-jaipur-729816)；[Family Bar & Restaurant in C Scheme Jaipur](https://huludirectory.com/listing/family-bar-and-restaurant-in-c-scheme-jaipur-2266110)；[Fine Dine Bar C Scheme Jaipur](https://aweblist.org/listing/fine-dine-bar-c-scheme-jaipur-982857) |
-| 4 | **value relationship vision** | 3 | 2 | 🆕 | [Legacy & Estate Planning in the UAE | Maan Legacy Solutions](https://huludirectory.com/listing/legacy and estate planning in the uae  maan legacy-solutions-2266078)；[Maan Legacy Solutions](https://huludirectory.com/listing/maan legacy-solutions-2266074)；[Services | Maan Legacy Solutions](https://exampledir.com/listing/services  maan legacy-solutions-317506) |
-| 5 | **succession planning** | 4 | 2 | 🆕 | [Family Succession Planning](https://huludirectory.com/listing/family succession planning-2266102)；[Succession Planning in the UAE](https://huludirectory.com/listing/succession planning in the uae-2266101)；[Wills & Succession Planning in UAE | Maan Legacy Solutions](https://exampledir.com/listing/wills-and-succession-planning-in-uae-maan-legacy-solutions-317480) |
-| 6 | **editable vector svg** | 2 | 2 | 🆕 | [Unlimited-SVG: AI Image to Editable Vector SVG Converter — s](https://nothumansearch.ai/site/unlimited-svg.run)；[Unlimited-SVG](https://a2place.com/listing/unlimited-svg-719784) |
-| 7 | **anime dere type** | 2 | 2 | 🆕 | [QuizDepth](https://whatareyoubuilding.ai/product/quizdepth)；[Dere Type Quiz: Learn which of ten anime dere types fits you](https://saasolution.io/tool/dere-type-quiz) |
-| 8 | **export txt srt** | 2 | 2 | 🆕 | [YouTube Transcript Generator](https://whatareyoubuilding.ai/product/youtube-transcript-generator)；[Video2Text](https://video2text.co/) |
-| 9 | **force sensor market** | 2 | 2 | 🆕 | [Force Sensors Market Scope: Technology Trends, Applications,](https://aweblist.org/listing/force-sensors-market-scope-technology-trends-applications-industry-growth-and-future-opportuniti-982864)；[Force Sensors Market Summary: Technology Advancements, Indus](https://huludirectory.com/listing/force-sensors-market-summary-technology-advancements-industry-applications-and-future-growth-oppo-2266113) |
-| 10 | **narrated video studio** | 2 | 2 | 🆕 | [VGenFlow](https://postlaunchkit.com/directory/vgenflow)；[VGenFlow AI storyboard & narrated video studio for 1080p epi](https://thehackstack.com/s/vgenflow) |
-| 11 | **relevant vacancy employer** | 2 | 2 | 🆕 | [Online Jobs by Location](https://exampledir.com/listing/online-jobs-by-location-317514)；[Latest Jobs in India](https://aweblist.org/listing/latest-jobs-in-india-982854) |
-| 12 | **minimally invasive technique** | 2 | 2 | 🆕 | [Lipoma in Dubai](https://aweblist.org/listing/lipoma-in-dubai-982859)；[Laparoscopic Surgeon in Undri Pune | Dr. Chopde's Hospital](https://directory6.org/listing/laparoscopic-surgeon-in-undri-pune-dr-chopdes-hospital-729832) |
-| 13 | **pde5 inhibitor tadalafil** | 2 | 2 | 🆕 | [Tadarise Black 80 Mg Safety Considerations Before Taking It](https://exampledir.com/listing/tadarise-black-80-mg-safety-considerations-before-taking-it-317483)；[Vidalista 5 Mg And Men's Confidence In Intimate Relationship](https://directory6.org/listing/vidalista-5-mg-and-mens-confidence-in-intimate-relationships-729814) |
-| 14 | **happywan api** | 3 | 2 | 🆕 | [HappyWan API — 45s AI Video Generation & Editing REST API — ](https://nothumansearch.ai/site/happywanapi.net)；[HappyWan AI Video Generator: Make 45-Second Clips Online — s](https://nothumansearch.ai/site/happywan.best)；[HappyWan API - AI Video Generator](https://happywanapi.org/) |
-| 15 | **gastro** | 8 | 2 | 🆕 | [Child Gastro Specialist Kondapur | Dr.Harshasree Pediatricia](https://exampledir.com/listing/child-gastro-specialist-kondapur-drharshasree-pediatrician-317518)；[FibroScan Test in Undri Pune | Dr. Chopde's Gastro & Obesity](https://directory6.org/listing/fibroscan-test-in-undri-pune-dr-chopdes-gastro-and-obesity-hospital-729839)；[Best Orthopaedic Doctor in Undri Pune | Dr. Chopde's Hospita](https://directory6.org/listing/best-orthopaedic-doctor-in-undri-pune-dr-chopdes-hospital-729841) |
+| 1 | **video downloader save** | 5 | 3 | 🆕 | [XtweetSaver](https://zearches.com/site/software-saas/xtweetsaver-com-a1cecdd546)；[Instagram Video Downloader Save Instagram Reels, Stories & v](https://thehackstack.com/s/neocortexai-27)；[Patreon Video Downloader Save Patreon videos & creator clips](https://thehackstack.com/s/neocortexai-29) |
+| 2 | **backup pipe bursting** | 3 | 2 | 🆕 | [Flood Restoration Altona - FRM](https://huludirectory.com/listing/flood-restoration-altona--frm-2266373)；[Flood Restoration Altone - FRM](https://huludirectory.com/listing/flood-restoration-altone--frm-2266372)；[flood restoration Box Hill - FRM](https://aweblist.org/listing/flood-restoration-box-hill--frm-983312) |
+| 3 | **pdf export** | 14 | 2 | 69.0x | [Free 2D/3D Floor Plan Maker & Sketch-to-CAD | PlanCaliber — ](https://nothumansearch.ai/site/plancaliber.com)；[ChatGPT to PDF Export ChatGPT threads to clean PDF, Markdown](https://thehackstack.com/s/neocortexai-6)；[Claude to PDF Export Claude AI chats to clean PDF, Markdown,](https://thehackstack.com/s/neocortexai-7) |
+| 4 | **lachen lachung yumthang** | 2 | 2 | 🆕 | [North Sikkim Sharing](https://exampledir.com/listing/north-sikkim-sharing-317686)；[North Sikkim Sharing Travel LLP](https://exampledir.com/listing/north-sikkim-sharing-travel-llp-317687) |
+| 5 | **bharat sip investment** | 2 | 3 | 🆕 | [SIP Bharat – SIP Investment & Financial Planner](https://huludirectory.com/listing/sip-bharat-–-sip-investment-and-financial-planner-2266382)；[SIP Bharat – SIP Investment & Financial Planner in Thane](https://aweblist.org/listing/sip-bharat-–-sip-investment-and-financial-planner-in-thane-983315) |
+| 6 | **char dham yatra** | 2 | 2 | 🆕 | [Travel Vaidya | Uttarakhand Tours & Char Dham Yatra Experts ](https://nothumansearch.ai/site/travelvaidya.com)；[Travel Vaidya](https://azn8.com/listing/travel-vaidya) |
+| 7 | **criminal law attorney** | 2 | 2 | 🆕 | [Facing Criminal Charges? Get Professional Legal Support from](https://huludirectory.com/listing/facing-criminal-charges-get-professional-legal-support-from-a-johor-criminal-law-attorney-2266376)；[Your Legal Rights Matter – Consult a Skilled Criminal Law At](https://exampledir.com/listing/your-legal-rights-matter-–-consult-a-skilled-criminal-law-attorney-in-johor-317700) |
+| 8 | **family law divorce** | 2 | 2 | 🆕 | [Family Law & Divorce Attorney in Johor for Sensitive Legal M](https://huludirectory.com/listing/family-law-and-divorce-attorney-in-johor-for-sensitive-legal-matters-2266377)；[Navigate Divorce and Family Disputes with an Experienced Att](https://exampledir.com/listing/navigate-divorce-and-family-disputes-with-an-experienced-attorney-in-johor-317701) |
+| 9 | **glass onion therapy** | 2 | 2 | 🆕 | [Glass Onion Therapy](https://whatareyoubuilding.ai/product/glass-onion-therapy)；[Glass Onion Therapy | Mental Healthcare in HSR Layout, Benga](https://nothumansearch.ai/site/glassoniontherapy.com) |
+| 10 | **reduce inference cost** | 2 | 2 | 🆕 | [IMPACT: Measuring Conditional Workflow Responses to Single-S](https://arxiv.org/abs/2612.11747)；[Teamorouter: Built for your Claude Code & Codex — the Native](https://awesomeindie.com/product/teamorouter) |
+| 11 | **rizeworld digital marketing** | 2 | 2 | 🆕 | [Meet Our Team | RizeWorld Digital Marketing Experts](https://directory6.org/listing/meet-our-team-rizeworld-digital-marketing-experts-730127)；[Digital Marketing Services | Grow Your Business Online – Riz](https://aweblist.org/listing/digital-marketing-services-grow-your-business-online-–-rizeworld-983309) |
+| 12 | **civil litigation lawyer** | 2 | 2 | 🆕 | [Trusted Civil Litigation Lawyer in Johor for Effective Legal](https://exampledir.com/listing/trusted-civil-litigation-lawyer-in-johor-for-effective-legal-representation-317699)；[Experienced Civil Litigation Lawyer in Johor to Protect Your](https://huludirectory.com/listing/experienced-civil-litigation-lawyer-in-johor-to-protect-your-legal-rights-2266375) |
+| 13 | **database client** | 2 | 2 | 🆕 | [Chat2DB: Ask your database a question in plain English and g](https://saasolution.io/tool/chat2db)；[Chat2DB](https://zearches.com/site/software-saas/chat2db-ai-72c3ca4987) |
+| 14 | **70+ language** | 2 | 2 | 🆕 | [Google Releases Gemini 4 Live and Live Translate With 0.39s ](https://marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release)；[Luvvoice](https://luvvoice.com/) |
+| 15 | **conveyancing lawyer** | 2 | 2 | 🆕 | [Conveyancing Lawyer in Johor for Smooth and Secure Property ](https://huludirectory.com/listing/conveyancing-lawyer-in-johor-for-smooth-and-secure-property-transactions-2266378)；[Planning to Buy or Sell Property? Consult a Reliable Conveya](https://exampledir.com/listing/planning-to-buy-or-sell-property-consult-a-reliable-conveyancing-lawyer-in-johor-317702) |
 
 ## 新出现的词 New terms（30 天基线中从未出现）
 
-- **maan legacy** × 15（2 个目录）：[Cross-Border Inheritance in the UAE | Maan Legacy Solutions](https://huludirectory.com/listing/cross-border inheritance-in-the-uae  maan legacy-solutions-2266087)；[Family Charters in the UAE | Maan Legacy Solutions](https://huludirectory.com/listing/family charters-in-the-uae  maan legacy-solutions-2266091)；[Family Governance in the UAE | Maan Legacy Solutions](https://huludirectory.com/listing/family governance in the uae  maan legacy-solutions-2266079)
-- **gym rooftop swimming** × 4（4 个目录）：[Best AC Hostel On Ajmer Road Jaipur](https://huludirectory.com/listing/best-ac-hostel-on-ajmer-road-jaipur-2266107)；[Best Hostel In Dahmi Kalan Jaipur](https://aweblist.org/listing/best-hostel-in-dahmi-kalan-jaipur-982856)；[Best PG Hostel In Dahmi Kalan Jaipur](https://directory6.org/listing/best-pg-hostel-in-dahmi-kalan-jaipur-729820)
-- **delicious food crafted** × 3（4 个目录）：[Best Bar in C Scheme Jaipur](https://directory6.org/listing/best-bar-in-c-scheme-jaipur-729816)；[Family Bar & Restaurant in C Scheme Jaipur](https://huludirectory.com/listing/family-bar-and-restaurant-in-c-scheme-jaipur-2266110)；[Fine Dine Bar C Scheme Jaipur](https://aweblist.org/listing/fine-dine-bar-c-scheme-jaipur-982857)
-- **vector svg converter** × 2（2 个目录）：[Unlimited-SVG: AI Image to Editable Vector SVG Converter — s](https://nothumansearch.ai/site/unlimited-svg.run)；[Unlimited-SVG](https://a2place.com/listing/unlimited-svg-719784)
-- **force sensor play** × 2（2 个目录）：[Force Sensors Market Scope: Technology Trends, Applications,](https://aweblist.org/listing/force-sensors-market-scope-technology-trends-applications-industry-growth-and-future-opportuniti-982864)；[Force Sensors Market Summary: Technology Advancements, Indus](https://huludirectory.com/listing/force-sensors-market-summary-technology-advancements-industry-applications-and-future-growth-oppo-2266113)
-- **skill experience location** × 2（2 个目录）：[Online Jobs by Location](https://exampledir.com/listing/online-jobs-by-location-317514)；[Latest Jobs in India](https://aweblist.org/listing/latest-jobs-in-india-982854)
-- **1080x1350 png** × 2（2 个目录）：[Natal Chart Calculator](https://zearches.com/site/resources-directories/natalchartcalculator-app-fd2b136bf8)；[What Face Shape Do I Have](https://whatfaceshapedoihave.com/)
-- **bundle buys** × 2（2 个目录）：[Create Solana Tokens, No Code | Comet — score 50/100 (other)](https://nothumansearch.ai/site/comet.app)；[Comet](https://comet.app/)
-- **preparing image** × 2（2 个目录）：[CutSubject](https://agentic.ai/t/cutsubject)；[FrAIFlow](https://zearches.com/site/resources-directories/fraiflow-com-980f51c418)
-- **processing runs** × 2（2 个目录）：[lumli: Free image & PDF tools. Private by design.](https://awesomeindie.com/product/lumli)；[HEIC.best](https://whatareyoubuilding.ai/product/heic-best)
+- **mould related problem** × 3（2 个目录）：[Flood Restoration Altona - FRM](https://huludirectory.com/listing/flood-restoration-altona--frm-2266373)；[Flood Restoration Altone - FRM](https://huludirectory.com/listing/flood-restoration-altone--frm-2266372)；[flood restoration Box Hill - FRM](https://aweblist.org/listing/flood-restoration-box-hill--frm-983312)
+- **fund retirement planning** × 2（3 个目录）：[SIP Bharat – SIP Investment & Financial Planner](https://huludirectory.com/listing/sip-bharat-–-sip-investment-and-financial-planner-2266382)；[SIP Bharat – SIP Investment & Financial Planner in Thane](https://aweblist.org/listing/sip-bharat-–-sip-investment-and-financial-planner-in-thane-983315)
+- **hsr layout bengaluru** × 2（2 个目录）：[Glass Onion Therapy](https://whatareyoubuilding.ai/product/glass-onion-therapy)；[Glass Onion Therapy | Mental Healthcare in HSR Layout, Benga](https://nothumansearch.ai/site/glassoniontherapy.com)
+- **law divorce attorney** × 2（2 个目录）：[Family Law & Divorce Attorney in Johor for Sensitive Legal M](https://huludirectory.com/listing/family-law-and-divorce-attorney-in-johor-for-sensitive-legal-matters-2266377)；[Navigate Divorce and Family Disputes with an Experienced Att](https://exampledir.com/listing/navigate-divorce-and-family-disputes-with-an-experienced-attorney-in-johor-317701)
+- **north sikkim sharing** × 2（3 个目录）：[North Sikkim Sharing](https://exampledir.com/listing/north-sikkim-sharing-317686)；[North Sikkim Sharing Travel LLP](https://exampledir.com/listing/north-sikkim-sharing-travel-llp-317687)
+- **law attorney** × 3（3 个目录）：[Facing Criminal Charges? Get Professional Legal Support from](https://huludirectory.com/listing/facing-criminal-charges-get-professional-legal-support-from-a-johor-criminal-law-attorney-2266376)；[Your Legal Rights Matter – Consult a Skilled Criminal Law At](https://exampledir.com/listing/your-legal-rights-matter-–-consult-a-skilled-criminal-law-attorney-in-johor-317700)；[Rockpoint Law Lemon Law Attorneys](https://www.abilogic.com/info/211191/rockpoint-law-lemon-law-attorneys.html)
+- **creator meme** × 2（2 个目录）：[Viggle AI](https://viggle.ai/)；[SameButMe](https://whatareyoubuilding.ai/product/samebutme)
+- **customer message** × 2（2 个目录）：[EngageIM](https://zearches.com/site/software-saas/engageim-com-9ca9a6350f)；[ReplyNative](https://replynative.com/)
+- **dham yatra** × 2（2 个目录）：[Travel Vaidya | Uttarakhand Tours & Char Dham Yatra Experts ](https://nothumansearch.ai/site/travelvaidya.com)；[Travel Vaidya](https://azn8.com/listing/travel-vaidya)
+- **machinery automation** × 2（2 个目录）：[Industrial Hard Chrome Rods - Shandong Baokun Metal Material](https://sdbksteel.com/product-category/chrome-rods)；[Mega Marine – Engines, Ship Machinery & Parts](https://directory6.org/listing/mega-marine-–-engines-ship-machinery-and-parts-730145)
 
 ## 同日小簇（3-10 个相似产品）
 
-- **coffee cafe canteen** × 4（4 个目录）：[Best AC Hostel On Ajmer Road Jaipur](https://huludirectory.com/listing/best-ac-hostel-on-ajmer-road-jaipur-2266107)；[Best Hostel In Dahmi Kalan Jaipur](https://aweblist.org/listing/best-hostel-in-dahmi-kalan-jaipur-982856)；[Best PG Hostel In Dahmi Kalan Jaipur](https://directory6.org/listing/best-pg-hostel-in-dahmi-kalan-jaipur-729820)；[Luxury AC Hostel Near Manipal University Jaipur.](https://exampledir.com/listing/luxury-ac-hostel-near-manipal-university-jaipur-317510)
-- **crafted drink live** × 3（4 个目录）：[Best Bar in C Scheme Jaipur](https://directory6.org/listing/best-bar-in-c-scheme-jaipur-729816)；[Family Bar & Restaurant in C Scheme Jaipur](https://huludirectory.com/listing/family-bar-and-restaurant-in-c-scheme-jaipur-2266110)；[Fine Dine Bar C Scheme Jaipur](https://aweblist.org/listing/fine-dine-bar-c-scheme-jaipur-982857)
-- **value relationship vision** × 3（2 个目录）：[Legacy & Estate Planning in the UAE | Maan Legacy Solutions](https://huludirectory.com/listing/legacy and estate planning in the uae  maan legacy-solutions-2266078)；[Maan Legacy Solutions](https://huludirectory.com/listing/maan legacy-solutions-2266074)；[Services | Maan Legacy Solutions](https://exampledir.com/listing/services  maan legacy-solutions-317506)
-- **succession planning** × 4（2 个目录）：[Family Succession Planning](https://huludirectory.com/listing/family succession planning-2266102)；[Succession Planning in the UAE](https://huludirectory.com/listing/succession planning in the uae-2266101)；[UAE Foundations Explained: How Families Preserve Wealth](https://huludirectory.com/listing/uae-foundations-explained-how-families-preserve-wealth-2266106)；[Wills & Succession Planning in UAE | Maan Legacy Solutions](https://exampledir.com/listing/wills-and-succession-planning-in-uae-maan-legacy-solutions-317480)
-- **happywan api** × 3（2 个目录）：[HappyWan AI Video Generator: Make 45-Second Clips Online — s](https://nothumansearch.ai/site/happywan.best)；[HappyWan API — 45s AI Video Generation & Editing REST API — ](https://nothumansearch.ai/site/happywanapi.net)；[HappyWan API - AI Video Generator](https://happywanapi.org/)
-- **happy wan** × 5（5 个目录）：[Happy Wan](https://happy-wan.app/)；[Happy Wan Ai Video Generator](https://yo.directory/tool/happy-wan-ai-video-generator)；[Happy Wan Tv](https://www.uneed.best/tool/happy-wan-tv)；[HappyWan API — 45s AI Video Generation & Editing REST API — ](https://nothumansearch.ai/site/happywanapi.net)
-- **aspiring individual startup** × 3（2 个目录）：[CE Mark](https://exampledir.com/listing/ce-mark-317477)；[CE Mark & ISO Certification Provider](https://directory6.org/listing/ce-mark-and-iso-certification-provider-729827)；[ISO Certification Provider](https://directory6.org/listing/iso-certification-provider-729855)
-- **happywan ai** × 4（3 个目录）：[HappyWan AI](https://happywan.best/)；[HappyWan AI Video Generator](https://azn8.com/listing/happywan-ai-video-generator)；[HappyWan AI Video Generator: Make 45-Second Clips Online — s](https://nothumansearch.ai/site/happywan.best)；[HappyWan AI Video Generator: Up to 45s 1080p With Sound — sc](https://nothumansearch.ai/site/happywan.cool)
+- **video downloader save** × 5（3 个目录）：[Instagram Video Downloader Save Instagram Reels, Stories & v](https://thehackstack.com/s/neocortexai-27)；[Patreon Video Downloader Save Patreon videos & creator clips](https://thehackstack.com/s/neocortexai-29)；[Reddit Video Downloader Save Reddit videos & GIFs with merge](https://thehackstack.com/s/neocortexai-28)；[Threads Video Downloader Save Threads videos, Reels & clips ](https://thehackstack.com/s/neocortexai-30)
+- **backup pipe bursting** × 3（2 个目录）：[Flood Restoration Altona - FRM](https://huludirectory.com/listing/flood-restoration-altona--frm-2266373)；[Flood Restoration Altone - FRM](https://huludirectory.com/listing/flood-restoration-altone--frm-2266372)；[flood restoration Box Hill - FRM](https://aweblist.org/listing/flood-restoration-box-hill--frm-983312)
+- **law attorney** × 3（3 个目录）：[Facing Criminal Charges? Get Professional Legal Support from](https://huludirectory.com/listing/facing-criminal-charges-get-professional-legal-support-from-a-johor-criminal-law-attorney-2266376)；[Rockpoint Law Lemon Law Attorneys](https://www.abilogic.com/info/211191/rockpoint-law-lemon-law-attorneys.html)；[Your Legal Rights Matter – Consult a Skilled Criminal Law At](https://exampledir.com/listing/your-legal-rights-matter-–-consult-a-skilled-criminal-law-attorney-in-johor-317700)
+- **inference cost** × 3（2 个目录）：[IMPACT: Measuring Conditional Workflow Responses to Single-S](https://arxiv.org/abs/2612.11747)；[SARCache: Controlling Forecast Age in Diffusion Transformers](https://arxiv.org/abs/2612.11769)；[Teamorouter: Built for your Claude Code & Codex — the Native](https://awesomeindie.com/product/teamorouter)
+- **medical education** × 3（4 个目录）：[Best Medical Universities in China for Indian Students](https://aweblist.org/listing/best-medical-universities-in-china-for-indian-students-983340)；[NEET Coaching in Chandigarh](https://huludirectory.com/listing/neet-coaching-in-chandigarh-2266370)；[OSCE.ai: Transform OSCE practice](https://awesomeindie.com/product/osce-ai)
+- **property transaction** × 3（2 个目录）：[Conveyancing Lawyer in Johor for Smooth and Secure Property ](https://huludirectory.com/listing/conveyancing-lawyer-in-johor-for-smooth-and-secure-property-transactions-2266378)；[Conveyancing & Property Law Services in Johor for Confident ](https://huludirectory.com/listing/conveyancing-and-property-law-services-in-johor-for-confident-real-estate-decisions-2266379)；[Planning to Buy or Sell Property? Consult a Reliable Conveya](https://exampledir.com/listing/planning-to-buy-or-sell-property-consult-a-reliable-conveyancing-lawyer-in-johor-317702)
+- **empty room** × 3（3 个目录）：[AI Flip Room: Stage an empty room photo with AI, geometry in](https://awesomeindie.com/product/ai-flip-room)；[CaughtOnSantaCam](https://dealmyapp.com/listings/caughtonsantacam)；[Santa Caught on Camera](https://santacaughtoncam.com/)
+- **checked against** × 6（3 个目录）：[BestFree — 83 Free Services, Each Checked Against the Offici](https://a2place.com/listing/bestfree-—-83-free-services-each-checked-against-the-official-pricing-page-719801)；[BGMI Stylish Name Generator](https://10015.io/tools/bgmi-stylish-name)；[Clip Network: Cut long streams and podcasts into captioned s](https://saasolution.io/tool/clip-network)；[CS2 Name Generator](https://10015.io/tools/cs2-name-generator)
 
 ## 各目录今日新增与热门分类
 
 | 目录 | 新增 | 热门分类 |
 |---|---|---|
-| canopystack.dev | 95 | Other(43)、SaaS(37)、Dev tool(9) |
-| corpus.blog | 62 | sites(62) |
+| canopystack.dev | 105 | Other(53)、SaaS(33)、Dev tool(8) |
+| navs.site | 95 | website(94) |
+| shipboard.live | 79 | s(77) |
+| corpus.blog | 52 | sites(52) |
+| thehackstack.com | 51 |  |
 | aweblist.org | 50 |  |
 | directory6.org | 50 |  |
 | exampledir.com | 50 |  |
 | huludirectory.com | 50 |  |
-| nothumansearch.ai | 50 | ai-tools(19)、other(11)、developer(6) |
-| planet-ai.net | 50 | ContentCategory.RESEARCH(39)、ContentCategory.NEWS(6)、ContentCategory.TUTORIAL(5) |
-| postlaunchkit.com | 50 | design-media(10)、games(7)、education(7) |
-| thehackstack.com | 50 |  |
+| planet-ai.net | 50 | ContentCategory.RESEARCH(35)、ContentCategory.TUTORIAL(7)、ContentCategory.NEWS(6) |
+| postlaunchkit.com | 50 | games(16)、design-media(10)、productivity(5) |
 | zearches.com | 50 |  |
-| saasolution.io | 43 | Design, Photo & Video(13)、Education & Personal(11)、Marketing & SEO(5) |
 
 ## 跨目录重复 Cross-listing（历史累计，同一产品域名出现在 ≥2 个目录）
 
-- devin.ai（）：bestaitools.com, listedstartups.com, usefuturestack.com, zoipi.com
-- aigifgenerator.pro（AI GIF Generator - Text to GIF and Image to GIF）：canopystack.dev, launch.ignlab.net, worthtotry.com
-- dogesms.com（）：canopystack.dev, submissionwebdirectory.com, usalistingdirectory.com
-- kdpbook.ai（KDPBook）：canopystack.dev, launch.ignlab.net, startup88.com
-- klarr.net（Klarr）：canopystack.dev, launch.ignlab.net, startup88.com
-- motifdeck.com（MotifDeck）：canopystack.dev, listedstartups.com, startup88.com
-- openfirmlist.com（OpenFirmList）：canopystack.dev, listedstartups.com, startup88.com
-- podium.do（Podium）：canopystack.dev, hyzenpro.com, startup88.com
-- repostit.io（Repostit）：canopystack.dev, listedstartups.com, startup88.com
-- runonvps.com（RunOnVPS）：launch.ignlab.net, startup88.com, zearches.com
+- langchain.com（Context Engineering for AI Agents Starts with Retrieval）：nocodelib.com, planet-ai.net, zoipi.com
+- luvvoice.com（Luvvoice）：aitoolly.com, canopystack.dev, worthtotry.com
+- techcrunch.com（DeepSeek raises $15B right after Washington tells agencies to drop it）：bestaitools.com, listedstartups.com, planet-ai.net
+- aiagechanger.com（AI Age Changer）：canopystack.dev, listedstartups.com
+- blackfalcon-ai.app（Black Falcon AI）：canopystack.dev, listedstartups.com
+- couplenamegenerator.online（Couple Name Generator）：canopystack.dev, launch.ignlab.net
+- daksh.pro（Daksh.pro）：canopystack.dev, launch.ignlab.net
+- hitgames.io（HitGames）：canopystack.dev, listedstartups.com
+- instrumentalmaker.online（Instrumental Maker）：canopystack.dev, launch.ignlab.net
+- kepigame.org（KEPIGAME）：canopystack.dev, listedstartups.com
 
 ## 我们的站点已被目录公开展示
 
@@ -114,24 +114,25 @@
 
 ## 今日失败的来源
 
-- canadawebdir-com: RuntimeError: http 403（连续 44 天）
-- canadiandirectory-org: RuntimeError: http 403（连续 44 天）
-- sitelike-org: RuntimeError: http 403（连续 44 天）
-- hyzenpro-com: JSONDecodeError: Unterminated string starting at: line 1 column 6051882 (char 6051881)（连续 30 天）
-- listedstartups-com: RetryError: HTTPSConnectionPool(host='listedstartups.com', port=443): Max retries exceeded with url: /api/listings (Caused by ResponseError('too many 500 error responses'))（连续 1 天）
-- promoteindex-com: RetryError: HTTPSConnectionPool(host='promoteindex.com', port=443): Max retries exceeded with url: /api/v1/trending (Caused by ResponseError('too many 429 error responses'))（连续 37 天）
-- foundr-ai: RuntimeError: http 403（连续 44 天）
-- verzeichnis4you-de: ConnectionError: HTTPSConnectionPool(host='verzeichnis4you.de', port=443): Max retries exceeded with url: /feed (Caused by NameResolutionError("HTTPSConnection(host='verzeichnis4you.de', port=443): Fa（连续 10 天）
-- aiagentautomation-site: RuntimeError: sitemap http 403（连续 44 天）
-- aiimagetools-io: ConnectionError: HTTPSConnectionPool(host='aiimagetools.io', port=443): Max retries exceeded with url: /sitemap.xml (Caused by ReadTimeoutError("HTTPSConnectionPool(host='aiimagetools.io', port=443): （连续 5 天）
-- apprater-net: RuntimeError: sitemap http 403（连续 44 天）
-- discoverly-tech: RuntimeError: sitemap http 403（连续 34 天）
-- dowseai-com: RuntimeError: 0 entries parsed（连续 24 天）
-- humanornot-co: RuntimeError: sitemap http 404（连续 2 天）
-- listai-cc: ConnectTimeout: HTTPSConnectionPool(host='listai.cc', port=443): Max retries exceeded with url: /sitemap.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='listai.cc', port=443) at 0x7f59187d85（连续 41 天）
-- nextweekai-com: RuntimeError: sitemap http 403（连续 44 天）
-- phototoolfinder-com: RuntimeError: sitemap http 403（连续 44 天）
-- trillionagent-com: RuntimeError: sitemap http 403（连续 44 天）
-- webinhalt-de: RuntimeError: 0 entries parsed（连续 29 天）
+- canadawebdir-com: RuntimeError: http 403（连续 45 天）
+- canadiandirectory-org: RuntimeError: http 403（连续 45 天）
+- sitelike-org: RuntimeError: http 403（连续 45 天）
+- hyzenpro-com: JSONDecodeError: Unterminated string starting at: line 1 column 6001370 (char 6001369)（连续 31 天）
+- listedstartups-com: RetryError: HTTPSConnectionPool(host='listedstartups.com', port=443): Max retries exceeded with url: /api/listings (Caused by ResponseError('too many 500 error responses'))（连续 2 天）
+- madewithstack-com: RetryError: HTTPSConnectionPool(host='www.madewithstack.com', port=443): Max retries exceeded with url: /api/products (Caused by ResponseError('too many 503 error responses'))（连续 1 天）
+- promoteindex-com: RetryError: HTTPSConnectionPool(host='promoteindex.com', port=443): Max retries exceeded with url: /api/v1/trending (Caused by ResponseError('too many 429 error responses'))（连续 38 天）
+- foundr-ai: RuntimeError: http 403（连续 45 天）
+- verzeichnis4you-de: ConnectionError: HTTPSConnectionPool(host='verzeichnis4you.de', port=443): Max retries exceeded with url: /feed (Caused by NameResolutionError("HTTPSConnection(host='verzeichnis4you.de', port=443): Fa（连续 11 天）
+- aiagentautomation-site: RuntimeError: sitemap http 403（连续 45 天）
+- aiimagetools-io: ConnectionError: HTTPSConnectionPool(host='aiimagetools.io', port=443): Max retries exceeded with url: /sitemap.xml (Caused by ReadTimeoutError("HTTPSConnectionPool(host='aiimagetools.io', port=443): （连续 6 天）
+- apprater-net: RuntimeError: sitemap http 403（连续 45 天）
+- discoverly-tech: RuntimeError: sitemap http 403（连续 35 天）
+- dowseai-com: RuntimeError: 0 entries parsed（连续 25 天）
+- humanornot-co: RuntimeError: sitemap http 404（连续 3 天）
+- listai-cc: ConnectTimeout: HTTPSConnectionPool(host='listai.cc', port=443): Max retries exceeded with url: /sitemap.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='listai.cc', port=443) at 0x7f8c1c93aa（连续 42 天）
+- nextweekai-com: RuntimeError: sitemap http 403（连续 45 天）
+- phototoolfinder-com: RuntimeError: sitemap http 403（连续 45 天）
+- trillionagent-com: RuntimeError: sitemap http 403（连续 45 天）
+- webinhalt-de: RuntimeError: 0 entries parsed（连续 30 天）
 
 仓库 Repo: https://github.com/i3u8/launch-directory-radar

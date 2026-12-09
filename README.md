@@ -7,36 +7,36 @@
 ## 最新结果 Latest
 
 <!-- LATEST:START -->
-**2026-12-08** · 新增 1369 · 监控 197 个目录（今日成功 178）
+**2026-12-09** · 新增 1368 · 监控 197 个目录（今日成功 177）
 
 聚焦小词 Top 15:
 
-- `uae maan legacy` ×13（2 目录） 🆕：Cross-Border Inheritance in the UAE | Maan Legacy Solutions；Family Charters in the UAE | Maan Legacy Solutions
-- `coffee cafe canteen` ×4（4 目录） 🆕：Best AC Hostel On Ajmer Road Jaipur；Best Hostel In Dahmi Kalan Jaipur
-- `crafted drink live` ×3（4 目录） 🆕：Best Bar in C Scheme Jaipur；Family Bar & Restaurant in C Scheme Jaipur
-- `value relationship vision` ×3（2 目录） 🆕：Legacy & Estate Planning in the UAE | Maan Legacy Solutions；Maan Legacy Solutions
-- `succession planning` ×4（2 目录） 🆕：Family Succession Planning；Succession Planning in the UAE
-- `editable vector svg` ×2（2 目录） 🆕：Unlimited-SVG: AI Image to Editable Vector SVG Converter — s；Unlimited-SVG
-- `anime dere type` ×2（2 目录） 🆕：QuizDepth；Dere Type Quiz: Learn which of ten anime dere types fits you
-- `export txt srt` ×2（2 目录） 🆕：YouTube Transcript Generator；Video2Text
-- `force sensor market` ×2（2 目录） 🆕：Force Sensors Market Scope: Technology Trends, Applications,；Force Sensors Market Summary: Technology Advancements, Indus
-- `narrated video studio` ×2（2 目录） 🆕：VGenFlow；VGenFlow AI storyboard & narrated video studio for 1080p epi
-- `relevant vacancy employer` ×2（2 目录） 🆕：Online Jobs by Location；Latest Jobs in India
-- `minimally invasive technique` ×2（2 目录） 🆕：Lipoma in Dubai；Laparoscopic Surgeon in Undri Pune | Dr. Chopde's Hospital
-- `pde5 inhibitor tadalafil` ×2（2 目录） 🆕：Tadarise Black 80 Mg Safety Considerations Before Taking It；Vidalista 5 Mg And Men's Confidence In Intimate Relationship
-- `happywan api` ×3（2 目录） 🆕：HappyWan API — 45s AI Video Generation & Editing REST API — ；HappyWan AI Video Generator: Make 45-Second Clips Online — s
-- `gastro` ×8（2 目录） 🆕：Child Gastro Specialist Kondapur | Dr.Harshasree Pediatricia；FibroScan Test in Undri Pune | Dr. Chopde's Gastro & Obesity
+- `video downloader save` ×5（3 目录） 🆕：XtweetSaver；Instagram Video Downloader Save Instagram Reels, Stories & v
+- `backup pipe bursting` ×3（2 目录） 🆕：Flood Restoration Altona - FRM；Flood Restoration Altone - FRM
+- `pdf export` ×14（2 目录）：Free 2D/3D Floor Plan Maker & Sketch-to-CAD | PlanCaliber — ；ChatGPT to PDF Export ChatGPT threads to clean PDF, Markdown
+- `lachen lachung yumthang` ×2（2 目录） 🆕：North Sikkim Sharing；North Sikkim Sharing Travel LLP
+- `bharat sip investment` ×2（3 目录） 🆕：SIP Bharat – SIP Investment & Financial Planner；SIP Bharat – SIP Investment & Financial Planner in Thane
+- `char dham yatra` ×2（2 目录） 🆕：Travel Vaidya | Uttarakhand Tours & Char Dham Yatra Experts ；Travel Vaidya
+- `criminal law attorney` ×2（2 目录） 🆕：Facing Criminal Charges? Get Professional Legal Support from；Your Legal Rights Matter – Consult a Skilled Criminal Law At
+- `family law divorce` ×2（2 目录） 🆕：Family Law & Divorce Attorney in Johor for Sensitive Legal M；Navigate Divorce and Family Disputes with an Experienced Att
+- `glass onion therapy` ×2（2 目录） 🆕：Glass Onion Therapy；Glass Onion Therapy | Mental Healthcare in HSR Layout, Benga
+- `reduce inference cost` ×2（2 目录） 🆕：IMPACT: Measuring Conditional Workflow Responses to Single-S；Teamorouter: Built for your Claude Code & Codex — the Native
+- `rizeworld digital marketing` ×2（2 目录） 🆕：Meet Our Team | RizeWorld Digital Marketing Experts；Digital Marketing Services | Grow Your Business Online – Riz
+- `civil litigation lawyer` ×2（2 目录） 🆕：Trusted Civil Litigation Lawyer in Johor for Effective Legal；Experienced Civil Litigation Lawyer in Johor to Protect Your
+- `database client` ×2（2 目录） 🆕：Chat2DB: Ask your database a question in plain English and g；Chat2DB
+- `70+ language` ×2（2 目录） 🆕：Google Releases Gemini 4 Live and Live Translate With 0.39s ；Luvvoice
+- `conveyancing lawyer` ×2（2 目录） 🆕：Conveyancing Lawyer in Johor for Smooth and Secure Property ；Planning to Buy or Sell Property? Consult a Reliable Conveya
 
 微赛道归纳:
 
-- 跨境家族财富与遗产传承规划：maan legacy、uae maan legacy、succession planning、value relationship vision —— 面向阿联酋高净值家庭提供跨境遗产继承、家族宪章及代际传承规划的专业服务。
-- AI视频生成与字幕转写工具：happywan api、narrated video studio、export txt srt、vector svg converter、editable vector svg —— 利用AI实现长视频自动生成、旁白配音、字幕导出及图片转可编辑矢量图等多模态内容创作。
-- 印度本地生活与住宿餐饮推荐：coffee cafe canteen、crafted drink live、delicious food crafted、gym rooftop swimming —— 围绕斋浦尔等城市聚合青旅住宿、酒吧餐厅及健身休闲等本地生活场所信息。
-- 医疗健康专科服务与药物信息：gastro、minimally invasive technique、pde5 inhibitor tadalafil、force sensor market —— 涵盖儿科消化专科、微创外科手术预约、男性健康药物科普及力传感器行业市场报告。
-- 按地理位置匹配的在线招聘平台：relevant vacancy employer、skill experience location —— 根据技能、经验和地点为用户聚合印度地区在线职位与雇主信息。
-- 二次元性格测试与互动娱乐：anime dere type —— 通过测验帮助用户匹配动漫中十种经典角色性格类型（Dere Type），属于轻量级互动娱乐产品。
+- 法律服务本地化获客：criminal law attorney、family law divorce、civil litigation lawyer、conveyancing lawyer、law divorce attorney、law attorney —— 围绕刑事、婚姻、民事、房产过户等法律细分领域，按地域（Johor等）做律师服务引流站群。
+- AI推理降本与数据库交互：reduce inference cost、database client —— 降低大模型推理开销（路由/评估），以及用自然语言直接查询数据库的AI工具。
+- 心理健康本地化服务：glass onion therapy、hsr layout bengaluru —— 在印度班加罗尔HSR Layout等区域落地心理健康/心理咨询服务站点。
+- 宗教朝圣与小众旅行：char dham yatra、lachen lachung yumthang、north sikkim sharing —— 围绕印度北阿坎德邦Char Dham朝圣路线及北锡金徒步线路做垂直旅行服务。
+- 印度个人理财规划：bharat sip investment、fund retirement planning —— 面向印度用户的SIP定投与退休基金规划工具。
+- 洪水灾后修复服务：backup pipe bursting、mould related problem —— 澳洲地区水灾后的管道爆裂与霉菌治理修复服务。
 
-完整报告: [reports/2026-12-08.md](reports/2026-12-08.md)
+完整报告: [reports/2026-12-09.md](reports/2026-12-09.md)
 <!-- LATEST:END -->
 
 ## 筛查概况 Screening summary

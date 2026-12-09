@@ -1,0 +1,676 @@
+{
+ "date": "2026-12-09",
+ "sources_total": 478,
+ "sources_enabled": 197,
+ "sources_ok": 177,
+ "sources_failed": 20,
+ "failed_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "hyzenpro-com",
+  "listedstartups-com",
+  "madewithstack-com",
+  "promoteindex-com",
+  "foundr-ai",
+  "verzeichnis4you-de",
+  "aiagentautomation-site",
+  "aiimagetools-io",
+  "apprater-net",
+  "discoverly-tech",
+  "dowseai-com",
+  "humanornot-co",
+  "listai-cc",
+  "nextweekai-com",
+  "phototoolfinder-com",
+  "trillionagent-com",
+  "webinhalt-de"
+ ],
+ "flagged_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "hyzenpro-com",
+  "promoteindex-com",
+  "foundr-ai",
+  "verzeichnis4you-de",
+  "aiagentautomation-site",
+  "aiimagetools-io",
+  "apprater-net",
+  "discoverly-tech",
+  "dowseai-com",
+  "humanornot-co",
+  "listai-cc",
+  "nextweekai-com",
+  "phototoolfinder-com",
+  "trillionagent-com",
+  "webinhalt-de"
+ ],
+ "new_today": 1368,
+ "new_today_unique": 1284,
+ "ai_share_today": 0.22,
+ "ai_share_30d": 0.24,
+ "niche_terms": [
+  {
+   "term": "video downloader save",
+   "count": 5,
+   "sources": 3,
+   "ratio": 271.2,
+   "new": true,
+   "examples": [
+    {
+     "name": "XtweetSaver",
+     "url": "https://zearches.com/site/software-saas/xtweetsaver-com-a1cecdd546"
+    },
+    {
+     "name": "Instagram Video Downloader Save Instagram Reels, Stories & v",
+     "url": "https://thehackstack.com/s/neocortexai-27"
+    },
+    {
+     "name": "Patreon Video Downloader Save Patreon videos & creator clips",
+     "url": "https://thehackstack.com/s/neocortexai-29"
+    }
+   ]
+  },
+  {
+   "term": "backup pipe bursting",
+   "count": 3,
+   "sources": 2,
+   "ratio": 162.7,
+   "new": true,
+   "examples": [
+    {
+     "name": "Flood Restoration Altona - FRM",
+     "url": "https://huludirectory.com/listing/flood-restoration-altona--frm-2266373"
+    },
+    {
+     "name": "Flood Restoration Altone - FRM",
+     "url": "https://huludirectory.com/listing/flood-restoration-altone--frm-2266372"
+    },
+    {
+     "name": "flood restoration Box Hill - FRM",
+     "url": "https://aweblist.org/listing/flood-restoration-box-hill--frm-983312"
+    }
+   ]
+  },
+  {
+   "term": "pdf export",
+   "count": 14,
+   "sources": 2,
+   "ratio": 69.0,
+   "new": false,
+   "examples": [
+    {
+     "name": "Free 2D/3D Floor Plan Maker & Sketch-to-CAD | PlanCaliber — ",
+     "url": "https://nothumansearch.ai/site/plancaliber.com"
+    },
+    {
+     "name": "ChatGPT to PDF Export ChatGPT threads to clean PDF, Markdown",
+     "url": "https://thehackstack.com/s/neocortexai-6"
+    },
+    {
+     "name": "Claude to PDF Export Claude AI chats to clean PDF, Markdown,",
+     "url": "https://thehackstack.com/s/neocortexai-7"
+    }
+   ]
+  },
+  {
+   "term": "lachen lachung yumthang",
+   "count": 2,
+   "sources": 2,
+   "ratio": 108.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "North Sikkim Sharing",
+     "url": "https://exampledir.com/listing/north-sikkim-sharing-317686"
+    },
+    {
+     "name": "North Sikkim Sharing Travel LLP",
+     "url": "https://exampledir.com/listing/north-sikkim-sharing-travel-llp-317687"
+    }
+   ]
+  },
+  {
+   "term": "bharat sip investment",
+   "count": 2,
+   "sources": 3,
+   "ratio": 108.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "SIP Bharat – SIP Investment & Financial Planner",
+     "url": "https://huludirectory.com/listing/sip-bharat-–-sip-investment-and-financial-planner-2266382"
+    },
+    {
+     "name": "SIP Bharat – SIP Investment & Financial Planner in Thane",
+     "url": "https://aweblist.org/listing/sip-bharat-–-sip-investment-and-financial-planner-in-thane-983315"
+    }
+   ]
+  },
+  {
+   "term": "char dham yatra",
+   "count": 2,
+   "sources": 2,
+   "ratio": 108.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Travel Vaidya | Uttarakhand Tours & Char Dham Yatra Experts ",
+     "url": "https://nothumansearch.ai/site/travelvaidya.com"
+    },
+    {
+     "name": "Travel Vaidya",
+     "url": "https://azn8.com/listing/travel-vaidya"
+    }
+   ]
+  },
+  {
+   "term": "criminal law attorney",
+   "count": 2,
+   "sources": 2,
+   "ratio": 108.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Facing Criminal Charges? Get Professional Legal Support from",
+     "url": "https://huludirectory.com/listing/facing-criminal-charges-get-professional-legal-support-from-a-johor-criminal-law-attorney-2266376"
+    },
+    {
+     "name": "Your Legal Rights Matter – Consult a Skilled Criminal Law At",
+     "url": "https://exampledir.com/listing/your-legal-rights-matter-–-consult-a-skilled-criminal-law-attorney-in-johor-317700"
+    }
+   ]
+  },
+  {
+   "term": "family law divorce",
+   "count": 2,
+   "sources": 2,
+   "ratio": 108.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Family Law & Divorce Attorney in Johor for Sensitive Legal M",
+     "url": "https://huludirectory.com/listing/family-law-and-divorce-attorney-in-johor-for-sensitive-legal-matters-2266377"
+    },
+    {
+     "name": "Navigate Divorce and Family Disputes with an Experienced Att",
+     "url": "https://exampledir.com/listing/navigate-divorce-and-family-disputes-with-an-experienced-attorney-in-johor-317701"
+    }
+   ]
+  },
+  {
+   "term": "glass onion therapy",
+   "count": 2,
+   "sources": 2,
+   "ratio": 108.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Glass Onion Therapy",
+     "url": "https://whatareyoubuilding.ai/product/glass-onion-therapy"
+    },
+    {
+     "name": "Glass Onion Therapy | Mental Healthcare in HSR Layout, Benga",
+     "url": "https://nothumansearch.ai/site/glassoniontherapy.com"
+    }
+   ]
+  },
+  {
+   "term": "reduce inference cost",
+   "count": 2,
+   "sources": 2,
+   "ratio": 108.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "IMPACT: Measuring Conditional Workflow Responses to Single-S",
+     "url": "https://arxiv.org/abs/2612.11747"
+    },
+    {
+     "name": "Teamorouter: Built for your Claude Code & Codex — the Native",
+     "url": "https://awesomeindie.com/product/teamorouter"
+    }
+   ]
+  },
+  {
+   "term": "rizeworld digital marketing",
+   "count": 2,
+   "sources": 2,
+   "ratio": 108.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Meet Our Team | RizeWorld Digital Marketing Experts",
+     "url": "https://directory6.org/listing/meet-our-team-rizeworld-digital-marketing-experts-730127"
+    },
+    {
+     "name": "Digital Marketing Services | Grow Your Business Online – Riz",
+     "url": "https://aweblist.org/listing/digital-marketing-services-grow-your-business-online-–-rizeworld-983309"
+    }
+   ]
+  },
+  {
+   "term": "civil litigation lawyer",
+   "count": 2,
+   "sources": 2,
+   "ratio": 108.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Trusted Civil Litigation Lawyer in Johor for Effective Legal",
+     "url": "https://exampledir.com/listing/trusted-civil-litigation-lawyer-in-johor-for-effective-legal-representation-317699"
+    },
+    {
+     "name": "Experienced Civil Litigation Lawyer in Johor to Protect Your",
+     "url": "https://huludirectory.com/listing/experienced-civil-litigation-lawyer-in-johor-to-protect-your-legal-rights-2266375"
+    }
+   ]
+  },
+  {
+   "term": "database client",
+   "count": 2,
+   "sources": 2,
+   "ratio": 108.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Chat2DB: Ask your database a question in plain English and g",
+     "url": "https://saasolution.io/tool/chat2db"
+    },
+    {
+     "name": "Chat2DB",
+     "url": "https://zearches.com/site/software-saas/chat2db-ai-72c3ca4987"
+    }
+   ]
+  },
+  {
+   "term": "70+ language",
+   "count": 2,
+   "sources": 2,
+   "ratio": 108.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Google Releases Gemini 4 Live and Live Translate With 0.39s ",
+     "url": "https://marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release"
+    },
+    {
+     "name": "Luvvoice",
+     "url": "https://luvvoice.com/"
+    }
+   ]
+  },
+  {
+   "term": "conveyancing lawyer",
+   "count": 2,
+   "sources": 2,
+   "ratio": 108.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Conveyancing Lawyer in Johor for Smooth and Secure Property ",
+     "url": "https://huludirectory.com/listing/conveyancing-lawyer-in-johor-for-smooth-and-secure-property-transactions-2266378"
+    },
+    {
+     "name": "Planning to Buy or Sell Property? Consult a Reliable Conveya",
+     "url": "https://exampledir.com/listing/planning-to-buy-or-sell-property-consult-a-reliable-conveyancing-lawyer-in-johor-317702"
+    }
+   ]
+  }
+ ],
+ "new_terms": [
+  {
+   "term": "mould related problem",
+   "count": 3,
+   "sources": 2,
+   "ratio": 162.7,
+   "new": true,
+   "examples": [
+    {
+     "name": "Flood Restoration Altona - FRM",
+     "url": "https://huludirectory.com/listing/flood-restoration-altona--frm-2266373"
+    },
+    {
+     "name": "Flood Restoration Altone - FRM",
+     "url": "https://huludirectory.com/listing/flood-restoration-altone--frm-2266372"
+    },
+    {
+     "name": "flood restoration Box Hill - FRM",
+     "url": "https://aweblist.org/listing/flood-restoration-box-hill--frm-983312"
+    }
+   ]
+  },
+  {
+   "term": "fund retirement planning",
+   "count": 2,
+   "sources": 3,
+   "ratio": 108.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "SIP Bharat – SIP Investment & Financial Planner",
+     "url": "https://huludirectory.com/listing/sip-bharat-–-sip-investment-and-financial-planner-2266382"
+    },
+    {
+     "name": "SIP Bharat – SIP Investment & Financial Planner in Thane",
+     "url": "https://aweblist.org/listing/sip-bharat-–-sip-investment-and-financial-planner-in-thane-983315"
+    }
+   ]
+  },
+  {
+   "term": "hsr layout bengaluru",
+   "count": 2,
+   "sources": 2,
+   "ratio": 108.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Glass Onion Therapy",
+     "url": "https://whatareyoubuilding.ai/product/glass-onion-therapy"
+    },
+    {
+     "name": "Glass Onion Therapy | Mental Healthcare in HSR Layout, Benga",
+     "url": "https://nothumansearch.ai/site/glassoniontherapy.com"
+    }
+   ]
+  },
+  {
+   "term": "law divorce attorney",
+   "count": 2,
+   "sources": 2,
+   "ratio": 108.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Family Law & Divorce Attorney in Johor for Sensitive Legal M",
+     "url": "https://huludirectory.com/listing/family-law-and-divorce-attorney-in-johor-for-sensitive-legal-matters-2266377"
+    },
+    {
+     "name": "Navigate Divorce and Family Disputes with an Experienced Att",
+     "url": "https://exampledir.com/listing/navigate-divorce-and-family-disputes-with-an-experienced-attorney-in-johor-317701"
+    }
+   ]
+  },
+  {
+   "term": "north sikkim sharing",
+   "count": 2,
+   "sources": 3,
+   "ratio": 108.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "North Sikkim Sharing",
+     "url": "https://exampledir.com/listing/north-sikkim-sharing-317686"
+    },
+    {
+     "name": "North Sikkim Sharing Travel LLP",
+     "url": "https://exampledir.com/listing/north-sikkim-sharing-travel-llp-317687"
+    }
+   ]
+  },
+  {
+   "term": "law attorney",
+   "count": 3,
+   "sources": 3,
+   "ratio": 162.7,
+   "new": true,
+   "examples": [
+    {
+     "name": "Facing Criminal Charges? Get Professional Legal Support from",
+     "url": "https://huludirectory.com/listing/facing-criminal-charges-get-professional-legal-support-from-a-johor-criminal-law-attorney-2266376"
+    },
+    {
+     "name": "Your Legal Rights Matter – Consult a Skilled Criminal Law At",
+     "url": "https://exampledir.com/listing/your-legal-rights-matter-–-consult-a-skilled-criminal-law-attorney-in-johor-317700"
+    },
+    {
+     "name": "Rockpoint Law Lemon Law Attorneys",
+     "url": "https://www.abilogic.com/info/211191/rockpoint-law-lemon-law-attorneys.html"
+    }
+   ]
+  },
+  {
+   "term": "creator meme",
+   "count": 2,
+   "sources": 2,
+   "ratio": 108.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Viggle AI",
+     "url": "https://viggle.ai/"
+    },
+    {
+     "name": "SameButMe",
+     "url": "https://whatareyoubuilding.ai/product/samebutme"
+    }
+   ]
+  },
+  {
+   "term": "customer message",
+   "count": 2,
+   "sources": 2,
+   "ratio": 108.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "EngageIM",
+     "url": "https://zearches.com/site/software-saas/engageim-com-9ca9a6350f"
+    },
+    {
+     "name": "ReplyNative",
+     "url": "https://replynative.com/"
+    }
+   ]
+  },
+  {
+   "term": "dham yatra",
+   "count": 2,
+   "sources": 2,
+   "ratio": 108.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Travel Vaidya | Uttarakhand Tours & Char Dham Yatra Experts ",
+     "url": "https://nothumansearch.ai/site/travelvaidya.com"
+    },
+    {
+     "name": "Travel Vaidya",
+     "url": "https://azn8.com/listing/travel-vaidya"
+    }
+   ]
+  },
+  {
+   "term": "machinery automation",
+   "count": 2,
+   "sources": 2,
+   "ratio": 108.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Industrial Hard Chrome Rods - Shandong Baokun Metal Material",
+     "url": "https://sdbksteel.com/product-category/chrome-rods"
+    },
+    {
+     "name": "Mega Marine – Engines, Ship Machinery & Parts",
+     "url": "https://directory6.org/listing/mega-marine-–-engines-ship-machinery-and-parts-730145"
+    }
+   ]
+  }
+ ],
+ "clusters": [
+  {
+   "term": "video downloader save",
+   "size": 5,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Instagram Video Downloader Save Instagram Reels, Stories & v",
+     "url": "https://thehackstack.com/s/neocortexai-27"
+    },
+    {
+     "name": "Patreon Video Downloader Save Patreon videos & creator clips",
+     "url": "https://thehackstack.com/s/neocortexai-29"
+    },
+    {
+     "name": "Reddit Video Downloader Save Reddit videos & GIFs with merge",
+     "url": "https://thehackstack.com/s/neocortexai-28"
+    },
+    {
+     "name": "Threads Video Downloader Save Threads videos, Reels & clips ",
+     "url": "https://thehackstack.com/s/neocortexai-30"
+    }
+   ]
+  },
+  {
+   "term": "backup pipe bursting",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Flood Restoration Altona - FRM",
+     "url": "https://huludirectory.com/listing/flood-restoration-altona--frm-2266373"
+    },
+    {
+     "name": "Flood Restoration Altone - FRM",
+     "url": "https://huludirectory.com/listing/flood-restoration-altone--frm-2266372"
+    },
+    {
+     "name": "flood restoration Box Hill - FRM",
+     "url": "https://aweblist.org/listing/flood-restoration-box-hill--frm-983312"
+    }
+   ]
+  },
+  {
+   "term": "law attorney",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Facing Criminal Charges? Get Professional Legal Support from",
+     "url": "https://huludirectory.com/listing/facing-criminal-charges-get-professional-legal-support-from-a-johor-criminal-law-attorney-2266376"
+    },
+    {
+     "name": "Rockpoint Law Lemon Law Attorneys",
+     "url": "https://www.abilogic.com/info/211191/rockpoint-law-lemon-law-attorneys.html"
+    },
+    {
+     "name": "Your Legal Rights Matter – Consult a Skilled Criminal Law At",
+     "url": "https://exampledir.com/listing/your-legal-rights-matter-–-consult-a-skilled-criminal-law-attorney-in-johor-317700"
+    }
+   ]
+  },
+  {
+   "term": "inference cost",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "IMPACT: Measuring Conditional Workflow Responses to Single-S",
+     "url": "https://arxiv.org/abs/2612.11747"
+    },
+    {
+     "name": "SARCache: Controlling Forecast Age in Diffusion Transformers",
+     "url": "https://arxiv.org/abs/2612.11769"
+    },
+    {
+     "name": "Teamorouter: Built for your Claude Code & Codex — the Native",
+     "url": "https://awesomeindie.com/product/teamorouter"
+    }
+   ]
+  },
+  {
+   "term": "medical education",
+   "size": 3,
+   "sources": 4,
+   "examples": [
+    {
+     "name": "Best Medical Universities in China for Indian Students",
+     "url": "https://aweblist.org/listing/best-medical-universities-in-china-for-indian-students-983340"
+    },
+    {
+     "name": "NEET Coaching in Chandigarh",
+     "url": "https://huludirectory.com/listing/neet-coaching-in-chandigarh-2266370"
+    },
+    {
+     "name": "OSCE.ai: Transform OSCE practice",
+     "url": "https://awesomeindie.com/product/osce-ai"
+    }
+   ]
+  },
+  {
+   "term": "property transaction",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Conveyancing Lawyer in Johor for Smooth and Secure Property ",
+     "url": "https://huludirectory.com/listing/conveyancing-lawyer-in-johor-for-smooth-and-secure-property-transactions-2266378"
+    },
+    {
+     "name": "Conveyancing & Property Law Services in Johor for Confident ",
+     "url": "https://huludirectory.com/listing/conveyancing-and-property-law-services-in-johor-for-confident-real-estate-decisions-2266379"
+    },
+    {
+     "name": "Planning to Buy or Sell Property? Consult a Reliable Conveya",
+     "url": "https://exampledir.com/listing/planning-to-buy-or-sell-property-consult-a-reliable-conveyancing-lawyer-in-johor-317702"
+    }
+   ]
+  },
+  {
+   "term": "empty room",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "AI Flip Room: Stage an empty room photo with AI, geometry in",
+     "url": "https://awesomeindie.com/product/ai-flip-room"
+    },
+    {
+     "name": "CaughtOnSantaCam",
+     "url": "https://dealmyapp.com/listings/caughtonsantacam"
+    },
+    {
+     "name": "Santa Caught on Camera",
+     "url": "https://santacaughtoncam.com/"
+    }
+   ]
+  },
+  {
+   "term": "checked against",
+   "size": 6,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "BestFree — 83 Free Services, Each Checked Against the Offici",
+     "url": "https://a2place.com/listing/bestfree-—-83-free-services-each-checked-against-the-official-pricing-page-719801"
+    },
+    {
+     "name": "BGMI Stylish Name Generator",
+     "url": "https://10015.io/tools/bgmi-stylish-name"
+    },
+    {
+     "name": "Clip Network: Cut long streams and podcasts into captioned s",
+     "url": "https://saasolution.io/tool/clip-network"
+    },
+    {
+     "name": "CS2 Name Generator",
+     "url": "https://10015.io/tools/cs2-name-generator"
+    }
+   ]
+  }
+ ],
+ "signals": [
+  "小词「video downloader save」今日 5 个产品/3 个目录：XtweetSaver、Instagram Video Downloader Save Instagram Reels, Stories & v",
+  "小词「backup pipe bursting」今日 3 个产品/2 个目录：Flood Restoration Altona - FRM、Flood Restoration Altone - FRM",
+  "小词「pdf export」今日 14 个产品/2 个目录：Free 2D/3D Floor Plan Maker & Sketch-to-CAD | PlanCaliber — 、ChatGPT to PDF Export ChatGPT threads to clean PDF, Markdown",
+  "同日小簇「video downloader save」5 个相似产品：Instagram Video Downloader Save Instagram Reels, Stories & v、Patreon Video Downloader Save Patreon videos & creator clips、Reddit Video Downloader Save Reddit videos & GIFs with merge",
+  "同日小簇「backup pipe bursting」3 个相似产品：Flood Restoration Altona - FRM、Flood Restoration Altone - FRM、flood restoration Box Hill - FRM",
+  "跨目录同时出现：langchain.com（3 个目录）",
+  "跨目录同时出现：luvvoice.com（3 个目录）"
+ ],
+ "repo": "https://github.com/i3u8/launch-directory-radar",
+ "report_url": "https://github.com/i3u8/launch-directory-radar/blob/main/reports/2026-12-09.md",
+ "niche_groups": "- 法律服务本地化获客：criminal law attorney、family law divorce、civil litigation lawyer、conveyancing lawyer、law divorce attorney、law attorney —— 围绕刑事、婚姻、民事、房产过户等法律细分领域，按地域（Johor等）做律师服务引流站群。\n- AI推理降本与数据库交互：reduce inference cost、database client —— 降低大模型推理开销（路由/评估），以及用自然语言直接查询数据库的AI工具。\n- 心理健康本地化服务：glass onion therapy、hsr layout bengaluru —— 在印度班加罗尔HSR Layout等区域落地心理健康/心理咨询服务站点。\n- 宗教朝圣与小众旅行：char dham yatra、lachen lachung yumthang、north sikkim sharing —— 围绕印度北阿坎德邦Char Dham朝圣路线及北锡金徒步线路做垂直旅行服务。\n- 印度个人理财规划：bharat sip investment、fund retirement planning —— 面向印度用户的SIP定投与退休基金规划工具。\n- 洪水灾后修复服务：backup pipe bursting、mould related problem —— 澳洲地区水灾后的管道爆裂与霉菌治理修复服务。"
+}
