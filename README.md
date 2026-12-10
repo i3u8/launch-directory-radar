@@ -7,36 +7,36 @@
 ## 最新结果 Latest
 
 <!-- LATEST:START -->
-**2026-12-09** · 新增 1368 · 监控 197 个目录（今日成功 177）
+**2026-12-10** · 新增 1437 · 监控 197 个目录（今日成功 160）
 
 聚焦小词 Top 15:
 
-- `video downloader save` ×5（3 目录） 🆕：XtweetSaver；Instagram Video Downloader Save Instagram Reels, Stories & v
-- `backup pipe bursting` ×3（2 目录） 🆕：Flood Restoration Altona - FRM；Flood Restoration Altone - FRM
-- `pdf export` ×14（2 目录）：Free 2D/3D Floor Plan Maker & Sketch-to-CAD | PlanCaliber — ；ChatGPT to PDF Export ChatGPT threads to clean PDF, Markdown
-- `lachen lachung yumthang` ×2（2 目录） 🆕：North Sikkim Sharing；North Sikkim Sharing Travel LLP
-- `bharat sip investment` ×2（3 目录） 🆕：SIP Bharat – SIP Investment & Financial Planner；SIP Bharat – SIP Investment & Financial Planner in Thane
-- `char dham yatra` ×2（2 目录） 🆕：Travel Vaidya | Uttarakhand Tours & Char Dham Yatra Experts ；Travel Vaidya
-- `criminal law attorney` ×2（2 目录） 🆕：Facing Criminal Charges? Get Professional Legal Support from；Your Legal Rights Matter – Consult a Skilled Criminal Law At
-- `family law divorce` ×2（2 目录） 🆕：Family Law & Divorce Attorney in Johor for Sensitive Legal M；Navigate Divorce and Family Disputes with an Experienced Att
-- `glass onion therapy` ×2（2 目录） 🆕：Glass Onion Therapy；Glass Onion Therapy | Mental Healthcare in HSR Layout, Benga
-- `reduce inference cost` ×2（2 目录） 🆕：IMPACT: Measuring Conditional Workflow Responses to Single-S；Teamorouter: Built for your Claude Code & Codex — the Native
-- `rizeworld digital marketing` ×2（2 目录） 🆕：Meet Our Team | RizeWorld Digital Marketing Experts；Digital Marketing Services | Grow Your Business Online – Riz
-- `civil litigation lawyer` ×2（2 目录） 🆕：Trusted Civil Litigation Lawyer in Johor for Effective Legal；Experienced Civil Litigation Lawyer in Johor to Protect Your
-- `database client` ×2（2 目录） 🆕：Chat2DB: Ask your database a question in plain English and g；Chat2DB
-- `70+ language` ×2（2 目录） 🆕：Google Releases Gemini 4 Live and Live Translate With 0.39s ；Luvvoice
-- `conveyancing lawyer` ×2（2 目录） 🆕：Conveyancing Lawyer in Johor for Smooth and Secure Property ；Planning to Buy or Sell Property? Consult a Reliable Conveya
+- `animated react ui` ×4（2 目录） 🆕：MotionUIKit - Animated React UI Components；MotionUIKit - Animated React UI Components and Templates
+- `pdf highlighter` ×4（2 目录） 🆕：PDF Highlighter；PDF Highlighter Color-coded PDF highlights with notes you ca
+- `alert become assigned` ×2（2 目录） 🆕：Alltrace；Alltrace - IoT asset and operations platform
+- `anti corrosive coating` ×2（2 目录） 🆕：Hamster Tri-Hybrid Split AC；Hamster Tri-Hybrid Split AC - Kerala Coastal Split AC
+- `inventory facility management` ×2（2 目录） 🆕：Alltrace；Alltrace - IoT Asset, Inventory and Facility Management
+- `live market price` ×2（2 目录） 🆕：Weko.PRO；Card Binder Scanner
+- `api data sync` ×2（3 目录） 🆕：HubSpot Integration Services | API & Data Sync - Nid；HubSpot Integration Services | API & Data Sync - Nidi
+- `erectile dysfunction pill` ×2（2 目录） 🆕：Erectile Dysfunction Pills Online；Erectile Dysfunction Pills Online Compare online ED prescrip
+- `formation trade license` ×2（2 目录） 🆕：New Business Setup Company in Dubai - NuSetUp；New Business Setup Company in Dubai, UAE - NuSetUp
+- `iot sensor signal` ×2（2 目录） 🆕：Alltrace；Alltrace Turn IoT sensor signals into tasks in one system. 💬
+- `motel near mobridge` ×2（2 目录） 🆕：Comfortable Stay at a Motel Near Mobridge SD for Every Trave；Looking for a Motel Near Mobridge SD? Experience Selby Motel
+- `component section` ×2（2 目录） 🆕：MotionUIKit；MotionUIKit Motion-ready components, sections and templates 
+- `american glp` ×2（2 目录） 🆕：American GLP；American GLP A coverage desk on who pays for a GLP-1 in the 
+- `crm follow` ×2（2 目录） 🆕：Self-Serve B2B Go-to-Market Software | RevGambit — score 45/；RevGambit
+- `digital manufacturing` ×2（2 目录） 🆕：Manufacturing Technology Staffing for Digital Industry Trans；Wistwin® | Bharat's Digital Manufacturing Platform
 
 微赛道归纳:
 
-- 法律服务本地化获客：criminal law attorney、family law divorce、civil litigation lawyer、conveyancing lawyer、law divorce attorney、law attorney —— 围绕刑事、婚姻、民事、房产过户等法律细分领域，按地域（Johor等）做律师服务引流站群。
-- AI推理降本与数据库交互：reduce inference cost、database client —— 降低大模型推理开销（路由/评估），以及用自然语言直接查询数据库的AI工具。
-- 心理健康本地化服务：glass onion therapy、hsr layout bengaluru —— 在印度班加罗尔HSR Layout等区域落地心理健康/心理咨询服务站点。
-- 宗教朝圣与小众旅行：char dham yatra、lachen lachung yumthang、north sikkim sharing —— 围绕印度北阿坎德邦Char Dham朝圣路线及北锡金徒步线路做垂直旅行服务。
-- 印度个人理财规划：bharat sip investment、fund retirement planning —— 面向印度用户的SIP定投与退休基金规划工具。
-- 洪水灾后修复服务：backup pipe bursting、mould related problem —— 澳洲地区水灾后的管道爆裂与霉菌治理修复服务。
+- React 动效组件库：animated react ui、react ui component、component section —— 提供带动画效果的 React UI 组件与模板，降低前端交互开发成本
+- IoT 资产与设施管理平台：iot sensor signal、become assigned task、alert become assigned、inventory facility management、monitoring inventory facility —— 将 IoT 传感器信号统一转化为任务流，覆盖资产、库存与设施监控
+- Dubai 公司注册与签证服务：formation trade license、license visa banking —— 在迪拜提供营业执照、签证及银行开户一站式企业设立服务
+- PDF 标注与笔记工具：pdf highlighter —— 对 PDF 文件进行彩色高亮标注并附加笔记
+- GLP-1 药物支付覆盖查询：american glp —— 提供 GLP-1 类药物的保险支付与报销覆盖信息
+- B2B 数据集成与 CRM 自动化：api data sync、automate data transfer、crm follow —— 通过 API 实现系统间数据自动同步，并驱动 CRM 跟进流程
 
-完整报告: [reports/2026-12-09.md](reports/2026-12-09.md)
+完整报告: [reports/2026-12-10.md](reports/2026-12-10.md)
 <!-- LATEST:END -->
 
 ## 筛查概况 Screening summary

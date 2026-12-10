@@ -1,0 +1,673 @@
+{
+ "date": "2026-12-10",
+ "sources_total": 478,
+ "sources_enabled": 197,
+ "sources_ok": 160,
+ "sources_failed": 37,
+ "failed_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "aitoolshunt-com",
+  "gateofai-com",
+  "hyzenpro-com",
+  "listedstartups-com",
+  "madewithstack-com",
+  "promoteindex-com",
+  "aitoolsup-com",
+  "bestaitools-com",
+  "dealmyapp-com",
+  "elf08-com",
+  "foundr-ai",
+  "peplio-com",
+  "startupaitools-com",
+  "startups-snapmunk-com",
+  "thequestion-it",
+  "verzeichnis4you-de",
+  "aiagentautomation-site"
+ ],
+ "flagged_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "hyzenpro-com",
+  "listedstartups-com",
+  "promoteindex-com",
+  "foundr-ai",
+  "verzeichnis4you-de",
+  "aiagentautomation-site",
+  "aiimagetools-io",
+  "apprater-net",
+  "discoverly-tech",
+  "dowseai-com",
+  "humanornot-co",
+  "listai-cc",
+  "nextweekai-com",
+  "phototoolfinder-com",
+  "trillionagent-com",
+  "webinhalt-de"
+ ],
+ "new_today": 1437,
+ "new_today_unique": 1368,
+ "ai_share_today": 0.26,
+ "ai_share_30d": 0.24,
+ "niche_terms": [
+  {
+   "term": "animated react ui",
+   "count": 4,
+   "sources": 2,
+   "ratio": 203.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "MotionUIKit - Animated React UI Components",
+     "url": "https://exampledir.com/listing/motionuikit--animated-react-ui-components-317914"
+    },
+    {
+     "name": "MotionUIKit - Animated React UI Components and Templates",
+     "url": "https://exampledir.com/listing/motionuikit--animated-react-ui-components-and-templates-317916"
+    },
+    {
+     "name": "MotionUIKit: Animated React UI Components and Sections",
+     "url": "https://exampledir.com/listing/motionuikit-animated-react-ui-components-and-sections-317915"
+    }
+   ]
+  },
+  {
+   "term": "pdf highlighter",
+   "count": 4,
+   "sources": 2,
+   "ratio": 203.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "PDF Highlighter",
+     "url": "https://whatareyoubuilding.ai/product/pdf-highlighter"
+    },
+    {
+     "name": "PDF Highlighter Color-coded PDF highlights with notes you ca",
+     "url": "https://thehackstack.com/s/pdfhighlighter-5"
+    },
+    {
+     "name": "PDF Highlighter Highlight PDF text by hand or with an AI pro",
+     "url": "https://thehackstack.com/s/pdfhighlighter-4"
+    }
+   ]
+  },
+  {
+   "term": "alert become assigned",
+   "count": 2,
+   "sources": 2,
+   "ratio": 101.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Alltrace",
+     "url": "https://exampledir.com/listing/alltrace-317909"
+    },
+    {
+     "name": "Alltrace - IoT asset and operations platform",
+     "url": "https://exampledir.com/listing/alltrace--iot-asset-and-operations-platform-317910"
+    }
+   ]
+  },
+  {
+   "term": "anti corrosive coating",
+   "count": 2,
+   "sources": 2,
+   "ratio": 101.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Hamster Tri-Hybrid Split AC",
+     "url": "https://exampledir.com/listing/hamster-tri-hybrid-split-ac-317869"
+    },
+    {
+     "name": "Hamster Tri-Hybrid Split AC - Kerala Coastal Split AC",
+     "url": "https://exampledir.com/listing/hamster-tri-hybrid-split-ac--kerala-coastal-split-ac-317870"
+    }
+   ]
+  },
+  {
+   "term": "inventory facility management",
+   "count": 2,
+   "sources": 2,
+   "ratio": 101.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Alltrace",
+     "url": "https://whatareyoubuilding.ai/product/alltrace"
+    },
+    {
+     "name": "Alltrace - IoT Asset, Inventory and Facility Management",
+     "url": "https://exampledir.com/listing/alltrace--iot-asset-inventory-and-facility-management-317911"
+    }
+   ]
+  },
+  {
+   "term": "live market price",
+   "count": 2,
+   "sources": 2,
+   "ratio": 101.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Weko.PRO",
+     "url": "https://whatareyoubuilding.ai/product/weko-pro"
+    },
+    {
+     "name": "Card Binder Scanner",
+     "url": "https://cardbinderscanner.com/"
+    }
+   ]
+  },
+  {
+   "term": "api data sync",
+   "count": 2,
+   "sources": 3,
+   "ratio": 101.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "HubSpot Integration Services | API & Data Sync - Nid",
+     "url": "https://directory6.org/listing/hubspot-integration-services-api-and-data-sync--nid-730530"
+    },
+    {
+     "name": "HubSpot Integration Services | API & Data Sync - Nidi",
+     "url": "https://aweblist.org/listing/hubspot-integration-services-api-and-data-sync--nidi-983706"
+    }
+   ]
+  },
+  {
+   "term": "erectile dysfunction pill",
+   "count": 2,
+   "sources": 2,
+   "ratio": 101.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Erectile Dysfunction Pills Online",
+     "url": "https://whatareyoubuilding.ai/product/erectile-dysfunction-pills-online"
+    },
+    {
+     "name": "Erectile Dysfunction Pills Online Compare online ED prescrip",
+     "url": "https://thehackstack.com/s/erectiledysfunctionpillsonline"
+    }
+   ]
+  },
+  {
+   "term": "formation trade license",
+   "count": 2,
+   "sources": 2,
+   "ratio": 101.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "New Business Setup Company in Dubai - NuSetUp",
+     "url": "https://huludirectory.com/listing/new-business-setup-company-in-dubai--nusetup-2266585"
+    },
+    {
+     "name": "New Business Setup Company in Dubai, UAE - NuSetUp",
+     "url": "https://directory6.org/listing/new-business-setup-company-in-dubai-uae--nusetup-730520"
+    }
+   ]
+  },
+  {
+   "term": "iot sensor signal",
+   "count": 2,
+   "sources": 2,
+   "ratio": 101.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Alltrace",
+     "url": "https://alltrace.com/"
+    },
+    {
+     "name": "Alltrace Turn IoT sensor signals into tasks in one system. 💬",
+     "url": "https://thehackstack.com/s/alltrace"
+    }
+   ]
+  },
+  {
+   "term": "motel near mobridge",
+   "count": 2,
+   "sources": 2,
+   "ratio": 101.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Comfortable Stay at a Motel Near Mobridge SD for Every Trave",
+     "url": "https://directory6.org/listing/comfortable-stay-at-a-motel-near-mobridge-sd-for-every-traveler-730556"
+    },
+    {
+     "name": "Looking for a Motel Near Mobridge SD? Experience Selby Motel",
+     "url": "https://aweblist.org/listing/looking-for-a-motel-near-mobridge-sd-experience-selby-motel-983715"
+    }
+   ]
+  },
+  {
+   "term": "component section",
+   "count": 2,
+   "sources": 2,
+   "ratio": 101.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "MotionUIKit",
+     "url": "https://postlaunchkit.com/directory/motionuikit"
+    },
+    {
+     "name": "MotionUIKit Motion-ready components, sections and templates ",
+     "url": "https://thehackstack.com/s/motionuikit"
+    }
+   ]
+  },
+  {
+   "term": "american glp",
+   "count": 2,
+   "sources": 2,
+   "ratio": 101.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "American GLP",
+     "url": "https://azn8.com/listing/american-glp"
+    },
+    {
+     "name": "American GLP A coverage desk on who pays for a GLP-1 in the ",
+     "url": "https://thehackstack.com/s/americanglp"
+    }
+   ]
+  },
+  {
+   "term": "crm follow",
+   "count": 2,
+   "sources": 2,
+   "ratio": 101.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Self-Serve B2B Go-to-Market Software | RevGambit — score 45/",
+     "url": "https://nothumansearch.ai/site/revgambit.com"
+    },
+    {
+     "name": "RevGambit",
+     "url": "https://revgambit.com/"
+    }
+   ]
+  },
+  {
+   "term": "digital manufacturing",
+   "count": 2,
+   "sources": 2,
+   "ratio": 101.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Manufacturing Technology Staffing for Digital Industry Trans",
+     "url": "https://exampledir.com/listing/manufacturing-technology-staffing-for-digital-industry-transformation-317908"
+    },
+    {
+     "name": "Wistwin® | Bharat's Digital Manufacturing Platform",
+     "url": "https://aweblist.org/listing/wistwin®-bharats-digital-manufacturing-platform-983667"
+    }
+   ]
+  }
+ ],
+ "new_terms": [
+  {
+   "term": "react ui component",
+   "count": 4,
+   "sources": 2,
+   "ratio": 203.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "MotionUIKit - Animated React UI Components",
+     "url": "https://exampledir.com/listing/motionuikit--animated-react-ui-components-317914"
+    },
+    {
+     "name": "MotionUIKit - Animated React UI Components and Templates",
+     "url": "https://exampledir.com/listing/motionuikit--animated-react-ui-components-and-templates-317916"
+    },
+    {
+     "name": "MotionUIKit: Animated React UI Components and Sections",
+     "url": "https://exampledir.com/listing/motionuikit-animated-react-ui-components-and-sections-317915"
+    }
+   ]
+  },
+  {
+   "term": "become assigned task",
+   "count": 2,
+   "sources": 2,
+   "ratio": 101.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Alltrace",
+     "url": "https://exampledir.com/listing/alltrace-317909"
+    },
+    {
+     "name": "Alltrace - IoT asset and operations platform",
+     "url": "https://exampledir.com/listing/alltrace--iot-asset-and-operations-platform-317910"
+    }
+   ]
+  },
+  {
+   "term": "blue fin condenser",
+   "count": 2,
+   "sources": 2,
+   "ratio": 101.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Hamster Tri-Hybrid Split AC",
+     "url": "https://exampledir.com/listing/hamster-tri-hybrid-split-ac-317869"
+    },
+    {
+     "name": "Hamster Tri-Hybrid Split AC - Kerala Coastal Split AC",
+     "url": "https://exampledir.com/listing/hamster-tri-hybrid-split-ac--kerala-coastal-split-ac-317870"
+    }
+   ]
+  },
+  {
+   "term": "monitoring inventory facility",
+   "count": 2,
+   "sources": 2,
+   "ratio": 101.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Alltrace",
+     "url": "https://whatareyoubuilding.ai/product/alltrace"
+    },
+    {
+     "name": "Alltrace - IoT Asset, Inventory and Facility Management",
+     "url": "https://exampledir.com/listing/alltrace--iot-asset-inventory-and-facility-management-317911"
+    }
+   ]
+  },
+  {
+   "term": "automate data transfer",
+   "count": 2,
+   "sources": 3,
+   "ratio": 101.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "HubSpot Integration Services | API & Data Sync - Nid",
+     "url": "https://directory6.org/listing/hubspot-integration-services-api-and-data-sync--nid-730530"
+    },
+    {
+     "name": "HubSpot Integration Services | API & Data Sync - Nidi",
+     "url": "https://aweblist.org/listing/hubspot-integration-services-api-and-data-sync--nidi-983706"
+    }
+   ]
+  },
+  {
+   "term": "license visa banking",
+   "count": 2,
+   "sources": 2,
+   "ratio": 101.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "New Business Setup Company in Dubai - NuSetUp",
+     "url": "https://huludirectory.com/listing/new-business-setup-company-in-dubai--nusetup-2266585"
+    },
+    {
+     "name": "New Business Setup Company in Dubai, UAE - NuSetUp",
+     "url": "https://directory6.org/listing/new-business-setup-company-in-dubai-uae--nusetup-730520"
+    }
+   ]
+  },
+  {
+   "term": "dysfunction pill",
+   "count": 2,
+   "sources": 2,
+   "ratio": 101.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Erectile Dysfunction Pills Online",
+     "url": "https://whatareyoubuilding.ai/product/erectile-dysfunction-pills-online"
+    },
+    {
+     "name": "Erectile Dysfunction Pills Online Compare online ED prescrip",
+     "url": "https://thehackstack.com/s/erectiledysfunctionpillsonline"
+    }
+   ]
+  },
+  {
+   "term": "handwriting sheet",
+   "count": 2,
+   "sources": 2,
+   "ratio": 101.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Paper Generator",
+     "url": "https://postlaunchkit.com/directory/paper-generator"
+    },
+    {
+     "name": "Handwriting Sheets",
+     "url": "https://handwritingsheets.org/"
+    }
+   ]
+  },
+  {
+   "term": "monthly cost",
+   "count": 2,
+   "sources": 2,
+   "ratio": 101.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "WeightLossNerds",
+     "url": "https://whatareyoubuilding.ai/product/weightlossnerds"
+    },
+    {
+     "name": "What Is the Expected Runwal Sanctuary Mulund Rent for Differ",
+     "url": "https://exampledir.com/listing/what-is-the-expected-runwal-sanctuary-mulund-rent-for-different-flats-317883"
+    }
+   ]
+  },
+  {
+   "term": "motel near",
+   "count": 2,
+   "sources": 2,
+   "ratio": 101.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Comfortable Stay at a Motel Near Mobridge SD for Every Trave",
+     "url": "https://directory6.org/listing/comfortable-stay-at-a-motel-near-mobridge-sd-for-every-traveler-730556"
+    },
+    {
+     "name": "Looking for a Motel Near Mobridge SD? Experience Selby Motel",
+     "url": "https://aweblist.org/listing/looking-for-a-motel-near-mobridge-sd-experience-selby-motel-983715"
+    }
+   ]
+  }
+ ],
+ "clusters": [
+  {
+   "term": "animated react ui",
+   "size": 4,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "MotionUIKit",
+     "url": "https://motionuikit.io/"
+    },
+    {
+     "name": "MotionUIKit - Animated React UI Components",
+     "url": "https://exampledir.com/listing/motionuikit--animated-react-ui-components-317914"
+    },
+    {
+     "name": "MotionUIKit: Animated React UI Components and Sections",
+     "url": "https://exampledir.com/listing/motionuikit-animated-react-ui-components-and-sections-317915"
+    },
+    {
+     "name": "MotionUIKit - Animated React UI Components and Templates",
+     "url": "https://exampledir.com/listing/motionuikit--animated-react-ui-components-and-templates-317916"
+    }
+   ]
+  },
+  {
+   "term": "pdf highlighter",
+   "size": 4,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "PDF Highlighter",
+     "url": "https://whatareyoubuilding.ai/product/pdf-highlighter"
+    },
+    {
+     "name": "PDF Highlighter Color-coded PDF highlights with notes you ca",
+     "url": "https://thehackstack.com/s/pdfhighlighter-5"
+    },
+    {
+     "name": "PDF Highlighter Highlight PDF text by hand or with an AI pro",
+     "url": "https://thehackstack.com/s/pdfhighlighter-4"
+    },
+    {
+     "name": "PDF Highlighter Mark up PDFs in your browser, no install nee",
+     "url": "https://thehackstack.com/s/pdfhighlighter-6"
+    }
+   ]
+  },
+  {
+   "term": "iot sensor",
+   "size": 3,
+   "sources": 4,
+   "examples": [
+    {
+     "name": "Alltrace",
+     "url": "https://alltrace.com/"
+    },
+    {
+     "name": "Alltrace - IoT asset and operations platform",
+     "url": "https://exampledir.com/listing/alltrace--iot-asset-and-operations-platform-317910"
+    },
+    {
+     "name": "Alltrace Turn IoT sensor signals into tasks in one system. 💬",
+     "url": "https://thehackstack.com/s/alltrace"
+    }
+   ]
+  },
+  {
+   "term": "data transfer",
+   "size": 3,
+   "sources": 4,
+   "examples": [
+    {
+     "name": "HubSpot Integration Services | API & Data Sync - Nid",
+     "url": "https://directory6.org/listing/hubspot-integration-services-api-and-data-sync--nid-730530"
+    },
+    {
+     "name": "HubSpot Integration Services | API & Data Sync - Nidi",
+     "url": "https://aweblist.org/listing/hubspot-integration-services-api-and-data-sync--nidi-983706"
+    },
+    {
+     "name": "ITISeasy.connect – Odoo Data Integration and Synchronization",
+     "url": "https://a2place.com/listing/itiseasyconnect-–-odoo-data-integration-and-synchronization-solution-719833"
+    }
+   ]
+  },
+  {
+   "term": "golden crown",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Canned Pineapple",
+     "url": "https://huludirectory.com/listing/canned-pineapple-2266569"
+    },
+    {
+     "name": "Panko Bread Crumbs",
+     "url": "https://exampledir.com/listing/panko-bread-crumbs-317895"
+    },
+    {
+     "name": "sliced jalapeno",
+     "url": "https://exampledir.com/listing/sliced-jalapeno-317891"
+    }
+   ]
+  },
+  {
+   "term": "developer building",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Exa MCP",
+     "url": "https://github.com/exa-labs/exa-mcp-server"
+    },
+    {
+     "name": "MotionUIKit",
+     "url": "https://motionuikit.io/"
+    },
+    {
+     "name": "MotionUIKit - Animated React UI Components",
+     "url": "https://exampledir.com/listing/motionuikit--animated-react-ui-components-317914"
+    }
+   ]
+  },
+  {
+   "term": "microsoft copilot",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "AI in Finance MasterClass by Thinking Bridge",
+     "url": "https://huludirectory.com/listing/ai-in-finance-masterclass-by-thinking-bridge-2266579"
+    },
+    {
+     "name": "AI in Finance MasterClass – Thinking Bridge",
+     "url": "https://huludirectory.com/listing/ai-in-finance-masterclass-–-thinking-bridge-2266580"
+    },
+    {
+     "name": "Microsoft Copilot",
+     "url": "https://dang.ai/tool/microsoft-copilot"
+    }
+   ]
+  },
+  {
+   "term": "printable pdf",
+   "size": 5,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "52 Week Savings Challenge",
+     "url": "https://10015.io/tools/52-week-savings-challenge"
+    },
+    {
+     "name": "Diamond Size Chart",
+     "url": "https://10015.io/tools/diamond-size-chart"
+    },
+    {
+     "name": "Free Block Poster Maker – Print Large Posters | PosterTiler ",
+     "url": "https://nothumansearch.ai/site/postertiler.com"
+    },
+    {
+     "name": "imgtopattern",
+     "url": "https://imgtopattern.com/"
+    }
+   ]
+  }
+ ],
+ "signals": [
+  "小词「animated react ui」今日 4 个产品/2 个目录：MotionUIKit - Animated React UI Components、MotionUIKit - Animated React UI Components and Templates",
+  "小词「pdf highlighter」今日 4 个产品/2 个目录：PDF Highlighter、PDF Highlighter Color-coded PDF highlights with notes you ca",
+  "小词「alert become assigned」今日 2 个产品/2 个目录：Alltrace、Alltrace - IoT asset and operations platform",
+  "同日小簇「animated react ui」4 个相似产品：MotionUIKit、MotionUIKit - Animated React UI Components、MotionUIKit: Animated React UI Components and Sections",
+  "同日小簇「pdf highlighter」4 个相似产品：PDF Highlighter、PDF Highlighter Color-coded PDF highlights with notes you ca、PDF Highlighter Highlight PDF text by hand or with an AI pro",
+  "跨目录同时出现：scribeany.ai（4 个目录）",
+  "跨目录同时出现：huggingface.co（3 个目录）"
+ ],
+ "repo": "https://github.com/i3u8/launch-directory-radar",
+ "report_url": "https://github.com/i3u8/launch-directory-radar/blob/main/reports/2026-12-10.md",
+ "niche_groups": "- React 动效组件库：animated react ui、react ui component、component section —— 提供带动画效果的 React UI 组件与模板，降低前端交互开发成本\n- IoT 资产与设施管理平台：iot sensor signal、become assigned task、alert become assigned、inventory facility management、monitoring inventory facility —— 将 IoT 传感器信号统一转化为任务流，覆盖资产、库存与设施监控\n- Dubai 公司注册与签证服务：formation trade license、license visa banking —— 在迪拜提供营业执照、签证及银行开户一站式企业设立服务\n- PDF 标注与笔记工具：pdf highlighter —— 对 PDF 文件进行彩色高亮标注并附加笔记\n- GLP-1 药物支付覆盖查询：american glp —— 提供 GLP-1 类药物的保险支付与报销覆盖信息\n- B2B 数据集成与 CRM 自动化：api data sync、automate data transfer、crm follow —— 通过 API 实现系统间数据自动同步，并驱动 CRM 跟进流程"
+}
