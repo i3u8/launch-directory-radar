@@ -1,0 +1,678 @@
+{
+ "date": "2026-12-11",
+ "sources_total": 478,
+ "sources_enabled": 197,
+ "sources_ok": 162,
+ "sources_failed": 35,
+ "failed_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "aitoolshunt-com",
+  "gateofai-com",
+  "hyzenpro-com",
+  "listedstartups-com",
+  "madewithstack-com",
+  "promoteindex-com",
+  "aitoolsup-com",
+  "elf08-com",
+  "foundr-ai",
+  "peplio-com",
+  "startupaitools-com",
+  "startups-snapmunk-com",
+  "thequestion-it",
+  "verzeichnis4you-de",
+  "aiagentautomation-site",
+  "aiimagetools-io",
+  "aitoolseekers-com"
+ ],
+ "flagged_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "hyzenpro-com",
+  "listedstartups-com",
+  "madewithstack-com",
+  "promoteindex-com",
+  "foundr-ai",
+  "verzeichnis4you-de",
+  "aiagentautomation-site",
+  "aiimagetools-io",
+  "apprater-net",
+  "discoverly-tech",
+  "dowseai-com",
+  "humanornot-co",
+  "listai-cc",
+  "nextweekai-com",
+  "phototoolfinder-com",
+  "trillionagent-com",
+  "webinhalt-de"
+ ],
+ "new_today": 1358,
+ "new_today_unique": 1292,
+ "ai_share_today": 0.26,
+ "ai_share_30d": 0.24,
+ "niche_terms": [
+  {
+   "term": "ladakh bike trip",
+   "count": 3,
+   "sources": 3,
+   "ratio": 160.3,
+   "new": true,
+   "examples": [
+    {
+     "name": "ATARA DMC – Kashmir, Jammu & Ladakh Travel Services",
+     "url": "https://exampledir.com/listing/atara-dmc-–-kashmir-jammu-and-ladakh-travel-services-318090"
+    },
+    {
+     "name": "Kashmir DMC & Travel Agency 2026 | Tours, Cabs & Events | AT",
+     "url": "https://nothumansearch.ai/site/ataradmc.com"
+    },
+    {
+     "name": "ATARA DMC",
+     "url": "https://ataradmc.com/"
+    }
+   ]
+  },
+  {
+   "term": "wiki guide",
+   "count": 5,
+   "sources": 2,
+   "ratio": 267.2,
+   "new": true,
+   "examples": [
+    {
+     "name": "Petit Planet DB",
+     "url": "https://petitplanetdb.com/"
+    },
+    {
+     "name": "Burn Every Pixel Burn Every Pixel player wiki, guides & stra",
+     "url": "https://thehackstack.com/s/burneverypixelguides"
+    },
+    {
+     "name": "Drunken Goddess Reflux Drunken Goddess Reflux player wiki, g",
+     "url": "https://thehackstack.com/s/drunkengoddessrefluxguides"
+    }
+   ]
+  },
+  {
+   "term": "access skilled professional",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "Insurance Software Developer Staffing for Digital Insurance ",
+     "url": "https://directory6.org/listing/insurance-software-developer-staffing-for-digital-insurance-solutions-730796"
+    },
+    {
+     "name": "Banking IT Staff Augmentation for Modern Banking Operations",
+     "url": "https://exampledir.com/listing/banking-it-staff-augmentation-for-modern-banking-operations-318081"
+    }
+   ]
+  },
+  {
+   "term": "balanced lifestyle participant",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "IRCA Lead Auditor in Chennai | Course ISO 9001",
+     "url": "https://exampledir.com/listing/irca-lead-auditor-in-chennai-course-iso-9001-318069"
+    },
+    {
+     "name": "QMS Auditor in Chennai | Lead Auditor Certification ISO 9001",
+     "url": "https://huludirectory.com/listing/qms-auditor-in-chennai-lead-auditor-certification-iso-9001-2266690"
+    }
+   ]
+  },
+  {
+   "term": "bst competitive classe",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "CUET Coaching in Mukherjee Nagar – BST Competitive Classes",
+     "url": "https://huludirectory.com/listing/cuet-coaching-in-mukherjee-nagar-–-bst-competitive-classes-2266702"
+    },
+    {
+     "name": "SSC MTS Coaching in Delhi – BST Competitive Classes",
+     "url": "https://exampledir.com/listing/ssc-mts-coaching-in-delhi-–-bst-competitive-classes-318075"
+    }
+   ]
+  },
+  {
+   "term": "expert financial planning",
+   "count": 2,
+   "sources": 3,
+   "ratio": 106.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "Financial Planning & Investment Support Pune| SIP Bharat",
+     "url": "https://huludirectory.com/listing/financial-planning-and-investment-support-pune-sip-bharat-2266706"
+    },
+    {
+     "name": "Financial Planning & Investment Support | SIP Bharat",
+     "url": "https://aweblist.org/listing/financial-planning-and-investment-support-sip-bharat-983979"
+    }
+   ]
+  },
+  {
+   "term": "generated event recap",
+   "count": 2,
+   "sources": 3,
+   "ratio": 106.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "Momento Camera",
+     "url": "https://azn8.com/listing/momento-camera"
+    },
+    {
+     "name": "Momento Camera Turn guest uploads into a host-generated even",
+     "url": "https://thehackstack.com/s/momento"
+    }
+   ]
+  },
+  {
+   "term": "google maps url",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "Mental Health Consultation in LB Nagar | Dr. Uday Kiran",
+     "url": "https://directory6.org/listing/mental-health-consultation-in-lb-nagar-dr-uday-kiran-730806"
+    },
+    {
+     "name": "Advanced Psychiatric Treatment in Hyderabad | Dr. Uday Kiran",
+     "url": "https://huludirectory.com/listing/advanced-psychiatric-treatment-in-hyderabad-dr-uday-kiran-2266708"
+    }
+   ]
+  },
+  {
+   "term": "instagram story downloader",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "Instagram Story Downloader — Free, HD, No Login or App — sco",
+     "url": "https://nothumansearch.ai/site/storiesdownload.org"
+    },
+    {
+     "name": "instagram story downloader",
+     "url": "https://aweblist.org/listing/instagram-story-downloader-984022"
+    }
+   ]
+  },
+  {
+   "term": "protect sensitive data",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "AI Data Security & Privacy | Enigma Vault — score 45/100 (se",
+     "url": "https://nothumansearch.ai/site/enigmavault.io"
+    },
+    {
+     "name": "Enigma Vault",
+     "url": "https://postlaunchkit.com/directory/enigma-vault"
+    }
+   ]
+  },
+  {
+   "term": "pune talegaon chakan",
+   "count": 2,
+   "sources": 3,
+   "ratio": 106.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "IT Support & Managed IT Services",
+     "url": "https://directory6.org/listing/it-support-and-managed-it-services-730795"
+    },
+    {
+     "name": "IT Support & Managed IT Services in Pune | DAVZONTech",
+     "url": "https://exampledir.com/listing/it-support-and-managed-it-services-in-pune-davzontech-318082"
+    }
+   ]
+  },
+  {
+   "term": "qr code shed",
+   "count": 2,
+   "sources": 3,
+   "ratio": 106.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "QR Code Shed",
+     "url": "https://qrcodeshed.com/"
+    },
+    {
+     "name": "QR Code Shed Static QR codes for print, contact cards and Wi",
+     "url": "https://thehackstack.com/s/qrcodeshed"
+    }
+   ]
+  },
+  {
+   "term": "saving youtube video",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "download youtube mp4",
+     "url": "https://huludirectory.com/listing/download-youtube-mp4-2266718"
+    },
+    {
+     "name": "youtube mp4 downloader",
+     "url": "https://exampledir.com/listing/youtube-mp4-downloader-318115"
+    }
+   ]
+  },
+  {
+   "term": "text cleanup",
+   "count": 3,
+   "sources": 3,
+   "ratio": 160.3,
+   "new": true,
+   "examples": [
+    {
+     "name": "Free AI Tool",
+     "url": "https://zearches.com/site/software-saas/freeaitool-app-f1c6926a91"
+    },
+    {
+     "name": "AccToolkit",
+     "url": "https://acctoolkit.com/"
+    },
+    {
+     "name": "Text Tool Shed Word counts, text cleanup and Unicode convers",
+     "url": "https://thehackstack.com/s/texttoolshed"
+    }
+   ]
+  },
+  {
+   "term": "atara dmc",
+   "count": 3,
+   "sources": 2,
+   "ratio": 160.3,
+   "new": true,
+   "examples": [
+    {
+     "name": "ATARA DMC – Kashmir, Jammu & Ladakh Travel Services",
+     "url": "https://exampledir.com/listing/atara-dmc-–-kashmir-jammu-and-ladakh-travel-services-318090"
+    },
+    {
+     "name": "ATARA DMC - Kashmir and Ladakh Travel Planning",
+     "url": "https://exampledir.com/listing/atara-dmc--kashmir-and-ladakh-travel-planning-318089"
+    },
+    {
+     "name": "ATARA DMC",
+     "url": "https://ataradmc.com/"
+    }
+   ]
+  }
+ ],
+ "new_terms": [
+  {
+   "term": "career path industrial",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "IRCA Lead Auditor in Chennai | Course ISO 9001",
+     "url": "https://exampledir.com/listing/irca-lead-auditor-in-chennai-course-iso-9001-318069"
+    },
+    {
+     "name": "QMS Auditor in Chennai | Lead Auditor Certification ISO 9001",
+     "url": "https://huludirectory.com/listing/qms-auditor-in-chennai-lead-auditor-certification-iso-9001-2266690"
+    }
+   ]
+  },
+  {
+   "term": "datadot access skilled",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "Insurance Software Developer Staffing for Digital Insurance ",
+     "url": "https://directory6.org/listing/insurance-software-developer-staffing-for-digital-insurance-solutions-730796"
+    },
+    {
+     "name": "Banking IT Staff Augmentation for Modern Banking Operations",
+     "url": "https://exampledir.com/listing/banking-it-staff-augmentation-for-modern-banking-operations-318081"
+    }
+   ]
+  },
+  {
+   "term": "financial planning investment",
+   "count": 2,
+   "sources": 3,
+   "ratio": 106.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "Financial Planning & Investment Support Pune| SIP Bharat",
+     "url": "https://huludirectory.com/listing/financial-planning-and-investment-support-pune-sip-bharat-2266706"
+    },
+    {
+     "name": "Financial Planning & Investment Support | SIP Bharat",
+     "url": "https://aweblist.org/listing/financial-planning-and-investment-support-sip-bharat-983979"
+    }
+   ]
+  },
+  {
+   "term": "host generated event",
+   "count": 2,
+   "sources": 3,
+   "ratio": 106.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "Momento Camera",
+     "url": "https://azn8.com/listing/momento-camera"
+    },
+    {
+     "name": "Momento Camera Turn guest uploads into a host-generated even",
+     "url": "https://thehackstack.com/s/momento"
+    }
+   ]
+  },
+  {
+   "term": "leh ladakh bike",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "ATARA DMC – Kashmir, Jammu & Ladakh Travel Services",
+     "url": "https://exampledir.com/listing/atara-dmc-–-kashmir-jammu-and-ladakh-travel-services-318090"
+    },
+    {
+     "name": "ATARA DMC",
+     "url": "https://ataradmc.com/"
+    }
+   ]
+  },
+  {
+   "term": "sanfy ai",
+   "count": 3,
+   "sources": 2,
+   "ratio": 160.3,
+   "new": true,
+   "examples": [
+    {
+     "name": "Sanfy AI Marketing",
+     "url": "https://sanfyservices.com/"
+    },
+    {
+     "name": "Sanfy AI Marketing A 46-agent team for your everyday marketi",
+     "url": "https://thehackstack.com/s/sanfyservices-2"
+    },
+    {
+     "name": "Sanfy AI Marketing Run SEO and social without hiring a full ",
+     "url": "https://thehackstack.com/s/sanfyservices"
+    }
+   ]
+  },
+  {
+   "term": "console repair",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "Game Console Repair Burlington | Tech Genius",
+     "url": "https://aweblist.org/listing/game-console-repair-burlington-tech-genius-984016"
+    },
+    {
+     "name": "RepairAmigo",
+     "url": "https://postlaunchkit.com/directory/repairamigo"
+    }
+   ]
+  },
+  {
+   "term": "amc managed",
+   "count": 2,
+   "sources": 3,
+   "ratio": 106.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "IT Support & Managed IT Services",
+     "url": "https://directory6.org/listing/it-support-and-managed-it-services-730795"
+    },
+    {
+     "name": "IT Support & Managed IT Services in Pune | DAVZONTech",
+     "url": "https://exampledir.com/listing/it-support-and-managed-it-services-in-pune-davzontech-318082"
+    }
+   ]
+  },
+  {
+   "term": "arrange pickup",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "Furniture Shipping in Miami for Safe & Easy Delivery | Axis ",
+     "url": "https://aweblist.org/listing/furniture-shipping-in-miami-for-safe-and-easy-delivery-axis-logistic-services-983980"
+    },
+    {
+     "name": "Get Cash for Scrap Cars Near Vaughan | Fast Service Scrap Ca",
+     "url": "https://directory6.org/listing/get-cash-for-scrap-cars-near-vaughan-fast-service-scrap-car-removal-730810"
+    }
+   ]
+  },
+  {
+   "term": "building trade",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "Efficienco",
+     "url": "https://whatareyoubuilding.ai/product/efficienco"
+    },
+    {
+     "name": "FacturesPro: Bill a French building job in stages, from sign",
+     "url": "https://saasolution.io/tool/facturespro"
+    }
+   ]
+  }
+ ],
+ "clusters": [
+  {
+   "term": "ladakh bike trip",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "ATARA DMC",
+     "url": "https://ataradmc.com/"
+    },
+    {
+     "name": "ATARA DMC – Kashmir, Jammu & Ladakh Travel Services",
+     "url": "https://exampledir.com/listing/atara-dmc-–-kashmir-jammu-and-ladakh-travel-services-318090"
+    },
+    {
+     "name": "Kashmir DMC & Travel Agency 2026 | Tours, Cabs & Events | AT",
+     "url": "https://nothumansearch.ai/site/ataradmc.com"
+    }
+   ]
+  },
+  {
+   "term": "wiki guide",
+   "size": 5,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Burn Every Pixel Burn Every Pixel player wiki, guides & stra",
+     "url": "https://thehackstack.com/s/burneverypixelguides"
+    },
+    {
+     "name": "Drunken Goddess Reflux Drunken Goddess Reflux player wiki, g",
+     "url": "https://thehackstack.com/s/drunkengoddessrefluxguides"
+    },
+    {
+     "name": "Petit Planet DB",
+     "url": "https://petitplanetdb.com/"
+    },
+    {
+     "name": "Steal an Anime Pack Steal an Anime Pack player wiki, guides ",
+     "url": "https://thehackstack.com/s/stealananimepackguides"
+    }
+   ]
+  },
+  {
+   "term": "text cleanup",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "AccToolkit",
+     "url": "https://acctoolkit.com/"
+    },
+    {
+     "name": "Free AI Tool",
+     "url": "https://zearches.com/site/software-saas/freeaitool-app-f1c6926a91"
+    },
+    {
+     "name": "Text Tool Shed Word counts, text cleanup and Unicode convers",
+     "url": "https://thehackstack.com/s/texttoolshed"
+    }
+   ]
+  },
+  {
+   "term": "atara dmc",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "ATARA DMC",
+     "url": "https://ataradmc.com/"
+    },
+    {
+     "name": "ATARA DMC - Kashmir and Ladakh Travel Planning",
+     "url": "https://exampledir.com/listing/atara-dmc--kashmir-and-ladakh-travel-planning-318089"
+    },
+    {
+     "name": "ATARA DMC – Kashmir, Jammu & Ladakh Travel Services",
+     "url": "https://exampledir.com/listing/atara-dmc-–-kashmir-jammu-and-ladakh-travel-services-318090"
+    }
+   ]
+  },
+  {
+   "term": "host generated",
+   "size": 3,
+   "sources": 4,
+   "examples": [
+    {
+     "name": "Momento Camera",
+     "url": "https://azn8.com/listing/momento-camera"
+    },
+    {
+     "name": "Momento Camera Turn guest uploads into a host-generated even",
+     "url": "https://thehackstack.com/s/momento"
+    },
+    {
+     "name": "Momento Camera: Wedding Guest Photo Sharing & AI Recap — sco",
+     "url": "https://nothumansearch.ai/site/momento.camera"
+    }
+   ]
+  },
+  {
+   "term": "sanfy ai",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Sanfy AI Marketing",
+     "url": "https://sanfyservices.com/"
+    },
+    {
+     "name": "Sanfy AI Marketing A 46-agent team for your everyday marketi",
+     "url": "https://thehackstack.com/s/sanfyservices-2"
+    },
+    {
+     "name": "Sanfy AI Marketing Run SEO and social without hiring a full ",
+     "url": "https://thehackstack.com/s/sanfyservices"
+    }
+   ]
+  },
+  {
+   "term": "chinese zodiac",
+   "size": 6,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "2027 Chinese Zodiac",
+     "url": "https://launchsignal.ai/l/2027-chinese-zodiac"
+    },
+    {
+     "name": "Chinese Zodiac 2027",
+     "url": "https://10015.io/tools/chinese-zodiac-2027"
+    },
+    {
+     "name": "Chinese Zodiac Calculator",
+     "url": "https://10015.io/tools/chinese-zodiac-calculator"
+    },
+    {
+     "name": "Chinese Zodiac Chart",
+     "url": "https://10015.io/tools/chinese-zodiac-chart"
+    }
+   ]
+  },
+  {
+   "term": "iso certification provider",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "CE Mark & Iso Certification Provider",
+     "url": "https://huludirectory.com/listing/ce-mark-and-iso-certification-provider-2266697"
+    },
+    {
+     "name": "Fssai Consultant & Iso Certification Provider",
+     "url": "https://exampledir.com/listing/fssai-consultant-and-iso-certification-provider-318073"
+    },
+    {
+     "name": "Iso Certification Provider & Punam Gupta",
+     "url": "https://directory6.org/listing/iso-certification-provider-and-punam-gupta-730786"
+    }
+   ]
+  }
+ ],
+ "signals": [
+  "小词「ladakh bike trip」今日 3 个产品/3 个目录：ATARA DMC – Kashmir, Jammu & Ladakh Travel Services、Kashmir DMC & Travel Agency 2026 | Tours, Cabs & Events | AT",
+  "小词「wiki guide」今日 5 个产品/2 个目录：Petit Planet DB、Burn Every Pixel Burn Every Pixel player wiki, guides & stra",
+  "小词「access skilled professional」今日 2 个产品/2 个目录：Insurance Software Developer Staffing for Digital Insurance 、Banking IT Staff Augmentation for Modern Banking Operations",
+  "同日小簇「ladakh bike trip」3 个相似产品：ATARA DMC、ATARA DMC – Kashmir, Jammu & Ladakh Travel Services、Kashmir DMC & Travel Agency 2026 | Tours, Cabs & Events | AT",
+  "同日小簇「wiki guide」5 个相似产品：Burn Every Pixel Burn Every Pixel player wiki, guides & stra、Drunken Goddess Reflux Drunken Goddess Reflux player wiki, g、Petit Planet DB",
+  "跨目录同时出现：payhip.com（5 个目录）",
+  "跨目录同时出现：emailwish.com（3 个目录）"
+ ],
+ "repo": "https://github.com/i3u8/launch-directory-radar",
+ "report_url": "https://github.com/i3u8/launch-directory-radar/blob/main/reports/2026-12-11.md",
+ "niche_groups": "- 印度摩托车旅行定制：ladakh bike trip、atara dmc、leh ladakh bike —— 面向印度克什米尔/拉达克地区的摩托车自驾旅行路线规划与地接服务\n- AI营销与内容工具：sanfy ai、text cleanup、generated event recap、host generated event —— 用AI代理完成营销自动化、文本清洗、活动照片集锦生成等日常内容任务\n- 数据安全与隐私保护：protect sensitive data、enigma vault —— 为企业提供AI场景下的敏感数据加密与隐私合规方案\n- 印度本地IT与人力外包：pune talegaon chakan、access skilled professional、datadot access skilled —— 印度IT公司面向金融/保险行业的驻场开发人力外包与本地IT运维\n- 考试培训与职业认证：bst competitive classe、career path industrial、balanced lifestyle participant —— 印度公务员考试辅导及ISO体系审核员资格认证培训\n- 社媒内容下载与轻量工具：instagram story downloader、saving youtube video、qr code shed、google maps url、wiki guide —— 各类免费小工具，涵盖短视频/图片下载、静态二维码生成、地图链接嵌入及游戏百科查询"
+}

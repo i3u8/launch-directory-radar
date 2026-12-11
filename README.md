@@ -7,36 +7,36 @@
 ## 最新结果 Latest
 
 <!-- LATEST:START -->
-**2026-12-10** · 新增 1437 · 监控 197 个目录（今日成功 160）
+**2026-12-11** · 新增 1358 · 监控 197 个目录（今日成功 162）
 
 聚焦小词 Top 15:
 
-- `animated react ui` ×4（2 目录） 🆕：MotionUIKit - Animated React UI Components；MotionUIKit - Animated React UI Components and Templates
-- `pdf highlighter` ×4（2 目录） 🆕：PDF Highlighter；PDF Highlighter Color-coded PDF highlights with notes you ca
-- `alert become assigned` ×2（2 目录） 🆕：Alltrace；Alltrace - IoT asset and operations platform
-- `anti corrosive coating` ×2（2 目录） 🆕：Hamster Tri-Hybrid Split AC；Hamster Tri-Hybrid Split AC - Kerala Coastal Split AC
-- `inventory facility management` ×2（2 目录） 🆕：Alltrace；Alltrace - IoT Asset, Inventory and Facility Management
-- `live market price` ×2（2 目录） 🆕：Weko.PRO；Card Binder Scanner
-- `api data sync` ×2（3 目录） 🆕：HubSpot Integration Services | API & Data Sync - Nid；HubSpot Integration Services | API & Data Sync - Nidi
-- `erectile dysfunction pill` ×2（2 目录） 🆕：Erectile Dysfunction Pills Online；Erectile Dysfunction Pills Online Compare online ED prescrip
-- `formation trade license` ×2（2 目录） 🆕：New Business Setup Company in Dubai - NuSetUp；New Business Setup Company in Dubai, UAE - NuSetUp
-- `iot sensor signal` ×2（2 目录） 🆕：Alltrace；Alltrace Turn IoT sensor signals into tasks in one system. 💬
-- `motel near mobridge` ×2（2 目录） 🆕：Comfortable Stay at a Motel Near Mobridge SD for Every Trave；Looking for a Motel Near Mobridge SD? Experience Selby Motel
-- `component section` ×2（2 目录） 🆕：MotionUIKit；MotionUIKit Motion-ready components, sections and templates 
-- `american glp` ×2（2 目录） 🆕：American GLP；American GLP A coverage desk on who pays for a GLP-1 in the 
-- `crm follow` ×2（2 目录） 🆕：Self-Serve B2B Go-to-Market Software | RevGambit — score 45/；RevGambit
-- `digital manufacturing` ×2（2 目录） 🆕：Manufacturing Technology Staffing for Digital Industry Trans；Wistwin® | Bharat's Digital Manufacturing Platform
+- `ladakh bike trip` ×3（3 目录） 🆕：ATARA DMC – Kashmir, Jammu & Ladakh Travel Services；Kashmir DMC & Travel Agency 2026 | Tours, Cabs & Events | AT
+- `wiki guide` ×5（2 目录） 🆕：Petit Planet DB；Burn Every Pixel Burn Every Pixel player wiki, guides & stra
+- `access skilled professional` ×2（2 目录） 🆕：Insurance Software Developer Staffing for Digital Insurance ；Banking IT Staff Augmentation for Modern Banking Operations
+- `balanced lifestyle participant` ×2（2 目录） 🆕：IRCA Lead Auditor in Chennai | Course ISO 9001；QMS Auditor in Chennai | Lead Auditor Certification ISO 9001
+- `bst competitive classe` ×2（2 目录） 🆕：CUET Coaching in Mukherjee Nagar – BST Competitive Classes；SSC MTS Coaching in Delhi – BST Competitive Classes
+- `expert financial planning` ×2（3 目录） 🆕：Financial Planning & Investment Support Pune| SIP Bharat；Financial Planning & Investment Support | SIP Bharat
+- `generated event recap` ×2（3 目录） 🆕：Momento Camera；Momento Camera Turn guest uploads into a host-generated even
+- `google maps url` ×2（2 目录） 🆕：Mental Health Consultation in LB Nagar | Dr. Uday Kiran；Advanced Psychiatric Treatment in Hyderabad | Dr. Uday Kiran
+- `instagram story downloader` ×2（2 目录） 🆕：Instagram Story Downloader — Free, HD, No Login or App — sco；instagram story downloader
+- `protect sensitive data` ×2（2 目录） 🆕：AI Data Security & Privacy | Enigma Vault — score 45/100 (se；Enigma Vault
+- `pune talegaon chakan` ×2（3 目录） 🆕：IT Support & Managed IT Services；IT Support & Managed IT Services in Pune | DAVZONTech
+- `qr code shed` ×2（3 目录） 🆕：QR Code Shed；QR Code Shed Static QR codes for print, contact cards and Wi
+- `saving youtube video` ×2（2 目录） 🆕：download youtube mp4；youtube mp4 downloader
+- `text cleanup` ×3（3 目录） 🆕：Free AI Tool；AccToolkit
+- `atara dmc` ×3（2 目录） 🆕：ATARA DMC – Kashmir, Jammu & Ladakh Travel Services；ATARA DMC - Kashmir and Ladakh Travel Planning
 
 微赛道归纳:
 
-- React 动效组件库：animated react ui、react ui component、component section —— 提供带动画效果的 React UI 组件与模板，降低前端交互开发成本
-- IoT 资产与设施管理平台：iot sensor signal、become assigned task、alert become assigned、inventory facility management、monitoring inventory facility —— 将 IoT 传感器信号统一转化为任务流，覆盖资产、库存与设施监控
-- Dubai 公司注册与签证服务：formation trade license、license visa banking —— 在迪拜提供营业执照、签证及银行开户一站式企业设立服务
-- PDF 标注与笔记工具：pdf highlighter —— 对 PDF 文件进行彩色高亮标注并附加笔记
-- GLP-1 药物支付覆盖查询：american glp —— 提供 GLP-1 类药物的保险支付与报销覆盖信息
-- B2B 数据集成与 CRM 自动化：api data sync、automate data transfer、crm follow —— 通过 API 实现系统间数据自动同步，并驱动 CRM 跟进流程
+- 印度摩托车旅行定制：ladakh bike trip、atara dmc、leh ladakh bike —— 面向印度克什米尔/拉达克地区的摩托车自驾旅行路线规划与地接服务
+- AI营销与内容工具：sanfy ai、text cleanup、generated event recap、host generated event —— 用AI代理完成营销自动化、文本清洗、活动照片集锦生成等日常内容任务
+- 数据安全与隐私保护：protect sensitive data、enigma vault —— 为企业提供AI场景下的敏感数据加密与隐私合规方案
+- 印度本地IT与人力外包：pune talegaon chakan、access skilled professional、datadot access skilled —— 印度IT公司面向金融/保险行业的驻场开发人力外包与本地IT运维
+- 考试培训与职业认证：bst competitive classe、career path industrial、balanced lifestyle participant —— 印度公务员考试辅导及ISO体系审核员资格认证培训
+- 社媒内容下载与轻量工具：instagram story downloader、saving youtube video、qr code shed、google maps url、wiki guide —— 各类免费小工具，涵盖短视频/图片下载、静态二维码生成、地图链接嵌入及游戏百科查询
 
-完整报告: [reports/2026-12-10.md](reports/2026-12-10.md)
+完整报告: [reports/2026-12-11.md](reports/2026-12-11.md)
 <!-- LATEST:END -->
 
 ## 筛查概况 Screening summary
