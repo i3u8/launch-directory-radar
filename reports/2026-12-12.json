@@ -1,0 +1,690 @@
+{
+ "date": "2026-12-12",
+ "sources_total": 478,
+ "sources_enabled": 197,
+ "sources_ok": 176,
+ "sources_failed": 21,
+ "failed_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "hyzenpro-com",
+  "listedstartups-com",
+  "madewithstack-com",
+  "promoteindex-com",
+  "agentsearchengine-app",
+  "foundr-ai",
+  "verzeichnis4you-de",
+  "aiagentautomation-site",
+  "aiimagetools-io",
+  "apprater-net",
+  "discoverly-tech",
+  "dowseai-com",
+  "humanornot-co",
+  "listai-cc",
+  "nextweekai-com",
+  "phototoolfinder-com",
+  "trillionagent-com"
+ ],
+ "flagged_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "hyzenpro-com",
+  "listedstartups-com",
+  "madewithstack-com",
+  "promoteindex-com",
+  "foundr-ai",
+  "verzeichnis4you-de",
+  "aiagentautomation-site",
+  "aiimagetools-io",
+  "apprater-net",
+  "discoverly-tech",
+  "dowseai-com",
+  "humanornot-co",
+  "listai-cc",
+  "nextweekai-com",
+  "phototoolfinder-com",
+  "trillionagent-com",
+  "webinhalt-de"
+ ],
+ "new_today": 1300,
+ "new_today_unique": 1254,
+ "ai_share_today": 0.25,
+ "ai_share_30d": 0.24,
+ "niche_terms": [
+  {
+   "term": "llc list",
+   "count": 14,
+   "sources": 3,
+   "ratio": 767.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Denver South Business Index LLC",
+     "url": "https://aweblist.org/listing/denver-south-business-index-llc-984265"
+    },
+    {
+     "name": "Brindisinews LLC",
+     "url": "https://huludirectory.com/listing/brindisinews-llc-2266874"
+    },
+    {
+     "name": "Grove Land Museum LLC",
+     "url": "https://exampledir.com/listing/grove-land-museum-llc-318295"
+    }
+   ]
+  },
+  {
+   "term": "inc list",
+   "count": 6,
+   "sources": 3,
+   "ratio": 328.7,
+   "new": true,
+   "examples": [
+    {
+     "name": "Buy Sell Cows Inc",
+     "url": "https://exampledir.com/listing/buy-sell-cows-inc-318325"
+    },
+    {
+     "name": "All Star Roundup Inc",
+     "url": "https://exampledir.com/listing/all-star-roundup-inc-318308"
+    },
+    {
+     "name": "Browning Center Inc",
+     "url": "https://aweblist.org/listing/browning-center-inc-984222"
+    }
+   ]
+  },
+  {
+   "term": "supportive pet",
+   "count": 4,
+   "sources": 6,
+   "ratio": 219.2,
+   "new": true,
+   "examples": [
+    {
+     "name": "The Supportive Pet",
+     "url": "https://whatareyoubuilding.ai/product/the-supportive-pet"
+    },
+    {
+     "name": "The Supportive Pet - ESA and PSD Documentation",
+     "url": "https://exampledir.com/listing/the-supportive-pet--esa-and-psd-documentation-318305"
+    },
+    {
+     "name": "ESA & PSD Letters from Licensed Clinicians | The Supportive ",
+     "url": "https://nothumansearch.ai/site/thesupportivepet.com"
+    }
+   ]
+  },
+  {
+   "term": "vocal drum bass",
+   "count": 4,
+   "sources": 4,
+   "ratio": 43.8,
+   "new": false,
+   "examples": [
+    {
+     "name": "TuneStems: AI stem splitter for clean practice tracks",
+     "url": "https://awesomeindie.com/product/tune-stems"
+    },
+    {
+     "name": "Stem Splitter",
+     "url": "https://10015.io/tools/stem-splitter"
+    },
+    {
+     "name": "Opusivo",
+     "url": "https://azn8.com/listing/opusivo"
+    }
+   ]
+  },
+  {
+   "term": "climbdr automated backlink",
+   "count": 2,
+   "sources": 2,
+   "ratio": 109.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "ClimbDR — Automated Backlink Directory Distribution by DR Au",
+     "url": "https://nothumansearch.ai/site/climbdr.com"
+    },
+    {
+     "name": "ClimbDR Automated Backlink Directory Distribution by DR Auth",
+     "url": "https://thehackstack.com/s/climbdr"
+    }
+   ]
+  },
+  {
+   "term": "quickly become overwhelming",
+   "count": 2,
+   "sources": 2,
+   "ratio": 109.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "InPlay",
+     "url": "https://whatareyoubuilding.ai/product/inplay"
+    },
+    {
+     "name": "How to Stay Ahead of University Deadlines in Australia Witho",
+     "url": "https://domyassignments.com.au/"
+    }
+   ]
+  },
+  {
+   "term": "soulmate sketch ai",
+   "count": 2,
+   "sources": 2,
+   "ratio": 109.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "Soulmate Sketch AI",
+     "url": "https://soulmatesketchai.com/"
+    },
+    {
+     "name": "Soulmate Sketch AI Free AI pencil sketch of your soulmate in",
+     "url": "https://thehackstack.com/s/soulmatesketchai"
+    }
+   ]
+  },
+  {
+   "term": "group llc",
+   "count": 3,
+   "sources": 2,
+   "ratio": 164.4,
+   "new": true,
+   "examples": [
+    {
+     "name": "Ec Web Group LLC",
+     "url": "https://exampledir.com/listing/ec-web-group-llc-318306"
+    },
+    {
+     "name": "Activ Gallery Group LLC",
+     "url": "https://huludirectory.com/listing/activ-gallery-group-llc-2266840"
+    },
+    {
+     "name": "A Wedding Group LLC",
+     "url": "https://huludirectory.com/listing/a-wedding-group-llc-2266865"
+    }
+   ]
+  },
+  {
+   "term": "agento give",
+   "count": 2,
+   "sources": 2,
+   "ratio": 109.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "AgentOS",
+     "url": "https://gateofai.com/community-tools/agentos"
+    },
+    {
+     "name": "AgentOS: Give ChatGPT, Claude and Cursor the same memory of ",
+     "url": "https://saasolution.io/tool/agentos"
+    }
+   ]
+  },
+  {
+   "term": "selected area",
+   "count": 2,
+   "sources": 2,
+   "ratio": 109.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "TextRemover.video",
+     "url": "https://gateofai.com/community-tools/textremover-video"
+    },
+    {
+     "name": "DnD Map Maker",
+     "url": "https://postlaunchkit.com/directory/dnd-map-maker"
+    }
+   ]
+  },
+  {
+   "term": "3d cutaway",
+   "count": 2,
+   "sources": 2,
+   "ratio": 109.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "Tap Drill Chart",
+     "url": "https://10015.io/tools/tap-drill-chart"
+    },
+    {
+     "name": "TrueDraft CAD",
+     "url": "https://postlaunchkit.com/directory/truedraft-cad"
+    }
+   ]
+  },
+  {
+   "term": "avery compatible",
+   "count": 2,
+   "sources": 2,
+   "ratio": 109.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "labelmaker.tools: Print addresses on Avery label sheets so e",
+     "url": "https://saasolution.io/tool/labelmaker-tools"
+    },
+    {
+     "name": "labelmaker.tools",
+     "url": "https://whatareyoubuilding.ai/product/labelmaker-tools"
+    }
+   ]
+  },
+  {
+   "term": "bot join",
+   "count": 2,
+   "sources": 2,
+   "ratio": 109.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "GhostMinutes",
+     "url": "https://postlaunchkit.com/directory/ghostminutes"
+    },
+    {
+     "name": "AI Meeting Transcription, No Bot in Your Call | GhostMinutes",
+     "url": "https://nothumansearch.ai/site/ghostminutes.com"
+    }
+   ]
+  },
+  {
+   "term": "coastal city",
+   "count": 2,
+   "sources": 2,
+   "ratio": 109.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "Aluminium Rolling Shutter Maintenance: 7 Simple Habits That ",
+     "url": "https://exampledir.com/listing/aluminium-rolling-shutter-maintenance-7-simple-habits-that-extend-its-life-318326"
+    },
+    {
+     "name": "Aluminium vs Steel Rolling Shutters: Which Performs Better i",
+     "url": "https://aweblist.org/listing/aluminium-vs-steel-rolling-shutters-which-performs-better-in-indian-weather-984256"
+    }
+   ]
+  },
+  {
+   "term": "different friend",
+   "count": 2,
+   "sources": 2,
+   "ratio": 109.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "adventcalendar.day: Collect a note from a different friend b",
+     "url": "https://saasolution.io/tool/adventcalendar-day"
+    },
+    {
+     "name": "Friendvent",
+     "url": "https://zearches.com/site/entertainment-media/friendvent-com-7f93dc72af"
+    }
+   ]
+  }
+ ],
+ "new_terms": [
+  {
+   "term": "clinician reviewed esa",
+   "count": 2,
+   "sources": 2,
+   "ratio": 109.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "The Supportive Pet",
+     "url": "https://whatareyoubuilding.ai/product/the-supportive-pet"
+    },
+    {
+     "name": "The Supportive Pet - ESA and PSD Documentation",
+     "url": "https://exampledir.com/listing/the-supportive-pet--esa-and-psd-documentation-318305"
+    }
+   ]
+  },
+  {
+   "term": "list dance studio",
+   "count": 2,
+   "sources": 2,
+   "ratio": 109.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "Ccnfcbelfort LLC",
+     "url": "https://exampledir.com/listing/ccnfcbelfort-llc-318286"
+    },
+    {
+     "name": "Charm City Swing LLC",
+     "url": "https://aweblist.org/listing/charm-city-swing-llc-984255"
+    }
+   ]
+  },
+  {
+   "term": "llc list local",
+   "count": 2,
+   "sources": 3,
+   "ratio": 109.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "Denver South Business Index LLC",
+     "url": "https://aweblist.org/listing/denver-south-business-index-llc-984265"
+    },
+    {
+     "name": "Brindisinews LLC",
+     "url": "https://huludirectory.com/listing/brindisinews-llc-2266874"
+    }
+   ]
+  },
+  {
+   "term": "automated backlink",
+   "count": 3,
+   "sources": 3,
+   "ratio": 164.4,
+   "new": true,
+   "examples": [
+    {
+     "name": "ClimbDR — Automated Backlink Directory Distribution by DR Au",
+     "url": "https://nothumansearch.ai/site/climbdr.com"
+    },
+    {
+     "name": "ClimbDR",
+     "url": "https://azn8.com/listing/climbdr"
+    },
+    {
+     "name": "ClimbDR Automated Backlink Directory Distribution by DR Auth",
+     "url": "https://thehackstack.com/s/climbdr"
+    }
+   ]
+  },
+  {
+   "term": "become overwhelming",
+   "count": 2,
+   "sources": 2,
+   "ratio": 109.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "InPlay",
+     "url": "https://whatareyoubuilding.ai/product/inplay"
+    },
+    {
+     "name": "How to Stay Ahead of University Deadlines in Australia Witho",
+     "url": "https://domyassignments.com.au/"
+    }
+   ]
+  },
+  {
+   "term": "fable cost",
+   "count": 2,
+   "sources": 2,
+   "ratio": 109.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "GPT-6.3 Astra",
+     "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra"
+    },
+    {
+     "name": "GPT-6.3 Astra is cheaper, faster, and hears the world direct",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+    }
+   ]
+  },
+  {
+   "term": "individual player",
+   "count": 2,
+   "sources": 2,
+   "ratio": 109.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "HomeCourt",
+     "url": "https://homecourt.ai/"
+    },
+    {
+     "name": "Instant Payid Pokies Methods Revealed",
+     "url": "https://directory6.org/listing/instant-payid-pokies-methods-revealed-731210"
+    }
+   ]
+  },
+  {
+   "term": "psd letter",
+   "count": 2,
+   "sources": 2,
+   "ratio": 109.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "ESA & PSD Letters from Licensed Clinicians | The Supportive ",
+     "url": "https://nothumansearch.ai/site/thesupportivepet.com"
+    },
+    {
+     "name": "The Supportive Pet",
+     "url": "https://azn8.com/listing/the-supportive-pet"
+    }
+   ]
+  },
+  {
+   "term": "quickbook desktop",
+   "count": 2,
+   "sources": 2,
+   "ratio": 109.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "Zeno for QuickBooks Desktop",
+     "url": "https://whatareyoubuilding.ai/product/zeno-for-quickbooks-desktop"
+    },
+    {
+     "name": "Zeno for QuickBooks Desktop Use Claude or ChatGPT to code Qu",
+     "url": "https://thehackstack.com/s/zenofirm"
+    }
+   ]
+  },
+  {
+   "term": "rent shouldn't",
+   "count": 2,
+   "sources": 3,
+   "ratio": 109.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "Candid",
+     "url": "https://azn8.com/listing/candid"
+    },
+    {
+     "name": "Candid Rent shouldn't be a secret. 💬 0 Comments",
+     "url": "https://thehackstack.com/s/candidrent"
+    }
+   ]
+  }
+ ],
+ "clusters": [
+  {
+   "term": "inc list",
+   "size": 6,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "All Star Roundup Inc",
+     "url": "https://exampledir.com/listing/all-star-roundup-inc-318308"
+    },
+    {
+     "name": "Bakes Place Inc",
+     "url": "https://huludirectory.com/listing/bakes-place-inc-2266842"
+    },
+    {
+     "name": "Browning Center Inc",
+     "url": "https://aweblist.org/listing/browning-center-inc-984222"
+    },
+    {
+     "name": "Buy Sell Cows Inc",
+     "url": "https://exampledir.com/listing/buy-sell-cows-inc-318325"
+    }
+   ]
+  },
+  {
+   "term": "supportive pet",
+   "size": 4,
+   "sources": 6,
+   "examples": [
+    {
+     "name": "ESA & PSD Letters from Licensed Clinicians | The Supportive ",
+     "url": "https://nothumansearch.ai/site/thesupportivepet.com"
+    },
+    {
+     "name": "The Supportive Pet",
+     "url": "https://azn8.com/listing/the-supportive-pet"
+    },
+    {
+     "name": "The Supportive Pet A licensed clinician reviews every case 💬",
+     "url": "https://thehackstack.com/s/thesupportivepet"
+    },
+    {
+     "name": "The Supportive Pet - ESA and PSD Documentation",
+     "url": "https://exampledir.com/listing/the-supportive-pet--esa-and-psd-documentation-318305"
+    }
+   ]
+  },
+  {
+   "term": "vocal drum bass",
+   "size": 4,
+   "sources": 4,
+   "examples": [
+    {
+     "name": "Chorumi AI stem splitter: vocals, drums, bass and other in s",
+     "url": "https://thehackstack.com/s/chorumi"
+    },
+    {
+     "name": "Opusivo",
+     "url": "https://azn8.com/listing/opusivo"
+    },
+    {
+     "name": "Stem Splitter",
+     "url": "https://10015.io/tools/stem-splitter"
+    },
+    {
+     "name": "TuneStems: AI stem splitter for clean practice tracks",
+     "url": "https://awesomeindie.com/product/tune-stems"
+    }
+   ]
+  },
+  {
+   "term": "automated backlink",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "ClimbDR",
+     "url": "https://azn8.com/listing/climbdr"
+    },
+    {
+     "name": "ClimbDR Automated Backlink Directory Distribution by DR Auth",
+     "url": "https://thehackstack.com/s/climbdr"
+    },
+    {
+     "name": "ClimbDR — Automated Backlink Directory Distribution by DR Au",
+     "url": "https://nothumansearch.ai/site/climbdr.com"
+    }
+   ]
+  },
+  {
+   "term": "group llc",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "A Wedding Group LLC",
+     "url": "https://huludirectory.com/listing/a-wedding-group-llc-2266865"
+    },
+    {
+     "name": "Activ Gallery Group LLC",
+     "url": "https://huludirectory.com/listing/activ-gallery-group-llc-2266840"
+    },
+    {
+     "name": "Ec Web Group LLC",
+     "url": "https://exampledir.com/listing/ec-web-group-llc-318306"
+    }
+   ]
+  },
+  {
+   "term": "deep dive",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Aleksei Aleinikov",
+     "url": "https://zearches.com/site/tech-gadgets/alekseialeinikov-com-ff3b10c0a4"
+    },
+    {
+     "name": "Krillion Lab Free daily trivia games: Deep Dive and Crowd Cl",
+     "url": "https://thehackstack.com/s/krillionlab"
+    },
+    {
+     "name": "The Truth About Online Casino Payid Pokies",
+     "url": "https://directory6.org/listing/the-truth-about-online-casino-payid-pokies-731193"
+    }
+   ]
+  },
+  {
+   "term": "quickly become",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "How to Stay Ahead of University Deadlines in Australia Witho",
+     "url": "https://domyassignments.com.au/"
+    },
+    {
+     "name": "InPlay",
+     "url": "https://whatareyoubuilding.ai/product/inplay"
+    },
+    {
+     "name": "Need Extra Out Of Your Life? No Verification Payid Pokies Au",
+     "url": "https://directory6.org/listing/need-extra-out-of-your-life-no-verification-payid-pokies-australia--no-verification-payid-pokies-australia--no-verification-payid-pokies-australia-731213"
+    }
+   ]
+  },
+  {
+   "term": "mp3 wav",
+   "size": 6,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "8D Audio Converter",
+     "url": "https://10015.io/tools/8d-audio-converter"
+    },
+    {
+     "name": "Bass Booster",
+     "url": "https://postlaunchkit.com/directory/bass-booster"
+    },
+    {
+     "name": "Bass Booster Online",
+     "url": "https://10015.io/tools/bass-booster-online"
+    },
+    {
+     "name": "Nightcore Maker",
+     "url": "https://10015.io/tools/nightcore-maker"
+    }
+   ]
+  }
+ ],
+ "signals": [
+  "小词「llc list」今日 14 个产品/3 个目录：Denver South Business Index LLC、Brindisinews LLC",
+  "小词「inc list」今日 6 个产品/3 个目录：Buy Sell Cows Inc、All Star Roundup Inc",
+  "小词「supportive pet」今日 4 个产品/6 个目录：The Supportive Pet、The Supportive Pet - ESA and PSD Documentation",
+  "同日小簇「inc list」6 个相似产品：All Star Roundup Inc、Bakes Place Inc、Browning Center Inc",
+  "同日小簇「supportive pet」4 个相似产品：ESA & PSD Letters from Licensed Clinicians | The Supportive 、The Supportive Pet、The Supportive Pet A licensed clinician reviews every case 💬",
+  "跨目录同时出现：agenttaste.dev（6 个目录）",
+  "跨目录同时出现：payhip.com（5 个目录）"
+ ],
+ "repo": "https://github.com/i3u8/launch-directory-radar",
+ "report_url": "https://github.com/i3u8/launch-directory-radar/blob/main/reports/2026-12-12.md",
+ "niche_groups": "- LLC/企业注册目录：llc list、inc list、group llc、llc list local、list dance studio —— 提供按地区或行业分类的公司注册信息查询与索引服务\n- 情感宠物文档服务：supportive pet、clinician reviewed esa —— 帮助宠物主人获取由临床医生审核的情感支持动物（ESA/PSD）认证文档\n- AI音频分离与练习工具：vocal drum bass —— 利用AI将音乐拆分为人声、鼓、贝斯等独立音轨，供乐手练习使用\n- 自动化SEO外链工具：climbdr automated backlink、automated backlink —— 按域名权重自动批量提交目录外链，提升搜索排名\n- AI记忆与智能体平台：agento give —— 为多个AI助手（ChatGPT、Claude等）提供统一长期记忆与上下文共享能力\n- AI趣味预测与社交小工具：soulmate sketch ai、different friend、bot join、avery compatible、selected area、3d cutaway、fable cost、quickly become overwhelming、become overwhelming、coastal city —— 涵盖AI灵魂伴侣画像、朋友互动日历、无侵入会议转录"
+}

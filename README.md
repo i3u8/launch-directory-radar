@@ -7,36 +7,36 @@
 ## 最新结果 Latest
 
 <!-- LATEST:START -->
-**2026-12-11** · 新增 1358 · 监控 197 个目录（今日成功 162）
+**2026-12-12** · 新增 1300 · 监控 197 个目录（今日成功 176）
 
 聚焦小词 Top 15:
 
-- `ladakh bike trip` ×3（3 目录） 🆕：ATARA DMC – Kashmir, Jammu & Ladakh Travel Services；Kashmir DMC & Travel Agency 2026 | Tours, Cabs & Events | AT
-- `wiki guide` ×5（2 目录） 🆕：Petit Planet DB；Burn Every Pixel Burn Every Pixel player wiki, guides & stra
-- `access skilled professional` ×2（2 目录） 🆕：Insurance Software Developer Staffing for Digital Insurance ；Banking IT Staff Augmentation for Modern Banking Operations
-- `balanced lifestyle participant` ×2（2 目录） 🆕：IRCA Lead Auditor in Chennai | Course ISO 9001；QMS Auditor in Chennai | Lead Auditor Certification ISO 9001
-- `bst competitive classe` ×2（2 目录） 🆕：CUET Coaching in Mukherjee Nagar – BST Competitive Classes；SSC MTS Coaching in Delhi – BST Competitive Classes
-- `expert financial planning` ×2（3 目录） 🆕：Financial Planning & Investment Support Pune| SIP Bharat；Financial Planning & Investment Support | SIP Bharat
-- `generated event recap` ×2（3 目录） 🆕：Momento Camera；Momento Camera Turn guest uploads into a host-generated even
-- `google maps url` ×2（2 目录） 🆕：Mental Health Consultation in LB Nagar | Dr. Uday Kiran；Advanced Psychiatric Treatment in Hyderabad | Dr. Uday Kiran
-- `instagram story downloader` ×2（2 目录） 🆕：Instagram Story Downloader — Free, HD, No Login or App — sco；instagram story downloader
-- `protect sensitive data` ×2（2 目录） 🆕：AI Data Security & Privacy | Enigma Vault — score 45/100 (se；Enigma Vault
-- `pune talegaon chakan` ×2（3 目录） 🆕：IT Support & Managed IT Services；IT Support & Managed IT Services in Pune | DAVZONTech
-- `qr code shed` ×2（3 目录） 🆕：QR Code Shed；QR Code Shed Static QR codes for print, contact cards and Wi
-- `saving youtube video` ×2（2 目录） 🆕：download youtube mp4；youtube mp4 downloader
-- `text cleanup` ×3（3 目录） 🆕：Free AI Tool；AccToolkit
-- `atara dmc` ×3（2 目录） 🆕：ATARA DMC – Kashmir, Jammu & Ladakh Travel Services；ATARA DMC - Kashmir and Ladakh Travel Planning
+- `llc list` ×14（3 目录） 🆕：Denver South Business Index LLC；Brindisinews LLC
+- `inc list` ×6（3 目录） 🆕：Buy Sell Cows Inc；All Star Roundup Inc
+- `supportive pet` ×4（6 目录） 🆕：The Supportive Pet；The Supportive Pet - ESA and PSD Documentation
+- `vocal drum bass` ×4（4 目录）：TuneStems: AI stem splitter for clean practice tracks；Stem Splitter
+- `climbdr automated backlink` ×2（2 目录） 🆕：ClimbDR — Automated Backlink Directory Distribution by DR Au；ClimbDR Automated Backlink Directory Distribution by DR Auth
+- `quickly become overwhelming` ×2（2 目录） 🆕：InPlay；How to Stay Ahead of University Deadlines in Australia Witho
+- `soulmate sketch ai` ×2（2 目录） 🆕：Soulmate Sketch AI；Soulmate Sketch AI Free AI pencil sketch of your soulmate in
+- `group llc` ×3（2 目录） 🆕：Ec Web Group LLC；Activ Gallery Group LLC
+- `agento give` ×2（2 目录） 🆕：AgentOS；AgentOS: Give ChatGPT, Claude and Cursor the same memory of 
+- `selected area` ×2（2 目录） 🆕：TextRemover.video；DnD Map Maker
+- `3d cutaway` ×2（2 目录） 🆕：Tap Drill Chart；TrueDraft CAD
+- `avery compatible` ×2（2 目录） 🆕：labelmaker.tools: Print addresses on Avery label sheets so e；labelmaker.tools
+- `bot join` ×2（2 目录） 🆕：GhostMinutes；AI Meeting Transcription, No Bot in Your Call | GhostMinutes
+- `coastal city` ×2（2 目录） 🆕：Aluminium Rolling Shutter Maintenance: 7 Simple Habits That ；Aluminium vs Steel Rolling Shutters: Which Performs Better i
+- `different friend` ×2（2 目录） 🆕：adventcalendar.day: Collect a note from a different friend b；Friendvent
 
 微赛道归纳:
 
-- 印度摩托车旅行定制：ladakh bike trip、atara dmc、leh ladakh bike —— 面向印度克什米尔/拉达克地区的摩托车自驾旅行路线规划与地接服务
-- AI营销与内容工具：sanfy ai、text cleanup、generated event recap、host generated event —— 用AI代理完成营销自动化、文本清洗、活动照片集锦生成等日常内容任务
-- 数据安全与隐私保护：protect sensitive data、enigma vault —— 为企业提供AI场景下的敏感数据加密与隐私合规方案
-- 印度本地IT与人力外包：pune talegaon chakan、access skilled professional、datadot access skilled —— 印度IT公司面向金融/保险行业的驻场开发人力外包与本地IT运维
-- 考试培训与职业认证：bst competitive classe、career path industrial、balanced lifestyle participant —— 印度公务员考试辅导及ISO体系审核员资格认证培训
-- 社媒内容下载与轻量工具：instagram story downloader、saving youtube video、qr code shed、google maps url、wiki guide —— 各类免费小工具，涵盖短视频/图片下载、静态二维码生成、地图链接嵌入及游戏百科查询
+- LLC/企业注册目录：llc list、inc list、group llc、llc list local、list dance studio —— 提供按地区或行业分类的公司注册信息查询与索引服务
+- 情感宠物文档服务：supportive pet、clinician reviewed esa —— 帮助宠物主人获取由临床医生审核的情感支持动物（ESA/PSD）认证文档
+- AI音频分离与练习工具：vocal drum bass —— 利用AI将音乐拆分为人声、鼓、贝斯等独立音轨，供乐手练习使用
+- 自动化SEO外链工具：climbdr automated backlink、automated backlink —— 按域名权重自动批量提交目录外链，提升搜索排名
+- AI记忆与智能体平台：agento give —— 为多个AI助手（ChatGPT、Claude等）提供统一长期记忆与上下文共享能力
+- AI趣味预测与社交小工具：soulmate sketch ai、different friend、bot join、avery compatible、selected area、3d cutaway、fable cost、quickly become overwhelming、become overwhelming、coastal city —— 涵盖AI灵魂伴侣画像、朋友互动日历、无侵入会议转录
 
-完整报告: [reports/2026-12-11.md](reports/2026-12-11.md)
+完整报告: [reports/2026-12-12.md](reports/2026-12-12.md)
 <!-- LATEST:END -->
 
 ## 筛查概况 Screening summary
