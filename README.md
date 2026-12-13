@@ -7,36 +7,36 @@
 ## 最新结果 Latest
 
 <!-- LATEST:START -->
-**2026-12-12** · 新增 1300 · 监控 197 个目录（今日成功 176）
+**2026-12-13** · 新增 1386 · 监控 197 个目录（今日成功 169）
 
 聚焦小词 Top 15:
 
-- `llc list` ×14（3 目录） 🆕：Denver South Business Index LLC；Brindisinews LLC
-- `inc list` ×6（3 目录） 🆕：Buy Sell Cows Inc；All Star Roundup Inc
-- `supportive pet` ×4（6 目录） 🆕：The Supportive Pet；The Supportive Pet - ESA and PSD Documentation
-- `vocal drum bass` ×4（4 目录）：TuneStems: AI stem splitter for clean practice tracks；Stem Splitter
-- `climbdr automated backlink` ×2（2 目录） 🆕：ClimbDR — Automated Backlink Directory Distribution by DR Au；ClimbDR Automated Backlink Directory Distribution by DR Auth
-- `quickly become overwhelming` ×2（2 目录） 🆕：InPlay；How to Stay Ahead of University Deadlines in Australia Witho
-- `soulmate sketch ai` ×2（2 目录） 🆕：Soulmate Sketch AI；Soulmate Sketch AI Free AI pencil sketch of your soulmate in
-- `group llc` ×3（2 目录） 🆕：Ec Web Group LLC；Activ Gallery Group LLC
-- `agento give` ×2（2 目录） 🆕：AgentOS；AgentOS: Give ChatGPT, Claude and Cursor the same memory of 
-- `selected area` ×2（2 目录） 🆕：TextRemover.video；DnD Map Maker
-- `3d cutaway` ×2（2 目录） 🆕：Tap Drill Chart；TrueDraft CAD
-- `avery compatible` ×2（2 目录） 🆕：labelmaker.tools: Print addresses on Avery label sheets so e；labelmaker.tools
-- `bot join` ×2（2 目录） 🆕：GhostMinutes；AI Meeting Transcription, No Bot in Your Call | GhostMinutes
-- `coastal city` ×2（2 目录） 🆕：Aluminium Rolling Shutter Maintenance: 7 Simple Habits That ；Aluminium vs Steel Rolling Shutters: Which Performs Better i
-- `different friend` ×2（2 目录） 🆕：adventcalendar.day: Collect a note from a different friend b；Friendvent
+- `halcyon pain management` ×3（5 目录） 🆕：Halcyon Pain Management Centre；Halcyon Pain Management Centre - Hyderabad
+- `browser soundboard` ×4（2 目录） 🆕：SoundButtons.com - Browser Soundboard for Meme Sounds and Re；SoundButtons.com - Browser Soundboard
+- `flight itinerary` ×4（3 目录） 🆕：Flight Itinerary & Hotel Voucher for Visa | VISAPROP.COM — s；VISAPROP.COM – Visa Travel Itinerary & Hotel Voucher PDFs
+- `graph retrieval mcp` ×2（2 目录） 🆕：NovaCortex — Self-Hosted AI Agent Memory；NovaCortex
+- `marine cleaning inspection` ×2（2 目录） 🆕：Cleanship Marine Services；Cleanship Marine Vessel Cleaning & Repair
+- `apartment villa plot` ×2（3 目录） 🆕：PropNewz；PropNewz Explore apartments, villas, plots and townships 💬 0
+- `barsha yfb fitout` ×2（2 目录） 🆕：Villa Renovation Al Barsha；Villa Renovation Palm Jumeirah
+- `college mor chapai` ×2（2 目录） 🆕：LM Electronics Chapai Nawabganj - TV AC Fridge Warranty COD；LM Electronics - Electronics and Home Appliances in Chapai N
+- `connect agent memory` ×2（2 目录） 🆕：NovaCortex；NovaCortex Connect agent memory through MCP 💬 0 Comments
+- `cross border seller` ×2（2 目录） 🆕：KuaKuaKua Ozon Pricing Calculator；KuaKuaKua (夸夸跨境)
+- `gmbh watten austria` ×2（2 目录） 🆕：VAILUP；4you2us
+- `iptv canada try` ×2（2 目录） 🆕：Omni IPTV；Omni IPTV IPTV Canada: try it free, cancel anytime. 💬 0 Comm
+- `novacortex self hosted` ×2（2 目录） 🆕：NovaCortex — Self-hosted, privacy-first memory for AI agents；NovaCortex — Self-Hosted AI Agent Memory
+- `prepaid virtual visa` ×2（3 目录） 🆕：Qwikvcc；Qwikvcc Prepaid virtual Visa, Mastercard & UnionPay cards fu
+- `four line` ×2（2 目录） 🆕：CursiveFontLab: Turn your own word list into a cursive traci；Coloroon
 
 微赛道归纳:
 
-- LLC/企业注册目录：llc list、inc list、group llc、llc list local、list dance studio —— 提供按地区或行业分类的公司注册信息查询与索引服务
-- 情感宠物文档服务：supportive pet、clinician reviewed esa —— 帮助宠物主人获取由临床医生审核的情感支持动物（ESA/PSD）认证文档
-- AI音频分离与练习工具：vocal drum bass —— 利用AI将音乐拆分为人声、鼓、贝斯等独立音轨，供乐手练习使用
-- 自动化SEO外链工具：climbdr automated backlink、automated backlink —— 按域名权重自动批量提交目录外链，提升搜索排名
-- AI记忆与智能体平台：agento give —— 为多个AI助手（ChatGPT、Claude等）提供统一长期记忆与上下文共享能力
-- AI趣味预测与社交小工具：soulmate sketch ai、different friend、bot join、avery compatible、selected area、3d cutaway、fable cost、quickly become overwhelming、become overwhelming、coastal city —— 涵盖AI灵魂伴侣画像、朋友互动日历、无侵入会议转录
+- AI Agent 记忆与 MCP 基础设施：graph retrieval mcp、connect agent memory、novacortex self hosted、mcp apis sdks —— 为 AI Agent 提供自托管、隐私优先的长期记忆存储，并通过 MCP 协议接入外部工具与 API
+- 签证旅行文件生成：flight itinerary、itinerary hotel voucher —— 自动生成签证申请所需的航班行程单和酒店预订凭证 PDF
+- 跨境支付与电商工具：prepaid virtual visa、unionpay card funded、cross border seller —— 发行预付虚拟卡（Visa/Mastercard/银联）并服务跨境电商卖家的定价与运营
+- 迪拜别墅翻新装修：barsha yfb fitout、expert villa renovation —— 面向迪拜 Al Barsha、Palm Jumeirah 等区域的别墅翻新与室内装修服务
+- 浏览器趣味工具：browser soundboard、four line —— 浏览器端即用的小工具，包括梗图音效板和手写体字体生成
+- 南亚本地生活与印度房产：halcyon pain management、pain management centre、college mor chapai、mohipur college mor、apartment villa plot、marine cleaning inspection、iptv canada try、gmbw watten austria —— 覆盖疼痛管理中心、孟加拉本地电
 
-完整报告: [reports/2026-12-12.md](reports/2026-12-12.md)
+完整报告: [reports/2026-12-13.md](reports/2026-12-13.md)
 <!-- LATEST:END -->
 
 ## 筛查概况 Screening summary

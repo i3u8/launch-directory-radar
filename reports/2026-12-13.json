@@ -1,0 +1,681 @@
+{
+ "date": "2026-12-13",
+ "sources_total": 478,
+ "sources_enabled": 197,
+ "sources_ok": 169,
+ "sources_failed": 28,
+ "failed_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "hyzenpro-com",
+  "madewithstack-com",
+  "promoteindex-com",
+  "agentsearchengine-app",
+  "dealmyapp-com",
+  "foundr-ai",
+  "startups-snapmunk-com",
+  "verzeichnis4you-de",
+  "aiagentautomation-site",
+  "aier-im",
+  "aiimagetools-io",
+  "apprater-net",
+  "corpus-blog",
+  "discoverly-tech",
+  "dowseai-com",
+  "humanornot-co",
+  "listai-cc"
+ ],
+ "flagged_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "hyzenpro-com",
+  "madewithstack-com",
+  "promoteindex-com",
+  "foundr-ai",
+  "verzeichnis4you-de",
+  "aiagentautomation-site",
+  "aiimagetools-io",
+  "apprater-net",
+  "discoverly-tech",
+  "dowseai-com",
+  "humanornot-co",
+  "listai-cc",
+  "nextweekai-com",
+  "phototoolfinder-com",
+  "trillionagent-com",
+  "webinhalt-de"
+ ],
+ "new_today": 1386,
+ "new_today_unique": 1272,
+ "ai_share_today": 0.25,
+ "ai_share_30d": 0.24,
+ "niche_terms": [
+  {
+   "term": "halcyon pain management",
+   "count": 3,
+   "sources": 5,
+   "ratio": 161.4,
+   "new": true,
+   "examples": [
+    {
+     "name": "Halcyon Pain Management Centre",
+     "url": "https://whatareyoubuilding.ai/product/halcyon-pain-management-centre"
+    },
+    {
+     "name": "Halcyon Pain Management Centre - Hyderabad",
+     "url": "https://exampledir.com/listing/halcyon-pain-management-centre--hyderabad-318397"
+    },
+    {
+     "name": "Halcyon Pain Management Centre Care for joint, back, nerve a",
+     "url": "https://thehackstack.com/s/halcyonpainfree"
+    }
+   ]
+  },
+  {
+   "term": "browser soundboard",
+   "count": 4,
+   "sources": 2,
+   "ratio": 215.2,
+   "new": true,
+   "examples": [
+    {
+     "name": "SoundButtons.com - Browser Soundboard for Meme Sounds and Re",
+     "url": "https://exampledir.com/listing/soundbuttonscom--browser-soundboard-for-meme-sounds-and-reactions-318420"
+    },
+    {
+     "name": "SoundButtons.com - Browser Soundboard",
+     "url": "https://exampledir.com/listing/soundbuttonscom--browser-soundboard-318413"
+    },
+    {
+     "name": "SoundButtons.com - Browser Soundboard for Meme Sounds",
+     "url": "https://exampledir.com/listing/soundbuttonscom--browser-soundboard-for-meme-sounds-318422"
+    }
+   ]
+  },
+  {
+   "term": "flight itinerary",
+   "count": 4,
+   "sources": 3,
+   "ratio": 215.2,
+   "new": true,
+   "examples": [
+    {
+     "name": "Flight Itinerary & Hotel Voucher for Visa | VISAPROP.COM — s",
+     "url": "https://nothumansearch.ai/site/visaprop.com"
+    },
+    {
+     "name": "VISAPROP.COM – Visa Travel Itinerary & Hotel Voucher PDFs",
+     "url": "https://exampledir.com/listing/visapropcom-–-visa-travel-itinerary-and-hotel-voucher-pdfs-318385"
+    },
+    {
+     "name": "VISAPROP.COM Build a visa flight itinerary in A4 format 💬 0 ",
+     "url": "https://thehackstack.com/s/visaprop-4"
+    }
+   ]
+  },
+  {
+   "term": "graph retrieval mcp",
+   "count": 2,
+   "sources": 2,
+   "ratio": 107.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "NovaCortex — Self-Hosted AI Agent Memory",
+     "url": "https://exampledir.com/listing/novacortex-—-self-hosted-ai-agent-memory-318423"
+    },
+    {
+     "name": "NovaCortex",
+     "url": "https://postlaunchkit.com/directory/novacortex"
+    }
+   ]
+  },
+  {
+   "term": "marine cleaning inspection",
+   "count": 2,
+   "sources": 2,
+   "ratio": 107.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "Cleanship Marine Services",
+     "url": "https://exampledir.com/listing/cleanship-marine-services-318377"
+    },
+    {
+     "name": "Cleanship Marine Vessel Cleaning & Repair",
+     "url": "https://exampledir.com/listing/cleanship-marine-vessel-cleaning-and-repair-318378"
+    }
+   ]
+  },
+  {
+   "term": "apartment villa plot",
+   "count": 2,
+   "sources": 3,
+   "ratio": 107.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "PropNewz",
+     "url": "https://whatareyoubuilding.ai/product/propnewz"
+    },
+    {
+     "name": "PropNewz Explore apartments, villas, plots and townships 💬 0",
+     "url": "https://thehackstack.com/s/propnewz"
+    }
+   ]
+  },
+  {
+   "term": "barsha yfb fitout",
+   "count": 2,
+   "sources": 2,
+   "ratio": 107.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "Villa Renovation Al Barsha",
+     "url": "https://huludirectory.com/listing/villa-renovation-al-barsha-2266945"
+    },
+    {
+     "name": "Villa Renovation Palm Jumeirah",
+     "url": "https://aweblist.org/listing/villa-renovation-palm-jumeirah-984330"
+    }
+   ]
+  },
+  {
+   "term": "college mor chapai",
+   "count": 2,
+   "sources": 2,
+   "ratio": 107.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "LM Electronics Chapai Nawabganj - TV AC Fridge Warranty COD",
+     "url": "https://directory6.org/listing/lm-electronics-chapai-nawabganj--tv-ac-fridge-warranty-cod-731432"
+    },
+    {
+     "name": "LM Electronics - Electronics and Home Appliances in Chapai N",
+     "url": "https://aweblist.org/listing/lm-electronics--electronics-and-home-appliances-in-chapai-nawabganj-984314"
+    }
+   ]
+  },
+  {
+   "term": "connect agent memory",
+   "count": 2,
+   "sources": 2,
+   "ratio": 107.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "NovaCortex",
+     "url": "https://novacortex.dev/"
+    },
+    {
+     "name": "NovaCortex Connect agent memory through MCP 💬 0 Comments",
+     "url": "https://thehackstack.com/s/novacortex"
+    }
+   ]
+  },
+  {
+   "term": "cross border seller",
+   "count": 2,
+   "sources": 2,
+   "ratio": 107.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "KuaKuaKua Ozon Pricing Calculator",
+     "url": "https://a2place.com/listing/kuakuakua-ozon-pricing-calculator-719871"
+    },
+    {
+     "name": "KuaKuaKua (夸夸跨境)",
+     "url": "https://azn8.com/listing/kuakuakua"
+    }
+   ]
+  },
+  {
+   "term": "gmbh watten austria",
+   "count": 2,
+   "sources": 2,
+   "ratio": 107.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "VAILUP",
+     "url": "https://aweblist.org/listing/vailup-984361"
+    },
+    {
+     "name": "4you2us",
+     "url": "https://aweblist.org/listing/4you2us-984362"
+    }
+   ]
+  },
+  {
+   "term": "iptv canada try",
+   "count": 2,
+   "sources": 2,
+   "ratio": 107.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "Omni IPTV",
+     "url": "https://zearches.com/site/entertainment-media/omniptv-ca-df4cf4c9d5"
+    },
+    {
+     "name": "Omni IPTV IPTV Canada: try it free, cancel anytime. 💬 0 Comm",
+     "url": "https://thehackstack.com/s/omniptv"
+    }
+   ]
+  },
+  {
+   "term": "novacortex self hosted",
+   "count": 2,
+   "sources": 2,
+   "ratio": 107.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "NovaCortex — Self-hosted, privacy-first memory for AI agents",
+     "url": "https://nothumansearch.ai/site/novacortex.dev"
+    },
+    {
+     "name": "NovaCortex — Self-Hosted AI Agent Memory",
+     "url": "https://exampledir.com/listing/novacortex-—-self-hosted-ai-agent-memory-318423"
+    }
+   ]
+  },
+  {
+   "term": "prepaid virtual visa",
+   "count": 2,
+   "sources": 3,
+   "ratio": 107.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "Qwikvcc",
+     "url": "https://whatareyoubuilding.ai/product/qwikvcc"
+    },
+    {
+     "name": "Qwikvcc Prepaid virtual Visa, Mastercard & UnionPay cards fu",
+     "url": "https://thehackstack.com/s/qwikvcc"
+    }
+   ]
+  },
+  {
+   "term": "four line",
+   "count": 2,
+   "sources": 2,
+   "ratio": 107.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "CursiveFontLab: Turn your own word list into a cursive traci",
+     "url": "https://saasolution.io/tool/cursivefontlab"
+    },
+    {
+     "name": "Coloroon",
+     "url": "https://postlaunchkit.com/directory/coloroon"
+    }
+   ]
+  }
+ ],
+ "new_terms": [
+  {
+   "term": "pain management centre",
+   "count": 3,
+   "sources": 5,
+   "ratio": 161.4,
+   "new": true,
+   "examples": [
+    {
+     "name": "Halcyon Pain Management Centre",
+     "url": "https://whatareyoubuilding.ai/product/halcyon-pain-management-centre"
+    },
+    {
+     "name": "Halcyon Pain Management Centre - Hyderabad",
+     "url": "https://exampledir.com/listing/halcyon-pain-management-centre--hyderabad-318397"
+    },
+    {
+     "name": "Halcyon Pain Management Centre Care for joint, back, nerve a",
+     "url": "https://thehackstack.com/s/halcyonpainfree"
+    }
+   ]
+  },
+  {
+   "term": "mcp apis sdks",
+   "count": 2,
+   "sources": 2,
+   "ratio": 107.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "NovaCortex — Self-Hosted AI Agent Memory",
+     "url": "https://exampledir.com/listing/novacortex-—-self-hosted-ai-agent-memory-318423"
+    },
+    {
+     "name": "NovaCortex",
+     "url": "https://postlaunchkit.com/directory/novacortex"
+    }
+   ]
+  },
+  {
+   "term": "expert villa renovation",
+   "count": 2,
+   "sources": 2,
+   "ratio": 107.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "Villa Renovation Al Barsha",
+     "url": "https://huludirectory.com/listing/villa-renovation-al-barsha-2266945"
+    },
+    {
+     "name": "Villa Renovation Palm Jumeirah",
+     "url": "https://aweblist.org/listing/villa-renovation-palm-jumeirah-984330"
+    }
+   ]
+  },
+  {
+   "term": "itinerary hotel voucher",
+   "count": 2,
+   "sources": 2,
+   "ratio": 107.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "Flight Itinerary & Hotel Voucher for Visa | VISAPROP.COM — s",
+     "url": "https://nothumansearch.ai/site/visaprop.com"
+    },
+    {
+     "name": "VISAPROP.COM – Visa Travel Itinerary & Hotel Voucher PDFs",
+     "url": "https://exampledir.com/listing/visapropcom-–-visa-travel-itinerary-and-hotel-voucher-pdfs-318385"
+    }
+   ]
+  },
+  {
+   "term": "mohipur college mor",
+   "count": 2,
+   "sources": 2,
+   "ratio": 107.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "LM Electronics Chapai Nawabganj - TV AC Fridge Warranty COD",
+     "url": "https://directory6.org/listing/lm-electronics-chapai-nawabganj--tv-ac-fridge-warranty-cod-731432"
+    },
+    {
+     "name": "LM Electronics - Electronics and Home Appliances in Chapai N",
+     "url": "https://aweblist.org/listing/lm-electronics--electronics-and-home-appliances-in-chapai-nawabganj-984314"
+    }
+   ]
+  },
+  {
+   "term": "unionpay card funded",
+   "count": 2,
+   "sources": 3,
+   "ratio": 107.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "Qwikvcc",
+     "url": "https://whatareyoubuilding.ai/product/qwikvcc"
+    },
+    {
+     "name": "Qwikvcc Prepaid virtual Visa, Mastercard & UnionPay cards fu",
+     "url": "https://thehackstack.com/s/qwikvcc"
+    }
+   ]
+  },
+  {
+   "term": "vailble gmbh watten",
+   "count": 2,
+   "sources": 2,
+   "ratio": 107.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "VAILUP",
+     "url": "https://aweblist.org/listing/vailup-984361"
+    },
+    {
+     "name": "4you2us",
+     "url": "https://aweblist.org/listing/4you2us-984362"
+    }
+   ]
+  },
+  {
+   "term": "cleaning inspection",
+   "count": 2,
+   "sources": 2,
+   "ratio": 107.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "Cleanship Marine Services",
+     "url": "https://exampledir.com/listing/cleanship-marine-services-318377"
+    },
+    {
+     "name": "Cleanship Marine Vessel Cleaning & Repair",
+     "url": "https://exampledir.com/listing/cleanship-marine-vessel-cleaning-and-repair-318378"
+    }
+   ]
+  },
+  {
+   "term": "generated artwork",
+   "count": 2,
+   "sources": 2,
+   "ratio": 107.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "DnD Map Maker",
+     "url": "https://gateofai.com/community-tools/dnd-map-maker"
+    },
+    {
+     "name": "GenArtHaven Shop",
+     "url": "https://exampledir.com/listing/genarthaven-shop-318401"
+    }
+   ]
+  },
+  {
+   "term": "personal digital",
+   "count": 2,
+   "sources": 3,
+   "ratio": 107.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "4you2us",
+     "url": "https://aweblist.org/listing/4you2us-984362"
+    },
+    {
+     "name": "LetterForYou",
+     "url": "https://letterforyou.app/"
+    }
+   ]
+  }
+ ],
+ "clusters": [
+  {
+   "term": "halcyon pain management",
+   "size": 3,
+   "sources": 5,
+   "examples": [
+    {
+     "name": "Halcyon Pain Management Centre",
+     "url": "https://halcyonpainfree.com/"
+    },
+    {
+     "name": "Halcyon Pain Management Centre Care for joint, back, nerve a",
+     "url": "https://thehackstack.com/s/halcyonpainfree"
+    },
+    {
+     "name": "Halcyon Pain Management Centre - Hyderabad",
+     "url": "https://exampledir.com/listing/halcyon-pain-management-centre--hyderabad-318397"
+    }
+   ]
+  },
+  {
+   "term": "browser soundboard",
+   "size": 4,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "SoundboardUp",
+     "url": "https://soundboardup.com/"
+    },
+    {
+     "name": "SoundButtons.com - Browser Soundboard",
+     "url": "https://exampledir.com/listing/soundbuttonscom--browser-soundboard-318413"
+    },
+    {
+     "name": "SoundButtons.com - Browser Soundboard for Meme Sounds",
+     "url": "https://exampledir.com/listing/soundbuttonscom--browser-soundboard-for-meme-sounds-318422"
+    },
+    {
+     "name": "SoundButtons.com - Browser Soundboard for Meme Sounds and Re",
+     "url": "https://exampledir.com/listing/soundbuttonscom--browser-soundboard-for-meme-sounds-and-reactions-318420"
+    }
+   ]
+  },
+  {
+   "term": "flight itinerary",
+   "size": 4,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Flight Itinerary & Hotel Voucher for Visa | VISAPROP.COM — s",
+     "url": "https://nothumansearch.ai/site/visaprop.com"
+    },
+    {
+     "name": "VISAPROP.COM Build a visa flight itinerary in A4 format 💬 0 ",
+     "url": "https://thehackstack.com/s/visaprop-4"
+    },
+    {
+     "name": "VISAPROP.COM Create A4 flight itineraries and hotel vouchers",
+     "url": "https://thehackstack.com/s/visaprop-3"
+    },
+    {
+     "name": "VISAPROP.COM – Visa Travel Itinerary & Hotel Voucher PDFs",
+     "url": "https://exampledir.com/listing/visapropcom-–-visa-travel-itinerary-and-hotel-voucher-pdfs-318385"
+    }
+   ]
+  },
+  {
+   "term": "audio clip",
+   "size": 4,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "SoundButtons.com",
+     "url": "https://soundbuttons.com/"
+    },
+    {
+     "name": "SoundButtons.com - Browser Soundboard for Meme Sounds and Re",
+     "url": "https://exampledir.com/listing/soundbuttonscom--browser-soundboard-for-meme-sounds-and-reactions-318420"
+    },
+    {
+     "name": "SoundButtons.com - Meme Soundboard",
+     "url": "https://exampledir.com/listing/soundbuttonscom--meme-soundboard-318421"
+    },
+    {
+     "name": "SoundButtons.com - Sound Buttons and Meme Sounds",
+     "url": "https://exampledir.com/listing/soundbuttonscom--sound-buttons-and-meme-sounds-318419"
+    }
+   ]
+  },
+  {
+   "term": "agent memory",
+   "size": 4,
+   "sources": 4,
+   "examples": [
+    {
+     "name": "NovaCortex",
+     "url": "https://novacortex.dev/"
+    },
+    {
+     "name": "NovaCortex Connect agent memory through MCP 💬 0 Comments",
+     "url": "https://thehackstack.com/s/novacortex"
+    },
+    {
+     "name": "NovaCortex — Give AI agents persistent, queryable memory",
+     "url": "https://exampledir.com/listing/novacortex-—-give-ai-agents-persistent-queryable-memory-318395"
+    },
+    {
+     "name": "NovaCortex — Self-Hosted AI Agent Memory",
+     "url": "https://exampledir.com/listing/novacortex-—-self-hosted-ai-agent-memory-318423"
+    }
+   ]
+  },
+  {
+   "term": "local mp4",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Free Browser AI Image Generator with Local MP4 Trimmer, No S",
+     "url": "https://exampledir.com/listing/free-browser-ai-image-generator-with-local-mp4-trimmer-no-signup-318376"
+    },
+    {
+     "name": "FreeAIGenerator.ai - Free AI Image Generator, No Signup, In ",
+     "url": "https://a2place.com/listing/freeaigeneratorai--free-ai-image-generator-no-signup-in-browser-719874"
+    },
+    {
+     "name": "TranscriptBay",
+     "url": "https://postlaunchkit.com/directory/transcriptbay"
+    }
+   ]
+  },
+  {
+   "term": "sound button",
+   "size": 3,
+   "sources": 4,
+   "examples": [
+    {
+     "name": "SoundButtons.com",
+     "url": "https://soundbuttons.com/"
+    },
+    {
+     "name": "SoundButtons.com A browser-based library of sound buttons 💬 ",
+     "url": "https://thehackstack.com/s/soundbuttons"
+    },
+    {
+     "name": "SoundButtons.com - Sound Buttons and Meme Sounds",
+     "url": "https://exampledir.com/listing/soundbuttonscom--sound-buttons-and-meme-sounds-318419"
+    }
+   ]
+  },
+  {
+   "term": "target profit",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Free Cookie Box Pricing Calculator | BatchPetal — score 45/1",
+     "url": "https://nothumansearch.ai/site/batchpetal.deed.page"
+    },
+    {
+     "name": "KuaKuaKua Ozon Calculator",
+     "url": "https://zearches.com/site/resources-directories/kuakuakua-com-df4139a72a"
+    },
+    {
+     "name": "KuaKuaKua Ozon Pricing Calculator",
+     "url": "https://a2place.com/listing/kuakuakua-ozon-pricing-calculator-719871"
+    }
+   ]
+  }
+ ],
+ "signals": [
+  "小词「halcyon pain management」今日 3 个产品/5 个目录：Halcyon Pain Management Centre、Halcyon Pain Management Centre - Hyderabad",
+  "小词「browser soundboard」今日 4 个产品/2 个目录：SoundButtons.com - Browser Soundboard for Meme Sounds and Re、SoundButtons.com - Browser Soundboard",
+  "小词「flight itinerary」今日 4 个产品/3 个目录：Flight Itinerary & Hotel Voucher for Visa | VISAPROP.COM — s、VISAPROP.COM – Visa Travel Itinerary & Hotel Voucher PDFs",
+  "同日小簇「halcyon pain management」3 个相似产品：Halcyon Pain Management Centre、Halcyon Pain Management Centre Care for joint, back, nerve a、Halcyon Pain Management Centre - Hyderabad",
+  "同日小簇「browser soundboard」4 个相似产品：SoundboardUp、SoundButtons.com - Browser Soundboard、SoundButtons.com - Browser Soundboard for Meme Sounds",
+  "跨目录同时出现：aihealthexport.com（5 个目录）",
+  "跨目录同时出现：payhip.com（5 个目录）"
+ ],
+ "repo": "https://github.com/i3u8/launch-directory-radar",
+ "report_url": "https://github.com/i3u8/launch-directory-radar/blob/main/reports/2026-12-13.md",
+ "niche_groups": "- AI Agent 记忆与 MCP 基础设施：graph retrieval mcp、connect agent memory、novacortex self hosted、mcp apis sdks —— 为 AI Agent 提供自托管、隐私优先的长期记忆存储，并通过 MCP 协议接入外部工具与 API\n- 签证旅行文件生成：flight itinerary、itinerary hotel voucher —— 自动生成签证申请所需的航班行程单和酒店预订凭证 PDF\n- 跨境支付与电商工具：prepaid virtual visa、unionpay card funded、cross border seller —— 发行预付虚拟卡（Visa/Mastercard/银联）并服务跨境电商卖家的定价与运营\n- 迪拜别墅翻新装修：barsha yfb fitout、expert villa renovation —— 面向迪拜 Al Barsha、Palm Jumeirah 等区域的别墅翻新与室内装修服务\n- 浏览器趣味工具：browser soundboard、four line —— 浏览器端即用的小工具，包括梗图音效板和手写体字体生成\n- 南亚本地生活与印度房产：halcyon pain management、pain management centre、college mor chapai、mohipur college mor、apartment villa plot、marine cleaning inspection、iptv canada try、gmbw watten austria —— 覆盖疼痛管理中心、孟加拉本地电"
+}

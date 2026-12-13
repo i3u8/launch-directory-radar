@@ -1,26 +1,26 @@
-# 每日目录雷达 2026-12-12
+# 每日目录雷达 2026-12-13
 
-- 监控目录 197 / 筛查目录 478；今日成功 176，失败 21；连续失败预警：canadawebdir-com, canadiandirectory-org, sitelike-org, hyzenpro-com, listedstartups-com, madewithstack-com, promoteindex-com, foundr-ai, verzeichnis4you-de, aiagentautomation-site, aiimagetools-io, apprater-net, discoverly-tech, dowseai-com, humanornot-co, listai-cc, nextweekai-com, phototoolfinder-com, trillionagent-com, webinhalt-de
-- 今日新增条目 **1300**（去重后 1254）；7 天基线 8727，30 天基线 34351
-- 语料 63312 个产品；出现率超过阈值的泛词与 `generic_terms.txt` 中的大词已被抑制。AI 相关占比：今日 0.25，30天 0.24
+- 监控目录 197 / 筛查目录 478；今日成功 169，失败 28；连续失败预警：canadawebdir-com, canadiandirectory-org, sitelike-org, hyzenpro-com, madewithstack-com, promoteindex-com, foundr-ai, verzeichnis4you-de, aiagentautomation-site, aiimagetools-io, apprater-net, discoverly-tech, dowseai-com, humanornot-co, listai-cc, nextweekai-com, phototoolfinder-com, trillionagent-com, webinhalt-de
+- 今日新增条目 **1386**（去重后 1272）；7 天基线 8688，30 天基线 34215
+- 语料 64302 个产品；出现率超过阈值的泛词与 `generic_terms.txt` 中的大词已被抑制。AI 相关占比：今日 0.25，30天 0.24
 
 ## 微赛道归纳（LLM）
 
-- LLC/企业注册目录：llc list、inc list、group llc、llc list local、list dance studio —— 提供按地区或行业分类的公司注册信息查询与索引服务
-- 情感宠物文档服务：supportive pet、clinician reviewed esa —— 帮助宠物主人获取由临床医生审核的情感支持动物（ESA/PSD）认证文档
-- AI音频分离与练习工具：vocal drum bass —— 利用AI将音乐拆分为人声、鼓、贝斯等独立音轨，供乐手练习使用
-- 自动化SEO外链工具：climbdr automated backlink、automated backlink —— 按域名权重自动批量提交目录外链，提升搜索排名
-- AI记忆与智能体平台：agento give —— 为多个AI助手（ChatGPT、Claude等）提供统一长期记忆与上下文共享能力
-- AI趣味预测与社交小工具：soulmate sketch ai、different friend、bot join、avery compatible、selected area、3d cutaway、fable cost、quickly become overwhelming、become overwhelming、coastal city —— 涵盖AI灵魂伴侣画像、朋友互动日历、无侵入会议转录
+- AI Agent 记忆与 MCP 基础设施：graph retrieval mcp、connect agent memory、novacortex self hosted、mcp apis sdks —— 为 AI Agent 提供自托管、隐私优先的长期记忆存储，并通过 MCP 协议接入外部工具与 API
+- 签证旅行文件生成：flight itinerary、itinerary hotel voucher —— 自动生成签证申请所需的航班行程单和酒店预订凭证 PDF
+- 跨境支付与电商工具：prepaid virtual visa、unionpay card funded、cross border seller —— 发行预付虚拟卡（Visa/Mastercard/银联）并服务跨境电商卖家的定价与运营
+- 迪拜别墅翻新装修：barsha yfb fitout、expert villa renovation —— 面向迪拜 Al Barsha、Palm Jumeirah 等区域的别墅翻新与室内装修服务
+- 浏览器趣味工具：browser soundboard、four line —— 浏览器端即用的小工具，包括梗图音效板和手写体字体生成
+- 南亚本地生活与印度房产：halcyon pain management、pain management centre、college mor chapai、mohipur college mor、apartment villa plot、marine cleaning inspection、iptv canada try、gmbw watten austria —— 覆盖疼痛管理中心、孟加拉本地电
 
 ## 信号 Signals
 
-- 小词「llc list」今日 14 个产品/3 个目录：Denver South Business Index LLC、Brindisinews LLC
-- 小词「inc list」今日 6 个产品/3 个目录：Buy Sell Cows Inc、All Star Roundup Inc
-- 小词「supportive pet」今日 4 个产品/6 个目录：The Supportive Pet、The Supportive Pet - ESA and PSD Documentation
-- 同日小簇「inc list」6 个相似产品：All Star Roundup Inc、Bakes Place Inc、Browning Center Inc
-- 同日小簇「supportive pet」4 个相似产品：ESA & PSD Letters from Licensed Clinicians | The Supportive 、The Supportive Pet、The Supportive Pet A licensed clinician reviews every case 💬
-- 跨目录同时出现：agenttaste.dev（6 个目录）
+- 小词「halcyon pain management」今日 3 个产品/5 个目录：Halcyon Pain Management Centre、Halcyon Pain Management Centre - Hyderabad
+- 小词「browser soundboard」今日 4 个产品/2 个目录：SoundButtons.com - Browser Soundboard for Meme Sounds and Re、SoundButtons.com - Browser Soundboard
+- 小词「flight itinerary」今日 4 个产品/3 个目录：Flight Itinerary & Hotel Voucher for Visa | VISAPROP.COM — s、VISAPROP.COM – Visa Travel Itinerary & Hotel Voucher PDFs
+- 同日小簇「halcyon pain management」3 个相似产品：Halcyon Pain Management Centre、Halcyon Pain Management Centre Care for joint, back, nerve a、Halcyon Pain Management Centre - Hyderabad
+- 同日小簇「browser soundboard」4 个相似产品：SoundboardUp、SoundButtons.com - Browser Soundboard、SoundButtons.com - Browser Soundboard for Meme Sounds
+- 跨目录同时出现：aihealthexport.com（5 个目录）
 - 跨目录同时出现：payhip.com（5 个目录）
 
 ## 聚焦小词 Top 15
@@ -29,75 +29,75 @@
 
 | # | 词 | 今日 | 目录数 | vs30d | 示例产品 |
 |---|---|---|---|---|---|
-| 1 | **llc list** | 14 | 3 | 🆕 | [Denver South Business Index LLC](https://aweblist.org/listing/denver-south-business-index-llc-984265)；[Brindisinews LLC](https://huludirectory.com/listing/brindisinews-llc-2266874)；[Grove Land Museum LLC](https://exampledir.com/listing/grove-land-museum-llc-318295) |
-| 2 | **inc list** | 6 | 3 | 🆕 | [Buy Sell Cows Inc](https://exampledir.com/listing/buy-sell-cows-inc-318325)；[All Star Roundup Inc](https://exampledir.com/listing/all-star-roundup-inc-318308)；[Browning Center Inc](https://aweblist.org/listing/browning-center-inc-984222) |
-| 3 | **supportive pet** | 4 | 6 | 🆕 | [The Supportive Pet](https://whatareyoubuilding.ai/product/the-supportive-pet)；[The Supportive Pet - ESA and PSD Documentation](https://exampledir.com/listing/the-supportive-pet--esa-and-psd-documentation-318305)；[ESA & PSD Letters from Licensed Clinicians | The Supportive ](https://nothumansearch.ai/site/thesupportivepet.com) |
-| 4 | **vocal drum bass** | 4 | 4 | 43.8x | [TuneStems: AI stem splitter for clean practice tracks](https://awesomeindie.com/product/tune-stems)；[Stem Splitter](https://10015.io/tools/stem-splitter)；[Opusivo](https://azn8.com/listing/opusivo) |
-| 5 | **climbdr automated backlink** | 2 | 2 | 🆕 | [ClimbDR — Automated Backlink Directory Distribution by DR Au](https://nothumansearch.ai/site/climbdr.com)；[ClimbDR Automated Backlink Directory Distribution by DR Auth](https://thehackstack.com/s/climbdr) |
-| 6 | **quickly become overwhelming** | 2 | 2 | 🆕 | [InPlay](https://whatareyoubuilding.ai/product/inplay)；[How to Stay Ahead of University Deadlines in Australia Witho](https://domyassignments.com.au/) |
-| 7 | **soulmate sketch ai** | 2 | 2 | 🆕 | [Soulmate Sketch AI](https://soulmatesketchai.com/)；[Soulmate Sketch AI Free AI pencil sketch of your soulmate in](https://thehackstack.com/s/soulmatesketchai) |
-| 8 | **group llc** | 3 | 2 | 🆕 | [Ec Web Group LLC](https://exampledir.com/listing/ec-web-group-llc-318306)；[Activ Gallery Group LLC](https://huludirectory.com/listing/activ-gallery-group-llc-2266840)；[A Wedding Group LLC](https://huludirectory.com/listing/a-wedding-group-llc-2266865) |
-| 9 | **agento give** | 2 | 2 | 🆕 | [AgentOS](https://gateofai.com/community-tools/agentos)；[AgentOS: Give ChatGPT, Claude and Cursor the same memory of ](https://saasolution.io/tool/agentos) |
-| 10 | **selected area** | 2 | 2 | 🆕 | [TextRemover.video](https://gateofai.com/community-tools/textremover-video)；[DnD Map Maker](https://postlaunchkit.com/directory/dnd-map-maker) |
-| 11 | **3d cutaway** | 2 | 2 | 🆕 | [Tap Drill Chart](https://10015.io/tools/tap-drill-chart)；[TrueDraft CAD](https://postlaunchkit.com/directory/truedraft-cad) |
-| 12 | **avery compatible** | 2 | 2 | 🆕 | [labelmaker.tools: Print addresses on Avery label sheets so e](https://saasolution.io/tool/labelmaker-tools)；[labelmaker.tools](https://whatareyoubuilding.ai/product/labelmaker-tools) |
-| 13 | **bot join** | 2 | 2 | 🆕 | [GhostMinutes](https://postlaunchkit.com/directory/ghostminutes)；[AI Meeting Transcription, No Bot in Your Call | GhostMinutes](https://nothumansearch.ai/site/ghostminutes.com) |
-| 14 | **coastal city** | 2 | 2 | 🆕 | [Aluminium Rolling Shutter Maintenance: 7 Simple Habits That ](https://exampledir.com/listing/aluminium-rolling-shutter-maintenance-7-simple-habits-that-extend-its-life-318326)；[Aluminium vs Steel Rolling Shutters: Which Performs Better i](https://aweblist.org/listing/aluminium-vs-steel-rolling-shutters-which-performs-better-in-indian-weather-984256) |
-| 15 | **different friend** | 2 | 2 | 🆕 | [adventcalendar.day: Collect a note from a different friend b](https://saasolution.io/tool/adventcalendar-day)；[Friendvent](https://zearches.com/site/entertainment-media/friendvent-com-7f93dc72af) |
+| 1 | **halcyon pain management** | 3 | 5 | 🆕 | [Halcyon Pain Management Centre](https://whatareyoubuilding.ai/product/halcyon-pain-management-centre)；[Halcyon Pain Management Centre - Hyderabad](https://exampledir.com/listing/halcyon-pain-management-centre--hyderabad-318397)；[Halcyon Pain Management Centre Care for joint, back, nerve a](https://thehackstack.com/s/halcyonpainfree) |
+| 2 | **browser soundboard** | 4 | 2 | 🆕 | [SoundButtons.com - Browser Soundboard for Meme Sounds and Re](https://exampledir.com/listing/soundbuttonscom--browser-soundboard-for-meme-sounds-and-reactions-318420)；[SoundButtons.com - Browser Soundboard](https://exampledir.com/listing/soundbuttonscom--browser-soundboard-318413)；[SoundButtons.com - Browser Soundboard for Meme Sounds](https://exampledir.com/listing/soundbuttonscom--browser-soundboard-for-meme-sounds-318422) |
+| 3 | **flight itinerary** | 4 | 3 | 🆕 | [Flight Itinerary & Hotel Voucher for Visa | VISAPROP.COM — s](https://nothumansearch.ai/site/visaprop.com)；[VISAPROP.COM – Visa Travel Itinerary & Hotel Voucher PDFs](https://exampledir.com/listing/visapropcom-–-visa-travel-itinerary-and-hotel-voucher-pdfs-318385)；[VISAPROP.COM Build a visa flight itinerary in A4 format 💬 0 ](https://thehackstack.com/s/visaprop-4) |
+| 4 | **graph retrieval mcp** | 2 | 2 | 🆕 | [NovaCortex — Self-Hosted AI Agent Memory](https://exampledir.com/listing/novacortex-—-self-hosted-ai-agent-memory-318423)；[NovaCortex](https://postlaunchkit.com/directory/novacortex) |
+| 5 | **marine cleaning inspection** | 2 | 2 | 🆕 | [Cleanship Marine Services](https://exampledir.com/listing/cleanship-marine-services-318377)；[Cleanship Marine Vessel Cleaning & Repair](https://exampledir.com/listing/cleanship-marine-vessel-cleaning-and-repair-318378) |
+| 6 | **apartment villa plot** | 2 | 3 | 🆕 | [PropNewz](https://whatareyoubuilding.ai/product/propnewz)；[PropNewz Explore apartments, villas, plots and townships 💬 0](https://thehackstack.com/s/propnewz) |
+| 7 | **barsha yfb fitout** | 2 | 2 | 🆕 | [Villa Renovation Al Barsha](https://huludirectory.com/listing/villa-renovation-al-barsha-2266945)；[Villa Renovation Palm Jumeirah](https://aweblist.org/listing/villa-renovation-palm-jumeirah-984330) |
+| 8 | **college mor chapai** | 2 | 2 | 🆕 | [LM Electronics Chapai Nawabganj - TV AC Fridge Warranty COD](https://directory6.org/listing/lm-electronics-chapai-nawabganj--tv-ac-fridge-warranty-cod-731432)；[LM Electronics - Electronics and Home Appliances in Chapai N](https://aweblist.org/listing/lm-electronics--electronics-and-home-appliances-in-chapai-nawabganj-984314) |
+| 9 | **connect agent memory** | 2 | 2 | 🆕 | [NovaCortex](https://novacortex.dev/)；[NovaCortex Connect agent memory through MCP 💬 0 Comments](https://thehackstack.com/s/novacortex) |
+| 10 | **cross border seller** | 2 | 2 | 🆕 | [KuaKuaKua Ozon Pricing Calculator](https://a2place.com/listing/kuakuakua-ozon-pricing-calculator-719871)；[KuaKuaKua (夸夸跨境)](https://azn8.com/listing/kuakuakua) |
+| 11 | **gmbh watten austria** | 2 | 2 | 🆕 | [VAILUP](https://aweblist.org/listing/vailup-984361)；[4you2us](https://aweblist.org/listing/4you2us-984362) |
+| 12 | **iptv canada try** | 2 | 2 | 🆕 | [Omni IPTV](https://zearches.com/site/entertainment-media/omniptv-ca-df4cf4c9d5)；[Omni IPTV IPTV Canada: try it free, cancel anytime. 💬 0 Comm](https://thehackstack.com/s/omniptv) |
+| 13 | **novacortex self hosted** | 2 | 2 | 🆕 | [NovaCortex — Self-hosted, privacy-first memory for AI agents](https://nothumansearch.ai/site/novacortex.dev)；[NovaCortex — Self-Hosted AI Agent Memory](https://exampledir.com/listing/novacortex-—-self-hosted-ai-agent-memory-318423) |
+| 14 | **prepaid virtual visa** | 2 | 3 | 🆕 | [Qwikvcc](https://whatareyoubuilding.ai/product/qwikvcc)；[Qwikvcc Prepaid virtual Visa, Mastercard & UnionPay cards fu](https://thehackstack.com/s/qwikvcc) |
+| 15 | **four line** | 2 | 2 | 🆕 | [CursiveFontLab: Turn your own word list into a cursive traci](https://saasolution.io/tool/cursivefontlab)；[Coloroon](https://postlaunchkit.com/directory/coloroon) |
 
 ## 新出现的词 New terms（30 天基线中从未出现）
 
-- **clinician reviewed esa** × 2（2 个目录）：[The Supportive Pet](https://whatareyoubuilding.ai/product/the-supportive-pet)；[The Supportive Pet - ESA and PSD Documentation](https://exampledir.com/listing/the-supportive-pet--esa-and-psd-documentation-318305)
-- **list dance studio** × 2（2 个目录）：[Ccnfcbelfort LLC](https://exampledir.com/listing/ccnfcbelfort-llc-318286)；[Charm City Swing LLC](https://aweblist.org/listing/charm-city-swing-llc-984255)
-- **llc list local** × 2（3 个目录）：[Denver South Business Index LLC](https://aweblist.org/listing/denver-south-business-index-llc-984265)；[Brindisinews LLC](https://huludirectory.com/listing/brindisinews-llc-2266874)
-- **automated backlink** × 3（3 个目录）：[ClimbDR — Automated Backlink Directory Distribution by DR Au](https://nothumansearch.ai/site/climbdr.com)；[ClimbDR](https://azn8.com/listing/climbdr)；[ClimbDR Automated Backlink Directory Distribution by DR Auth](https://thehackstack.com/s/climbdr)
-- **become overwhelming** × 2（2 个目录）：[InPlay](https://whatareyoubuilding.ai/product/inplay)；[How to Stay Ahead of University Deadlines in Australia Witho](https://domyassignments.com.au/)
-- **fable cost** × 2（2 个目录）：[GPT-6.3 Astra](https://simonwillison.net/2026/Dec/11/gpt-63-astra)；[GPT-6.3 Astra is cheaper, faster, and hears the world direct](https://openai.com/index/introducing-gpt-6-3-astra)
-- **individual player** × 2（2 个目录）：[HomeCourt](https://homecourt.ai/)；[Instant Payid Pokies Methods Revealed](https://directory6.org/listing/instant-payid-pokies-methods-revealed-731210)
-- **psd letter** × 2（2 个目录）：[ESA & PSD Letters from Licensed Clinicians | The Supportive ](https://nothumansearch.ai/site/thesupportivepet.com)；[The Supportive Pet](https://azn8.com/listing/the-supportive-pet)
-- **quickbook desktop** × 2（2 个目录）：[Zeno for QuickBooks Desktop](https://whatareyoubuilding.ai/product/zeno-for-quickbooks-desktop)；[Zeno for QuickBooks Desktop Use Claude or ChatGPT to code Qu](https://thehackstack.com/s/zenofirm)
-- **rent shouldn't** × 2（3 个目录）：[Candid](https://azn8.com/listing/candid)；[Candid Rent shouldn't be a secret. 💬 0 Comments](https://thehackstack.com/s/candidrent)
+- **pain management centre** × 3（5 个目录）：[Halcyon Pain Management Centre](https://whatareyoubuilding.ai/product/halcyon-pain-management-centre)；[Halcyon Pain Management Centre - Hyderabad](https://exampledir.com/listing/halcyon-pain-management-centre--hyderabad-318397)；[Halcyon Pain Management Centre Care for joint, back, nerve a](https://thehackstack.com/s/halcyonpainfree)
+- **mcp apis sdks** × 2（2 个目录）：[NovaCortex — Self-Hosted AI Agent Memory](https://exampledir.com/listing/novacortex-—-self-hosted-ai-agent-memory-318423)；[NovaCortex](https://postlaunchkit.com/directory/novacortex)
+- **expert villa renovation** × 2（2 个目录）：[Villa Renovation Al Barsha](https://huludirectory.com/listing/villa-renovation-al-barsha-2266945)；[Villa Renovation Palm Jumeirah](https://aweblist.org/listing/villa-renovation-palm-jumeirah-984330)
+- **itinerary hotel voucher** × 2（2 个目录）：[Flight Itinerary & Hotel Voucher for Visa | VISAPROP.COM — s](https://nothumansearch.ai/site/visaprop.com)；[VISAPROP.COM – Visa Travel Itinerary & Hotel Voucher PDFs](https://exampledir.com/listing/visapropcom-–-visa-travel-itinerary-and-hotel-voucher-pdfs-318385)
+- **mohipur college mor** × 2（2 个目录）：[LM Electronics Chapai Nawabganj - TV AC Fridge Warranty COD](https://directory6.org/listing/lm-electronics-chapai-nawabganj--tv-ac-fridge-warranty-cod-731432)；[LM Electronics - Electronics and Home Appliances in Chapai N](https://aweblist.org/listing/lm-electronics--electronics-and-home-appliances-in-chapai-nawabganj-984314)
+- **unionpay card funded** × 2（3 个目录）：[Qwikvcc](https://whatareyoubuilding.ai/product/qwikvcc)；[Qwikvcc Prepaid virtual Visa, Mastercard & UnionPay cards fu](https://thehackstack.com/s/qwikvcc)
+- **vailble gmbh watten** × 2（2 个目录）：[VAILUP](https://aweblist.org/listing/vailup-984361)；[4you2us](https://aweblist.org/listing/4you2us-984362)
+- **cleaning inspection** × 2（2 个目录）：[Cleanship Marine Services](https://exampledir.com/listing/cleanship-marine-services-318377)；[Cleanship Marine Vessel Cleaning & Repair](https://exampledir.com/listing/cleanship-marine-vessel-cleaning-and-repair-318378)
+- **generated artwork** × 2（2 个目录）：[DnD Map Maker](https://gateofai.com/community-tools/dnd-map-maker)；[GenArtHaven Shop](https://exampledir.com/listing/genarthaven-shop-318401)
+- **personal digital** × 2（3 个目录）：[4you2us](https://aweblist.org/listing/4you2us-984362)；[LetterForYou](https://letterforyou.app/)
 
 ## 同日小簇（3-10 个相似产品）
 
-- **inc list** × 6（3 个目录）：[All Star Roundup Inc](https://exampledir.com/listing/all-star-roundup-inc-318308)；[Bakes Place Inc](https://huludirectory.com/listing/bakes-place-inc-2266842)；[Browning Center Inc](https://aweblist.org/listing/browning-center-inc-984222)；[Buy Sell Cows Inc](https://exampledir.com/listing/buy-sell-cows-inc-318325)
-- **supportive pet** × 4（6 个目录）：[ESA & PSD Letters from Licensed Clinicians | The Supportive ](https://nothumansearch.ai/site/thesupportivepet.com)；[The Supportive Pet](https://azn8.com/listing/the-supportive-pet)；[The Supportive Pet A licensed clinician reviews every case 💬](https://thehackstack.com/s/thesupportivepet)；[The Supportive Pet - ESA and PSD Documentation](https://exampledir.com/listing/the-supportive-pet--esa-and-psd-documentation-318305)
-- **vocal drum bass** × 4（4 个目录）：[Chorumi AI stem splitter: vocals, drums, bass and other in s](https://thehackstack.com/s/chorumi)；[Opusivo](https://azn8.com/listing/opusivo)；[Stem Splitter](https://10015.io/tools/stem-splitter)；[TuneStems: AI stem splitter for clean practice tracks](https://awesomeindie.com/product/tune-stems)
-- **automated backlink** × 3（3 个目录）：[ClimbDR](https://azn8.com/listing/climbdr)；[ClimbDR Automated Backlink Directory Distribution by DR Auth](https://thehackstack.com/s/climbdr)；[ClimbDR — Automated Backlink Directory Distribution by DR Au](https://nothumansearch.ai/site/climbdr.com)
-- **group llc** × 3（2 个目录）：[A Wedding Group LLC](https://huludirectory.com/listing/a-wedding-group-llc-2266865)；[Activ Gallery Group LLC](https://huludirectory.com/listing/activ-gallery-group-llc-2266840)；[Ec Web Group LLC](https://exampledir.com/listing/ec-web-group-llc-318306)
-- **deep dive** × 3（3 个目录）：[Aleksei Aleinikov](https://zearches.com/site/tech-gadgets/alekseialeinikov-com-ff3b10c0a4)；[Krillion Lab Free daily trivia games: Deep Dive and Crowd Cl](https://thehackstack.com/s/krillionlab)；[The Truth About Online Casino Payid Pokies](https://directory6.org/listing/the-truth-about-online-casino-payid-pokies-731193)
-- **quickly become** × 3（3 个目录）：[How to Stay Ahead of University Deadlines in Australia Witho](https://domyassignments.com.au/)；[InPlay](https://whatareyoubuilding.ai/product/inplay)；[Need Extra Out Of Your Life? No Verification Payid Pokies Au](https://directory6.org/listing/need-extra-out-of-your-life-no-verification-payid-pokies-australia--no-verification-payid-pokies-australia--no-verification-payid-pokies-australia-731213)
-- **mp3 wav** × 6（3 个目录）：[8D Audio Converter](https://10015.io/tools/8d-audio-converter)；[Bass Booster](https://postlaunchkit.com/directory/bass-booster)；[Bass Booster Online](https://10015.io/tools/bass-booster-online)；[Nightcore Maker](https://10015.io/tools/nightcore-maker)
+- **halcyon pain management** × 3（5 个目录）：[Halcyon Pain Management Centre](https://halcyonpainfree.com/)；[Halcyon Pain Management Centre Care for joint, back, nerve a](https://thehackstack.com/s/halcyonpainfree)；[Halcyon Pain Management Centre - Hyderabad](https://exampledir.com/listing/halcyon-pain-management-centre--hyderabad-318397)
+- **browser soundboard** × 4（2 个目录）：[SoundboardUp](https://soundboardup.com/)；[SoundButtons.com - Browser Soundboard](https://exampledir.com/listing/soundbuttonscom--browser-soundboard-318413)；[SoundButtons.com - Browser Soundboard for Meme Sounds](https://exampledir.com/listing/soundbuttonscom--browser-soundboard-for-meme-sounds-318422)；[SoundButtons.com - Browser Soundboard for Meme Sounds and Re](https://exampledir.com/listing/soundbuttonscom--browser-soundboard-for-meme-sounds-and-reactions-318420)
+- **flight itinerary** × 4（3 个目录）：[Flight Itinerary & Hotel Voucher for Visa | VISAPROP.COM — s](https://nothumansearch.ai/site/visaprop.com)；[VISAPROP.COM Build a visa flight itinerary in A4 format 💬 0 ](https://thehackstack.com/s/visaprop-4)；[VISAPROP.COM Create A4 flight itineraries and hotel vouchers](https://thehackstack.com/s/visaprop-3)；[VISAPROP.COM – Visa Travel Itinerary & Hotel Voucher PDFs](https://exampledir.com/listing/visapropcom-–-visa-travel-itinerary-and-hotel-voucher-pdfs-318385)
+- **audio clip** × 4（2 个目录）：[SoundButtons.com](https://soundbuttons.com/)；[SoundButtons.com - Browser Soundboard for Meme Sounds and Re](https://exampledir.com/listing/soundbuttonscom--browser-soundboard-for-meme-sounds-and-reactions-318420)；[SoundButtons.com - Meme Soundboard](https://exampledir.com/listing/soundbuttonscom--meme-soundboard-318421)；[SoundButtons.com - Sound Buttons and Meme Sounds](https://exampledir.com/listing/soundbuttonscom--sound-buttons-and-meme-sounds-318419)
+- **agent memory** × 4（4 个目录）：[NovaCortex](https://novacortex.dev/)；[NovaCortex Connect agent memory through MCP 💬 0 Comments](https://thehackstack.com/s/novacortex)；[NovaCortex — Give AI agents persistent, queryable memory](https://exampledir.com/listing/novacortex-—-give-ai-agents-persistent-queryable-memory-318395)；[NovaCortex — Self-Hosted AI Agent Memory](https://exampledir.com/listing/novacortex-—-self-hosted-ai-agent-memory-318423)
+- **local mp4** × 3（3 个目录）：[Free Browser AI Image Generator with Local MP4 Trimmer, No S](https://exampledir.com/listing/free-browser-ai-image-generator-with-local-mp4-trimmer-no-signup-318376)；[FreeAIGenerator.ai - Free AI Image Generator, No Signup, In ](https://a2place.com/listing/freeaigeneratorai--free-ai-image-generator-no-signup-in-browser-719874)；[TranscriptBay](https://postlaunchkit.com/directory/transcriptbay)
+- **sound button** × 3（4 个目录）：[SoundButtons.com](https://soundbuttons.com/)；[SoundButtons.com A browser-based library of sound buttons 💬 ](https://thehackstack.com/s/soundbuttons)；[SoundButtons.com - Sound Buttons and Meme Sounds](https://exampledir.com/listing/soundbuttonscom--sound-buttons-and-meme-sounds-318419)
+- **target profit** × 3（3 个目录）：[Free Cookie Box Pricing Calculator | BatchPetal — score 45/1](https://nothumansearch.ai/site/batchpetal.deed.page)；[KuaKuaKua Ozon Calculator](https://zearches.com/site/resources-directories/kuakuakua-com-df4139a72a)；[KuaKuaKua Ozon Pricing Calculator](https://a2place.com/listing/kuakuakua-ozon-pricing-calculator-719871)
 
 ## 各目录今日新增与热门分类
 
 | 目录 | 新增 | 热门分类 |
 |---|---|---|
-| canopystack.dev | 106 | Other(48)、SaaS(36)、Dev tool(17) |
-| navs.site | 76 | website(76) |
-| shipboard.live | 52 | s(52) |
-| thehackstack.com | 51 |  |
+| canopystack.dev | 103 | Other(63)、SaaS(29)、Dev tool(6) |
+| listedstartups.com | 100 | Free Online Tools, Utilities(4)、AI, Developer Tools(3)、AI(3) |
+| navs.site | 88 | website(86) |
+| aitoolseekers.com | 82 | tools(82) |
+| launchsignal.ai | 82 | l(78) |
+| shipboard.live | 72 | s(69) |
+| webapps.directory | 51 | directory(51) |
 | aweblist.org | 50 |  |
 | directory6.org | 50 |  |
 | exampledir.com | 50 |  |
 | huludirectory.com | 50 |  |
-| nothumansearch.ai | 50 | developer(16)、ai-tools(12)、other(9) |
-| planet-ai.net | 50 | News(31)、Tutorial(10)、Research(4) |
-| postlaunchkit.com | 50 | design-media(11)、ai-agents(6)、education(6) |
-| saasolution.io | 50 | Education & Personal(18)、Design, Photo & Video(8)、Finance & Accounting(5) |
+| postlaunchkit.com | 50 | design-media(17)、education(6)、games(3) |
 
 ## 跨目录重复 Cross-listing（历史累计，同一产品域名出现在 ≥2 个目录）
 
-- agenttaste.dev（AgentTaste）：canopystack.dev, hyzenpro.com, launch.ignlab.net, madewithstack.com, startup88.com, worthtotry.com
+- aihealthexport.com（AI Health Export）：canopystack.dev, launch.ignlab.net, listedstartups.com, webgora.com, zearches.com
 - payhip.com（）：canopystack.dev, hyzenpro.com, launch.ignlab.net, listedstartups.com, zearches.com
-- gatsbyai.app（GatsbyAI）：launch.ignlab.net, listedstartups.com, worthtotry.com
+- aieffectsvideo.com（AI Effects Video）：canopystack.dev, launch.ignlab.net, listedstartups.com, worthtotry.com
+- claude.ai（）：aitoolly.com, canopystack.dev, hyzenpro.com, zoipi.com
+- genjutsulite.com（GenjutsuLite）：canopystack.dev, launch.ignlab.net, listedstartups.com, worthtotry.com
+- quicksinq.com（QuickSinq）：canopystack.dev, listedstartups.com, webgora.com, zearches.com
+- takedictation.com（Take Dictation）：canopystack.dev, listedstartups.com, webgora.com, zearches.com
 - langchain.com（Context Engineering for AI Agents Starts with Retrieval）：nocodelib.com, planet-ai.net, zoipi.com
-- techcrunch.com（DeepSeek raises $15B right after Washington tells agencies to drop it）：bestaitools.com, listedstartups.com, planet-ai.net
-- avionward.com（Avionward）：canopystack.dev, zearches.com
-- bitpont.com（Bitpont Public API）：canopystack.dev, listedstartups.com
-- createos.sh（CreateOS Sandbox OSS）：aitoolly.com, canopystack.dev
-- lovevoice.ai（Lovevoice）：canopystack.dev, worthtotry.com
-- mailingjornalistico.com.br（Mailing Jornalístico）：canopystack.dev, launch.ignlab.net
+- phototosticker.org（Photo to Sticker）：canopystack.dev, listedstartups.com, webgora.com
+- puraroute.com（PuraRoute AI Agent）：canopystack.dev, launch.ignlab.net, listedstartups.com
 
 ## 我们的站点已被目录公开展示
 
@@ -114,26 +114,33 @@
 
 ## 今日失败的来源
 
-- canadawebdir-com: RuntimeError: http 403（连续 48 天）
-- canadiandirectory-org: RuntimeError: http 403（连续 48 天）
-- sitelike-org: RuntimeError: http 403（连续 48 天）
-- hyzenpro-com: JSONDecodeError: Unterminated string starting at: line 1 column 6029716 (char 6029715)（连续 34 天）
-- listedstartups-com: RetryError: HTTPSConnectionPool(host='listedstartups.com', port=443): Max retries exceeded with url: /api/listings (Caused by ResponseError('too many 500 error responses'))（连续 5 天）
-- madewithstack-com: RetryError: HTTPSConnectionPool(host='www.madewithstack.com', port=443): Max retries exceeded with url: /api/products (Caused by ResponseError('too many 503 error responses'))（连续 4 天）
-- promoteindex-com: RetryError: HTTPSConnectionPool(host='promoteindex.com', port=443): Max retries exceeded with url: /api/v1/trending (Caused by ResponseError('too many 429 error responses'))（连续 41 天）
-- agentsearchengine-app: RuntimeError: http 403（连续 1 天）
-- foundr-ai: RuntimeError: http 403（连续 48 天）
-- verzeichnis4you-de: ConnectionError: HTTPSConnectionPool(host='verzeichnis4you.de', port=443): Max retries exceeded with url: /feed (Caused by NameResolutionError("HTTPSConnection(host='verzeichnis4you.de', port=443): Fa（连续 14 天）
-- aiagentautomation-site: RuntimeError: sitemap http 403（连续 48 天）
-- aiimagetools-io: ConnectionError: HTTPSConnectionPool(host='aiimagetools.io', port=443): Max retries exceeded with url: /sitemap.xml (Caused by ReadTimeoutError("HTTPSConnectionPool(host='aiimagetools.io', port=443): （连续 9 天）
-- apprater-net: RuntimeError: sitemap http 403（连续 48 天）
-- discoverly-tech: RuntimeError: sitemap http 403（连续 38 天）
-- dowseai-com: RuntimeError: 0 entries parsed（连续 28 天）
-- humanornot-co: RuntimeError: sitemap http 404（连续 6 天）
-- listai-cc: ConnectTimeout: HTTPSConnectionPool(host='listai.cc', port=443): Max retries exceeded with url: /sitemap.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='listai.cc', port=443) at 0x7facc05f97（连续 45 天）
-- nextweekai-com: RuntimeError: sitemap http 403（连续 48 天）
-- phototoolfinder-com: RuntimeError: sitemap http 403（连续 48 天）
-- trillionagent-com: RuntimeError: sitemap http 403（连续 48 天）
-- webinhalt-de: RuntimeError: 0 entries parsed（连续 33 天）
+- canadawebdir-com: RuntimeError: http 403（连续 49 天）
+- canadiandirectory-org: RuntimeError: http 403（连续 49 天）
+- sitelike-org: RuntimeError: http 403（连续 49 天）
+- hyzenpro-com: JSONDecodeError: Expecting ',' delimiter: line 1 column 6059018 (char 6059017)（连续 35 天）
+- madewithstack-com: RetryError: HTTPSConnectionPool(host='www.madewithstack.com', port=443): Max retries exceeded with url: /api/products (Caused by ResponseError('too many 503 error responses'))（连续 5 天）
+- promoteindex-com: RetryError: HTTPSConnectionPool(host='promoteindex.com', port=443): Max retries exceeded with url: /api/v1/trending (Caused by ResponseError('too many 429 error responses'))（连续 42 天）
+- agentsearchengine-app: RuntimeError: http 403（连续 2 天）
+- dealmyapp-com: RetryError: HTTPSConnectionPool(host='dealmyapp.com', port=443): Max retries exceeded with url: /feed.xml (Caused by ResponseError('too many 429 error responses'))（连续 1 天）
+- foundr-ai: RuntimeError: http 403（连续 49 天）
+- startups-snapmunk-com: RuntimeError: http 403（连续 1 天）
+- verzeichnis4you-de: ConnectionError: HTTPSConnectionPool(host='verzeichnis4you.de', port=443): Max retries exceeded with url: /feed (Caused by NameResolutionError("HTTPSConnection(host='verzeichnis4you.de', port=443): Fa（连续 15 天）
+- aiagentautomation-site: RuntimeError: sitemap http 403（连续 49 天）
+- aier-im: ConnectionError: HTTPSConnectionPool(host='aier.im', port=443): Max retries exceeded with url: /sitemap.xml (Caused by NameResolutionError("HTTPSConnection(host='aier.im', port=443): Failed to resolve（连续 1 天）
+- aiimagetools-io: ConnectionError: HTTPSConnectionPool(host='aiimagetools.io', port=443): Max retries exceeded with url: /sitemap.xml (Caused by ReadTimeoutError("HTTPSConnectionPool(host='aiimagetools.io', port=443): （连续 10 天）
+- apprater-net: RuntimeError: sitemap http 403（连续 49 天）
+- corpus-blog: RuntimeError: 0 entries parsed（连续 1 天）
+- discoverly-tech: RuntimeError: sitemap http 403（连续 39 天）
+- dowseai-com: RuntimeError: 0 entries parsed（连续 29 天）
+- humanornot-co: RuntimeError: sitemap http 404（连续 7 天）
+- listai-cc: ConnectTimeout: HTTPSConnectionPool(host='listai.cc', port=443): Max retries exceeded with url: /sitemap.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='listai.cc', port=443) at 0x7f0033896b（连续 46 天）
+- nextweekai-com: RuntimeError: sitemap http 403（连续 49 天）
+- openfuture-ai: RuntimeError: sitemap http 403（连续 1 天）
+- phototoolfinder-com: RuntimeError: sitemap http 403（连续 49 天）
+- saasworthy-com: RuntimeError: sitemap http 403（连续 1 天）
+- softwareworld-co: RuntimeError: sitemap http 403（连续 1 天）
+- tools-landin-page: RetryError: HTTPSConnectionPool(host='tools.landin.page', port=443): Max retries exceeded with url: /sitemap.xml (Caused by ResponseError('too many 429 error responses'))（连续 1 天）
+- trillionagent-com: RuntimeError: sitemap http 403（连续 49 天）
+- webinhalt-de: RuntimeError: 0 entries parsed（连续 34 天）
 
 仓库 Repo: https://github.com/i3u8/launch-directory-radar
