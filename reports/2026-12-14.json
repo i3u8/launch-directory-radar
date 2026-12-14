@@ -1,0 +1,661 @@
+{
+ "date": "2026-12-14",
+ "sources_total": 478,
+ "sources_enabled": 197,
+ "sources_ok": 146,
+ "sources_failed": 51,
+ "failed_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "aimojo-io",
+  "aitoolshunt-com",
+  "gateofai-com",
+  "hyzenpro-com",
+  "listedstartups-com",
+  "madewithstack-com",
+  "promoteindex-com",
+  "a2place-com",
+  "agentsearchengine-app",
+  "aitoolsup-com",
+  "bestaitools-com",
+  "dealmyapp-com",
+  "directory6-org",
+  "directoryfire-com",
+  "elf08-com",
+  "foundr-ai",
+  "peplio-com"
+ ],
+ "flagged_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "hyzenpro-com",
+  "madewithstack-com",
+  "promoteindex-com",
+  "agentsearchengine-app",
+  "foundr-ai",
+  "verzeichnis4you-de",
+  "aiagentautomation-site",
+  "apprater-net",
+  "discoverly-tech",
+  "dowseai-com",
+  "humanornot-co",
+  "listai-cc",
+  "nextweekai-com",
+  "phototoolfinder-com",
+  "trillionagent-com",
+  "webinhalt-de"
+ ],
+ "new_today": 1336,
+ "new_today_unique": 1285,
+ "ai_share_today": 0.27,
+ "ai_share_30d": 0.24,
+ "niche_terms": [
+  {
+   "term": "ahead digital",
+   "count": 5,
+   "sources": 2,
+   "ratio": 265.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "C Ahead Digital Technology Services",
+     "url": "https://exampledir.com/listing/c-ahead-digital-technology-services-318545"
+    },
+    {
+     "name": "C Ahead Digital — Technology Consulting & IT Services",
+     "url": "https://exampledir.com/listing/c-ahead-digital-—-technology-consulting-and-it-services-318547"
+    },
+    {
+     "name": "C Ahead Digital - Technology Consulting",
+     "url": "https://exampledir.com/listing/c-ahead-digital--technology-consulting-318546"
+    }
+   ]
+  },
+  {
+   "term": "mon type matchup",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Pokémon Type Chart: Weakness Chart & Dual-Type Calculator — ",
+     "url": "https://nothumansearch.ai/site/typechart.net"
+    },
+    {
+     "name": "TypeChart",
+     "url": "https://typechart.net/"
+    }
+   ]
+  },
+  {
+   "term": "amul cheese delivery",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Amul Cheese Delivery in Dubai – Add More Flavour to Your Eve",
+     "url": "https://huludirectory.com/listing/amul-cheese-delivery-in-dubai-–-add-more-flavour-to-your-everyday-meals-2267176"
+    },
+    {
+     "name": "Amul Cheese Delivery Across UAE: A Tasty Source of Protein a",
+     "url": "https://aweblist.org/listing/amul-cheese-delivery-across-uae-a-tasty-source-of-protein-and-calcium-984649"
+    }
+   ]
+  },
+  {
+   "term": "block puzzle torture",
+   "count": 2,
+   "sources": 3,
+   "ratio": 106.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Block Puzzle Play",
+     "url": "https://zearches.com/site/gaming-esports/blockpuzzleplay-com-9eb1fe1099"
+    },
+    {
+     "name": "Block Puzzle Torture",
+     "url": "https://blockpuzzletorture.space/"
+    }
+   ]
+  },
+  {
+   "term": "break even price",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "SpoolBrief",
+     "url": "https://postlaunchkit.com/directory/spoolbrief"
+    },
+    {
+     "name": "Free JPY profit margin calculator for Japanese ecommerce | B",
+     "url": "https://nothumansearch.ai/site/baika-tools.excellentseal5.chatgpt.site"
+    }
+   ]
+  },
+  {
+   "term": "checker local technical",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "UTC Schedule Gap Checker – Local Technical Review Tools",
+     "url": "https://postlaunchkit.com/directory/utc-schedule-gap-checker-local-technical-review-tools"
+    },
+    {
+     "name": "UTC Schedule Gap Checker – Local Technical Review",
+     "url": "https://local-technical-review-tools.pages.dev/free-starter"
+    }
+   ]
+  },
+  {
+   "term": "clinic living plus",
+   "count": 2,
+   "sources": 3,
+   "ratio": 106.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Clinic Living Plus",
+     "url": "https://exampledir.com/listing/clinic-living-plus-318584"
+    },
+    {
+     "name": "Clinic Living Plus Personalised care guided by diagnostics 💬",
+     "url": "https://thehackstack.com/s/cliniclivingplus"
+    }
+   ]
+  },
+  {
+   "term": "compare spreadsheet export",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Compare Spreadsheet Exports by CTP Studios",
+     "url": "https://ctp-studio.com/products/compare-inventory"
+    },
+    {
+     "name": "Compare Spreadsheet Exports",
+     "url": "https://ctp-studio.com/products/compare-inventory"
+    }
+   ]
+  },
+  {
+   "term": "doon defence dreamer",
+   "count": 2,
+   "sources": 3,
+   "ratio": 106.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Doon Defence Dreamers – NDA and SSB Coaching",
+     "url": "https://exampledir.com/listing/doon-defence-dreamers-–-nda-and-ssb-coaching-318565"
+    },
+    {
+     "name": "Doon Defence Dreamers ltd",
+     "url": "https://azn8.com/listing/doon-defence-dreamers-ltd"
+    }
+   ]
+  },
+  {
+   "term": "gopiban logistic reliable",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Gopiban Logistics - Reliable Logistics and Best Logistics Co",
+     "url": "https://aweblist.org/listing/gopiban-logistics--reliable-logistics-and-best-logistics-company-in-delhi-ncr-984638"
+    },
+    {
+     "name": "Gopiban Logistics - Reliable ODC Best Transport Company in G",
+     "url": "https://aweblist.org/listing/gopiban-logistics--reliable-odc-best-transport-company-in-gurugram-984640"
+    }
+   ]
+  },
+  {
+   "term": "kyrgyzstan neet qualified",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Osh state university Admission Guidance for MBBS Aspirants",
+     "url": "https://aweblist.org/listing/osh-state-university-admission-guidance-for-mbbs-aspirants-984607"
+    },
+    {
+     "name": "Osh state university MBBS Guidance for Students and Parents",
+     "url": "https://huludirectory.com/listing/osh-state-university-mbbs-guidance-for-students-and-parents-2267142"
+    }
+   ]
+  },
+  {
+   "term": "live event seating",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Live Event Seating",
+     "url": "https://macmonir.net/wordpress-plugins/wordpress-seating-chart-plugin"
+    },
+    {
+     "name": "Live Event Seating Sell reserved tickets through your WooCom",
+     "url": "https://thehackstack.com/s/macmonir-3"
+    }
+   ]
+  },
+  {
+   "term": "air navigation aviation",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Best DGCA Ground Classes in Delhi for Aviation Students",
+     "url": "https://aweblist.org/listing/best-dgca-ground-classes-in-delhi-for-aviation-students-984623"
+    },
+    {
+     "name": "Top Pilot Training in Delhi for Aspiring Commercial Pilots",
+     "url": "https://aweblist.org/listing/top-pilot-training-in-delhi-for-aspiring-commercial-pilots-984619"
+    }
+   ]
+  },
+  {
+   "term": "qxp india",
+   "count": 3,
+   "sources": 2,
+   "ratio": 159.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "QXP India Bespoke Travel Planning",
+     "url": "https://exampledir.com/listing/qxp-india-bespoke-travel-planning-318586"
+    },
+    {
+     "name": "QXP India Travel Planning",
+     "url": "https://exampledir.com/listing/qxp-india-travel-planning-318588"
+    },
+    {
+     "name": "QXP India",
+     "url": "https://qxpindia.com/"
+    }
+   ]
+  },
+  {
+   "term": "domain storefront",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "MyCatalog",
+     "url": "https://whatareyoubuilding.ai/product/mycatalog"
+    },
+    {
+     "name": "CanalDomains",
+     "url": "https://zearches.com/site/business-company/canaldomains-com-a9e67b93b2"
+    }
+   ]
+  }
+ ],
+ "new_terms": [
+  {
+   "term": "pok mon type",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Pokémon Type Chart: Weakness Chart & Dual-Type Calculator — ",
+     "url": "https://nothumansearch.ai/site/typechart.net"
+    },
+    {
+     "name": "TypeChart",
+     "url": "https://typechart.net/"
+    }
+   ]
+  },
+  {
+   "term": "gap checker local",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "UTC Schedule Gap Checker – Local Technical Review Tools",
+     "url": "https://postlaunchkit.com/directory/utc-schedule-gap-checker-local-technical-review-tools"
+    },
+    {
+     "name": "UTC Schedule Gap Checker – Local Technical Review",
+     "url": "https://local-technical-review-tools.pages.dev/free-starter"
+    }
+   ]
+  },
+  {
+   "term": "personalised care guided",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Clinic Living Plus",
+     "url": "https://cliniclivingplus.com/"
+    },
+    {
+     "name": "Clinic Living Plus Personalised care guided by diagnostics 💬",
+     "url": "https://thehackstack.com/s/cliniclivingplus"
+    }
+   ]
+  },
+  {
+   "term": "aviation meteorology air",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Best DGCA Ground Classes in Delhi for Aviation Students",
+     "url": "https://aweblist.org/listing/best-dgca-ground-classes-in-delhi-for-aviation-students-984623"
+    },
+    {
+     "name": "Top Pilot Training in Delhi for Aspiring Commercial Pilots",
+     "url": "https://aweblist.org/listing/top-pilot-training-in-delhi-for-aspiring-commercial-pilots-984619"
+    }
+   ]
+  },
+  {
+   "term": "hand pose",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "EgoREACH: A Real-World Egocentric Dataset of Actions, Camera",
+     "url": "https://arxiv.org/abs/2612.17667"
+    },
+    {
+     "name": "GestureSynth",
+     "url": "https://gesturesynth.tools/"
+    }
+   ]
+  },
+  {
+   "term": "roundcube signature",
+   "count": 2,
+   "sources": 3,
+   "ratio": 106.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Email Signatures for cPanel",
+     "url": "https://postlaunchkit.com/directory/email-signatures-for-cpanel"
+    },
+    {
+     "name": "Email Signatures for cPanel Update Roundcube signatures from",
+     "url": "https://thehackstack.com/s/cpanelsignatures"
+    }
+   ]
+  },
+  {
+   "term": "scene caption",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "FacelessSeries: Make narrated video episodes where the same ",
+     "url": "https://saasolution.io/tool/facelessseries"
+    },
+    {
+     "name": "Blipix",
+     "url": "https://aitoolsdirectory.com/tool/blipix"
+    }
+   ]
+  },
+  {
+   "term": "timed subtitle",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Transcribe and Create Subtitles on Your Dekstop: MP4toSRT",
+     "url": "https://mp4tosrt.com/"
+    },
+    {
+     "name": "subtique",
+     "url": "https://postlaunchkit.com/directory/subtique"
+    }
+   ]
+  },
+  {
+   "term": "amul cheese",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Amul Cheese Delivery in Dubai – Add More Flavour to Your Eve",
+     "url": "https://huludirectory.com/listing/amul-cheese-delivery-in-dubai-–-add-more-flavour-to-your-everyday-meals-2267176"
+    },
+    {
+     "name": "Amul Cheese Delivery Across UAE: A Tasty Source of Protein a",
+     "url": "https://aweblist.org/listing/amul-cheese-delivery-across-uae-a-tasty-source-of-protein-and-calcium-984649"
+    }
+   ]
+  },
+  {
+   "term": "automation skill",
+   "count": 2,
+   "sources": 2,
+   "ratio": 106.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Microsoft Dynamics 365 CRM Training in Hyderabad",
+     "url": "https://exampledir.com/listing/microsoft-dynamics-365-crm-training-in-hyderabad-318571"
+    },
+    {
+     "name": "AI Workflows Automation Skills for AI agents",
+     "url": "https://auth.pitchwall.co/product/ai-workflows-automation-skills-for-ai-agents"
+    }
+   ]
+  }
+ ],
+ "clusters": [
+  {
+   "term": "ahead digital",
+   "size": 5,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "C Ahead Digital",
+     "url": "https://cahead.com/"
+    },
+    {
+     "name": "C Ahead Digital - Technology Consulting",
+     "url": "https://exampledir.com/listing/c-ahead-digital--technology-consulting-318546"
+    },
+    {
+     "name": "C Ahead Digital Technology Consulting and IT Services",
+     "url": "https://exampledir.com/listing/c-ahead-digital-technology-consulting-and-it-services-318548"
+    },
+    {
+     "name": "C Ahead Digital — Technology Consulting & IT Services",
+     "url": "https://exampledir.com/listing/c-ahead-digital-—-technology-consulting-and-it-services-318547"
+    }
+   ]
+  },
+  {
+   "term": "qxp india",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "QXP India",
+     "url": "https://qxpindia.com/"
+    },
+    {
+     "name": "QXP India – Bespoke Travel Planning",
+     "url": "https://exampledir.com/listing/qxp-india-–-bespoke-travel-planning-318587"
+    },
+    {
+     "name": "QXP India Travel Planning",
+     "url": "https://exampledir.com/listing/qxp-india-travel-planning-318588"
+    }
+   ]
+  },
+  {
+   "term": "osh state university",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Explore Osh state university for MBBS Studies in Kyrgyzstan",
+     "url": "https://exampledir.com/listing/explore-osh-state-university-for-mbbs-studies-in-kyrgyzstan-318578"
+    },
+    {
+     "name": "Osh state university Admission Guidance for MBBS Aspirants",
+     "url": "https://aweblist.org/listing/osh-state-university-admission-guidance-for-mbbs-aspirants-984607"
+    },
+    {
+     "name": "Osh state university MBBS Guidance for Students and Parents",
+     "url": "https://huludirectory.com/listing/osh-state-university-mbbs-guidance-for-students-and-parents-2267142"
+    }
+   ]
+  },
+  {
+   "term": "browser gif",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "GIF CRAFT",
+     "url": "https://postlaunchkit.com/directory/gif-craft"
+    },
+    {
+     "name": "QuickSprite",
+     "url": "https://aweblist.org/listing/quicksprite-984628"
+    },
+    {
+     "name": "QuickSprite - AI Sprite Sheet Generator",
+     "url": "https://aweblist.org/listing/quicksprite--ai-sprite-sheet-generator-984629"
+    }
+   ]
+  },
+  {
+   "term": "ai outfit",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Ai Fashion Model Generator By Ai Outfit Changer",
+     "url": "https://bestwebdesigntools.com/tool/ai-fashion-model-generator-by-ai-outfit-changer"
+    },
+    {
+     "name": "Ai Outfit Changer",
+     "url": "https://launchsignal.ai/l/ai-outfit-changer"
+    },
+    {
+     "name": "Ask My Wardrobe AI outfit generator with your own clothes, o",
+     "url": "https://thehackstack.com/s/askmywardrobe"
+    }
+   ]
+  },
+  {
+   "term": "customer feedback",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "McDVoice.com Survey Guide | Customer Feedback",
+     "url": "https://aweblist.org/listing/mcdvoicecom-survey-guide-customer-feedback-984636"
+    },
+    {
+     "name": "MyNikeVisit-NA.com Survey Guide | Customer Feedback",
+     "url": "https://aweblist.org/listing/mynikevisit-nacom-survey-guide-customer-feedback-984622"
+    },
+    {
+     "name": "Saint Aura: QR Review Collection & AI-Assisted Customer Feed",
+     "url": "https://awesomeindie.com/product/saint-aura"
+    }
+   ]
+  },
+  {
+   "term": "step guide",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "7 Easy Steps to Set Up Automatic Code Reviews With Claude Co",
+     "url": "https://kdnuggets.com/7-easy-steps-to-set-up-automatic-code-reviews-with-claude-code"
+    },
+    {
+     "name": "CryptoDetail: crypto, blockchain, media",
+     "url": "https://awesomeindie.com/product/crypto-detail"
+    },
+    {
+     "name": "The Jensen Huang Scandal Was Years in the Making—and Couldn’",
+     "url": "https://wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump"
+    }
+   ]
+  },
+  {
+   "term": "live event",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Live Event Seating",
+     "url": "https://macmonir.net/wordpress-plugins/wordpress-seating-chart-plugin"
+    },
+    {
+     "name": "Live Event Seating Sell reserved tickets through your WooCom",
+     "url": "https://thehackstack.com/s/macmonir-3"
+    },
+    {
+     "name": "PROMOKNIGHT",
+     "url": "https://zearches.com/site/business-company/promoknight-de-7dff805396"
+    }
+   ]
+  }
+ ],
+ "signals": [
+  "小词「ahead digital」今日 5 个产品/2 个目录：C Ahead Digital Technology Services、C Ahead Digital — Technology Consulting & IT Services",
+  "小词「mon type matchup」今日 2 个产品/2 个目录：Pokémon Type Chart: Weakness Chart & Dual-Type Calculator — 、TypeChart",
+  "小词「amul cheese delivery」今日 2 个产品/2 个目录：Amul Cheese Delivery in Dubai – Add More Flavour to Your Eve、Amul Cheese Delivery Across UAE: A Tasty Source of Protein a",
+  "同日小簇「ahead digital」5 个相似产品：C Ahead Digital、C Ahead Digital - Technology Consulting、C Ahead Digital Technology Consulting and IT Services",
+  "同日小簇「qxp india」3 个相似产品：QXP India、QXP India – Bespoke Travel Planning、QXP India Travel Planning",
+  "我们的站点上线：floatboat.ai @ canopystack.dev",
+  "跨目录同时出现：overdrivelab.com（4 个目录）"
+ ],
+ "repo": "https://github.com/i3u8/launch-directory-radar",
+ "report_url": "https://github.com/i3u8/launch-directory-radar/blob/main/reports/2026-12-14.md",
+ "niche_groups": "- 航空飞行培训与地面课程：air navigation aviation、aviation meteorology air —— 面向印度航空学员提供DGCA地面班及商业飞行员培训服务\n- 印度留学与考试辅导：kyrgyzstan neet qualified、doon defence dreamer —— 为NEET/MBBS及NDA/SSB考生提供海外院校申请和军事考试辅导\n- 游戏工具与休闲小游戏：mon type matchup、pok mon type、block puzzle torture —— 宝可梦属性克制计算器及方块拼图类休闲游戏\n- 电商物流与跨境配送：amul cheese delivery、gopiban logistic reliable —— 面向中东地区的食品配送及印度国内物流专线服务\n- 个性化健康管理与诊所服务：clinic living plus、personalised care guided —— 基于诊断数据的个性化健康管理平台\n- 开发者工具与商务效率：roundcube signature、compare spreadsheet export、break even price、domain storefront、live event seating、checker local technical、gap checker local、ahead digital、qxp india、hand pose —— 涵盖邮件签名管理、"
+}

@@ -7,36 +7,36 @@
 ## 最新结果 Latest
 
 <!-- LATEST:START -->
-**2026-12-13** · 新增 1386 · 监控 197 个目录（今日成功 169）
+**2026-12-14** · 新增 1336 · 监控 197 个目录（今日成功 146）
 
 聚焦小词 Top 15:
 
-- `halcyon pain management` ×3（5 目录） 🆕：Halcyon Pain Management Centre；Halcyon Pain Management Centre - Hyderabad
-- `browser soundboard` ×4（2 目录） 🆕：SoundButtons.com - Browser Soundboard for Meme Sounds and Re；SoundButtons.com - Browser Soundboard
-- `flight itinerary` ×4（3 目录） 🆕：Flight Itinerary & Hotel Voucher for Visa | VISAPROP.COM — s；VISAPROP.COM – Visa Travel Itinerary & Hotel Voucher PDFs
-- `graph retrieval mcp` ×2（2 目录） 🆕：NovaCortex — Self-Hosted AI Agent Memory；NovaCortex
-- `marine cleaning inspection` ×2（2 目录） 🆕：Cleanship Marine Services；Cleanship Marine Vessel Cleaning & Repair
-- `apartment villa plot` ×2（3 目录） 🆕：PropNewz；PropNewz Explore apartments, villas, plots and townships 💬 0
-- `barsha yfb fitout` ×2（2 目录） 🆕：Villa Renovation Al Barsha；Villa Renovation Palm Jumeirah
-- `college mor chapai` ×2（2 目录） 🆕：LM Electronics Chapai Nawabganj - TV AC Fridge Warranty COD；LM Electronics - Electronics and Home Appliances in Chapai N
-- `connect agent memory` ×2（2 目录） 🆕：NovaCortex；NovaCortex Connect agent memory through MCP 💬 0 Comments
-- `cross border seller` ×2（2 目录） 🆕：KuaKuaKua Ozon Pricing Calculator；KuaKuaKua (夸夸跨境)
-- `gmbh watten austria` ×2（2 目录） 🆕：VAILUP；4you2us
-- `iptv canada try` ×2（2 目录） 🆕：Omni IPTV；Omni IPTV IPTV Canada: try it free, cancel anytime. 💬 0 Comm
-- `novacortex self hosted` ×2（2 目录） 🆕：NovaCortex — Self-hosted, privacy-first memory for AI agents；NovaCortex — Self-Hosted AI Agent Memory
-- `prepaid virtual visa` ×2（3 目录） 🆕：Qwikvcc；Qwikvcc Prepaid virtual Visa, Mastercard & UnionPay cards fu
-- `four line` ×2（2 目录） 🆕：CursiveFontLab: Turn your own word list into a cursive traci；Coloroon
+- `ahead digital` ×5（2 目录） 🆕：C Ahead Digital Technology Services；C Ahead Digital — Technology Consulting & IT Services
+- `mon type matchup` ×2（2 目录） 🆕：Pokémon Type Chart: Weakness Chart & Dual-Type Calculator — ；TypeChart
+- `amul cheese delivery` ×2（2 目录） 🆕：Amul Cheese Delivery in Dubai – Add More Flavour to Your Eve；Amul Cheese Delivery Across UAE: A Tasty Source of Protein a
+- `block puzzle torture` ×2（3 目录） 🆕：Block Puzzle Play；Block Puzzle Torture
+- `break even price` ×2（2 目录） 🆕：SpoolBrief；Free JPY profit margin calculator for Japanese ecommerce | B
+- `checker local technical` ×2（2 目录） 🆕：UTC Schedule Gap Checker – Local Technical Review Tools；UTC Schedule Gap Checker – Local Technical Review
+- `clinic living plus` ×2（3 目录） 🆕：Clinic Living Plus；Clinic Living Plus Personalised care guided by diagnostics 💬
+- `compare spreadsheet export` ×2（2 目录） 🆕：Compare Spreadsheet Exports by CTP Studios；Compare Spreadsheet Exports
+- `doon defence dreamer` ×2（3 目录） 🆕：Doon Defence Dreamers – NDA and SSB Coaching；Doon Defence Dreamers ltd
+- `gopiban logistic reliable` ×2（2 目录） 🆕：Gopiban Logistics - Reliable Logistics and Best Logistics Co；Gopiban Logistics - Reliable ODC Best Transport Company in G
+- `kyrgyzstan neet qualified` ×2（2 目录） 🆕：Osh state university Admission Guidance for MBBS Aspirants；Osh state university MBBS Guidance for Students and Parents
+- `live event seating` ×2（2 目录） 🆕：Live Event Seating；Live Event Seating Sell reserved tickets through your WooCom
+- `air navigation aviation` ×2（2 目录） 🆕：Best DGCA Ground Classes in Delhi for Aviation Students；Top Pilot Training in Delhi for Aspiring Commercial Pilots
+- `qxp india` ×3（2 目录） 🆕：QXP India Bespoke Travel Planning；QXP India Travel Planning
+- `domain storefront` ×2（2 目录） 🆕：MyCatalog；CanalDomains
 
 微赛道归纳:
 
-- AI Agent 记忆与 MCP 基础设施：graph retrieval mcp、connect agent memory、novacortex self hosted、mcp apis sdks —— 为 AI Agent 提供自托管、隐私优先的长期记忆存储，并通过 MCP 协议接入外部工具与 API
-- 签证旅行文件生成：flight itinerary、itinerary hotel voucher —— 自动生成签证申请所需的航班行程单和酒店预订凭证 PDF
-- 跨境支付与电商工具：prepaid virtual visa、unionpay card funded、cross border seller —— 发行预付虚拟卡（Visa/Mastercard/银联）并服务跨境电商卖家的定价与运营
-- 迪拜别墅翻新装修：barsha yfb fitout、expert villa renovation —— 面向迪拜 Al Barsha、Palm Jumeirah 等区域的别墅翻新与室内装修服务
-- 浏览器趣味工具：browser soundboard、four line —— 浏览器端即用的小工具，包括梗图音效板和手写体字体生成
-- 南亚本地生活与印度房产：halcyon pain management、pain management centre、college mor chapai、mohipur college mor、apartment villa plot、marine cleaning inspection、iptv canada try、gmbw watten austria —— 覆盖疼痛管理中心、孟加拉本地电
+- 航空飞行培训与地面课程：air navigation aviation、aviation meteorology air —— 面向印度航空学员提供DGCA地面班及商业飞行员培训服务
+- 印度留学与考试辅导：kyrgyzstan neet qualified、doon defence dreamer —— 为NEET/MBBS及NDA/SSB考生提供海外院校申请和军事考试辅导
+- 游戏工具与休闲小游戏：mon type matchup、pok mon type、block puzzle torture —— 宝可梦属性克制计算器及方块拼图类休闲游戏
+- 电商物流与跨境配送：amul cheese delivery、gopiban logistic reliable —— 面向中东地区的食品配送及印度国内物流专线服务
+- 个性化健康管理与诊所服务：clinic living plus、personalised care guided —— 基于诊断数据的个性化健康管理平台
+- 开发者工具与商务效率：roundcube signature、compare spreadsheet export、break even price、domain storefront、live event seating、checker local technical、gap checker local、ahead digital、qxp india、hand pose —— 涵盖邮件签名管理、
 
-完整报告: [reports/2026-12-13.md](reports/2026-12-13.md)
+完整报告: [reports/2026-12-14.md](reports/2026-12-14.md)
 <!-- LATEST:END -->
 
 ## 筛查概况 Screening summary
