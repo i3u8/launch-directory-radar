@@ -1,0 +1,712 @@
+{
+ "date": "2026-12-15",
+ "sources_total": 478,
+ "sources_enabled": 197,
+ "sources_ok": 172,
+ "sources_failed": 25,
+ "failed_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "hyzenpro-com",
+  "listedstartups-com",
+  "madewithstack-com",
+  "promoteindex-com",
+  "agentsearchengine-app",
+  "agentsindex-ai",
+  "foundr-ai",
+  "verzeichnis4you-de",
+  "aiagentautomation-site",
+  "aier-im",
+  "apprater-net",
+  "discoverly-tech",
+  "dowseai-com",
+  "humanornot-co",
+  "justbuildapps-com",
+  "listai-cc",
+  "nextweekai-com"
+ ],
+ "flagged_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "hyzenpro-com",
+  "madewithstack-com",
+  "promoteindex-com",
+  "agentsearchengine-app",
+  "foundr-ai",
+  "verzeichnis4you-de",
+  "aiagentautomation-site",
+  "aier-im",
+  "apprater-net",
+  "discoverly-tech",
+  "dowseai-com",
+  "humanornot-co",
+  "listai-cc",
+  "nextweekai-com",
+  "openfuture-ai",
+  "phototoolfinder-com",
+  "tools-landin-page",
+  "trillionagent-com",
+  "webinhalt-de"
+ ],
+ "new_today": 1507,
+ "new_today_unique": 1426,
+ "ai_share_today": 0.26,
+ "ai_share_30d": 0.24,
+ "niche_terms": [
+  {
+   "term": "air duct dryer",
+   "count": 5,
+   "sources": 3,
+   "ratio": 237.4,
+   "new": true,
+   "examples": [
+    {
+     "name": "Forever Vent — Phoenix Air Duct & Dryer Vent Cleaning",
+     "url": "https://exampledir.com/listing/forever-vent-—-phoenix-air-duct-and-dryer-vent-cleaning-319018"
+    },
+    {
+     "name": "Forever Vent — Air Duct & Dryer Vent Cleaning",
+     "url": "https://exampledir.com/listing/forever-vent-—-air-duct-and-dryer-vent-cleaning-319017"
+    },
+    {
+     "name": "Air duct & dryer vent cleaning and restoration",
+     "url": "https://exampledir.com/listing/air-duct-and-dryer-vent-cleaning-and-restoration-319015"
+    }
+   ]
+  },
+  {
+   "term": "compare common",
+   "count": 9,
+   "sources": 2,
+   "ratio": 427.3,
+   "new": true,
+   "examples": [
+    {
+     "name": "Electrical Panel Upgrade USA - Electrical Panel Upgrade Guid",
+     "url": "https://aweblist.org/listing/electrical-panel-upgrade-usa--electrical-panel-upgrade-guide-985302"
+    },
+    {
+     "name": "Washing Machine Repair USA - Washing Machine Repair Guide",
+     "url": "https://aweblist.org/listing/washing-machine-repair-usa--washing-machine-repair-guide-985300"
+    },
+    {
+     "name": "Tankless Water Heater Hub - Tankless Water Heater Guide",
+     "url": "https://aweblist.org/listing/tankless-water-heater-hub--tankless-water-heater-guide-985312"
+    }
+   ]
+  },
+  {
+   "term": "price specification finance",
+   "count": 4,
+   "sources": 2,
+   "ratio": 189.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "Desi Machines",
+     "url": "https://exampledir.com/listing/desi-machines-319004"
+    },
+    {
+     "name": "Desi Machines — Construction Equipment Comparison India",
+     "url": "https://exampledir.com/listing/desi-machines-—-construction-equipment-comparison-india-319010"
+    },
+    {
+     "name": "Desi Machine Pvt. Ltd.",
+     "url": "https://zearches.com/site/ecommerce-shops/desimachines-com-df777361af"
+    }
+   ]
+  },
+  {
+   "term": "uniclinic hazra road",
+   "count": 3,
+   "sources": 4,
+   "ratio": 142.4,
+   "new": true,
+   "examples": [
+    {
+     "name": "Paediatrician Near Me in Kolkata for Child Care",
+     "url": "https://aweblist.org/listing/paediatrician-near-me-in-kolkata-for-child-care-985306"
+    },
+    {
+     "name": "Digital X-Ray Centre Near You in Kolkata | Quick Reports",
+     "url": "https://exampledir.com/listing/digital-x-ray-centre-near-you-in-kolkata-quick-reports-319006"
+    },
+    {
+     "name": "Best Cardiologist in Kolkata | ECG, Echo & TMT",
+     "url": "https://aweblist.org/listing/best-cardiologist-in-kolkata-ecg-echo-and-tmt-985309"
+    }
+   ]
+  },
+  {
+   "term": "rfid iot",
+   "count": 5,
+   "sources": 2,
+   "ratio": 237.4,
+   "new": true,
+   "examples": [
+    {
+     "name": "Infotronicx",
+     "url": "https://exampledir.com/listing/infotronicx-318996"
+    },
+    {
+     "name": "Infotronicx - Enterprise Software, RFID and IoT Solutions",
+     "url": "https://exampledir.com/listing/infotronicx--enterprise-software-rfid-and-iot-solutions-319001"
+    },
+    {
+     "name": "Infotronicx Enterprise Software and Automation Solutions",
+     "url": "https://exampledir.com/listing/infotronicx-enterprise-software-and-automation-solutions-319000"
+    }
+   ]
+  },
+  {
+   "term": "surrey food",
+   "count": 8,
+   "sources": 2,
+   "ratio": 54.3,
+   "new": false,
+   "examples": [
+    {
+     "name": "Best Biryani Surrey | surrey food",
+     "url": "https://exampledir.com/listing/best-biryani-surrey-surrey-food-318970"
+    },
+    {
+     "name": "Best Biryani Surrey | surrey food bc",
+     "url": "https://huludirectory.com/listing/best-biryani-surrey-surrey-food-bc-2267607"
+    },
+    {
+     "name": "Best Indian Restaurant Near Me | surrey food",
+     "url": "https://exampledir.com/listing/best-indian-restaurant-near-me-surrey-food-318973"
+    }
+   ]
+  },
+  {
+   "term": "sell flight stay",
+   "count": 2,
+   "sources": 2,
+   "ratio": 95.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "PHPTRAVELS",
+     "url": "https://phptravels.com/"
+    },
+    {
+     "name": "PHPTRAVELS Sell flights, stays and tours under your own bran",
+     "url": "https://thehackstack.com/s/phptravels"
+    }
+   ]
+  },
+  {
+   "term": "automated music label",
+   "count": 2,
+   "sources": 4,
+   "ratio": 95.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Rthyms",
+     "url": "https://exampledir.com/listing/rthyms-319011"
+    },
+    {
+     "name": "Rthyms World first automated music label 💬 0 Comments",
+     "url": "https://thehackstack.com/s/rthyms"
+    }
+   ]
+  },
+  {
+   "term": "b2b outreach research",
+   "count": 2,
+   "sources": 2,
+   "ratio": 95.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Outreach Index",
+     "url": "https://azn8.com/listing/outreach-index"
+    },
+    {
+     "name": "Outreach Index B2B outreach research: tools, prices and data",
+     "url": "https://thehackstack.com/s/outreach-index"
+    }
+   ]
+  },
+  {
+   "term": "custom hat bar",
+   "count": 2,
+   "sources": 2,
+   "ratio": 95.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Corporate Events Los Angeles | Harperandhoney.co",
+     "url": "https://directory6.org/listing/corporate-events-los-angeles-harperandhoneyco-732098"
+    },
+    {
+     "name": "Experiential Events Los Angeles | Harperandhoney.co",
+     "url": "https://huludirectory.com/listing/experiential-events-los-angeles-harperandhoneyco-2267618"
+    }
+   ]
+  },
+  {
+   "term": "end luxury sedan",
+   "count": 2,
+   "sources": 2,
+   "ratio": 95.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "exotic car rental dubai | LavishCars",
+     "url": "https://huludirectory.com/listing/exotic-car-rental-dubai-lavishcars-2267626"
+    },
+    {
+     "name": "luxury car hire dubai | LavishCars",
+     "url": "https://aweblist.org/listing/luxury-car-hire-dubai-lavishcars-985311"
+    }
+   ]
+  },
+  {
+   "term": "evaluate defendant recoverability",
+   "count": 2,
+   "sources": 3,
+   "ratio": 95.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Policy Limits Search Services",
+     "url": "https://huludirectory.com/listing/policy-limits-search-services-2267621"
+    },
+    {
+     "name": "Rockpoint Research – Policy Limits Search Services",
+     "url": "https://directory6.org/listing/rockpoint-research-–-policy-limits-search-services-732096"
+    }
+   ]
+  },
+  {
+   "term": "indoor play equipment",
+   "count": 2,
+   "sources": 2,
+   "ratio": 95.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Looking for Preschool Indoor Play Equipment for Young Childr",
+     "url": "https://huludirectory.com/listing/looking-for-preschool-indoor-play-equipment-for-young-children-2267606"
+    },
+    {
+     "name": "Childrens Indoor Play Equipment for Preschools and Activity ",
+     "url": "https://exampledir.com/listing/childrens-indoor-play-equipment-for-preschools-and-activity-centres-318978"
+    }
+   ]
+  },
+  {
+   "term": "reach b2b account",
+   "count": 2,
+   "sources": 2,
+   "ratio": 95.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "IntentSignal",
+     "url": "https://intentsignal.ai/"
+    },
+    {
+     "name": "IntentSignal Reach B2B accounts when they show a reason to b",
+     "url": "https://thehackstack.com/s/intentsignal"
+    }
+   ]
+  },
+  {
+   "term": "reliable snow plowing",
+   "count": 2,
+   "sources": 2,
+   "ratio": 95.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "snow plowing and snow removal services in Buffalo, NY",
+     "url": "https://aweblist.org/listing/snow-plowing-and-snow-removal-services-in-buffalo-ny-985296"
+    },
+    {
+     "name": "Snow Plowing & Removal in Buffalo, NY | Redefine Landscaping",
+     "url": "https://directory6.org/listing/snow-plowing-and-removal-in-buffalo-ny-redefine-landscaping-732106"
+    }
+   ]
+  }
+ ],
+ "new_terms": [
+  {
+   "term": "duct dryer vent",
+   "count": 5,
+   "sources": 3,
+   "ratio": 237.4,
+   "new": true,
+   "examples": [
+    {
+     "name": "Forever Vent — Phoenix Air Duct & Dryer Vent Cleaning",
+     "url": "https://exampledir.com/listing/forever-vent-—-phoenix-air-duct-and-dryer-vent-cleaning-319018"
+    },
+    {
+     "name": "Forever Vent — Air Duct & Dryer Vent Cleaning",
+     "url": "https://exampledir.com/listing/forever-vent-—-air-duct-and-dryer-vent-cleaning-319017"
+    },
+    {
+     "name": "Air duct & dryer vent cleaning and restoration",
+     "url": "https://exampledir.com/listing/air-duct-and-dryer-vent-cleaning-and-restoration-319015"
+    }
+   ]
+  },
+  {
+   "term": "compare construction equipment",
+   "count": 3,
+   "sources": 2,
+   "ratio": 142.4,
+   "new": true,
+   "examples": [
+    {
+     "name": "Desi Machines — Construction Equipment Comparison India",
+     "url": "https://exampledir.com/listing/desi-machines-—-construction-equipment-comparison-india-319010"
+    },
+    {
+     "name": "Desi Machine Pvt. Ltd.",
+     "url": "https://zearches.com/site/ecommerce-shops/desimachines-com-df777361af"
+    },
+    {
+     "name": "DesiMachines",
+     "url": "https://exampledir.com/listing/desimachines-319009"
+    }
+   ]
+  },
+  {
+   "term": "desi machine",
+   "count": 4,
+   "sources": 4,
+   "ratio": 189.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "Desi Machines",
+     "url": "https://exampledir.com/listing/desi-machines-319004"
+    },
+    {
+     "name": "Desi Machines — Construction Equipment Comparison India",
+     "url": "https://exampledir.com/listing/desi-machines-—-construction-equipment-comparison-india-319010"
+    },
+    {
+     "name": "Desi Machine Pvt. Ltd.",
+     "url": "https://zearches.com/site/ecommerce-shops/desimachines-com-df777361af"
+    }
+   ]
+  },
+  {
+   "term": "infotronicx enterprise",
+   "count": 4,
+   "sources": 2,
+   "ratio": 189.9,
+   "new": true,
+   "examples": [
+    {
+     "name": "Infotronicx - Enterprise Software, RFID and IoT Solutions",
+     "url": "https://exampledir.com/listing/infotronicx--enterprise-software-rfid-and-iot-solutions-319001"
+    },
+    {
+     "name": "Infotronicx Enterprise Software and Automation Solutions",
+     "url": "https://exampledir.com/listing/infotronicx-enterprise-software-and-automation-solutions-319000"
+    },
+    {
+     "name": "Infotronicx Enterprise Software and RFID Solutions",
+     "url": "https://exampledir.com/listing/infotronicx-enterprise-software-and-rfid-solutions-318999"
+    }
+   ]
+  },
+  {
+   "term": "aromatic rice traditional",
+   "count": 2,
+   "sources": 2,
+   "ratio": 95.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Best Biryani Surrey | surrey food",
+     "url": "https://exampledir.com/listing/best-biryani-surrey-surrey-food-318970"
+    },
+    {
+     "name": "Best Biryani Surrey | surrey food bc",
+     "url": "https://huludirectory.com/listing/best-biryani-surrey-surrey-food-bc-2267607"
+    }
+   ]
+  },
+  {
+   "term": "authentic spice choose",
+   "count": 2,
+   "sources": 2,
+   "ratio": 95.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Butter Chicken Surrey | surrey food",
+     "url": "https://exampledir.com/listing/butter-chicken-surrey-surrey-food-318971"
+    },
+    {
+     "name": "Butter Chicken Surrey | surrey food bc",
+     "url": "https://huludirectory.com/listing/butter-chicken-surrey-surrey-food-bc-2267608"
+    }
+   ]
+  },
+  {
+   "term": "craving traditional indian",
+   "count": 2,
+   "sources": 2,
+   "ratio": 95.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Best Indian Restaurant Near Me | surrey food",
+     "url": "https://exampledir.com/listing/best-indian-restaurant-near-me-surrey-food-318973"
+    },
+    {
+     "name": "Best Indian Restaurant Near Me | surrey food bc",
+     "url": "https://huludirectory.com/listing/best-indian-restaurant-near-me-surrey-food-bc-2267610"
+    }
+   ]
+  },
+  {
+   "term": "event los angele",
+   "count": 2,
+   "sources": 2,
+   "ratio": 95.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Corporate Events Los Angeles | Harperandhoney.co",
+     "url": "https://directory6.org/listing/corporate-events-los-angeles-harperandhoneyco-732098"
+    },
+    {
+     "name": "Experiential Events Los Angeles | Harperandhoney.co",
+     "url": "https://huludirectory.com/listing/experiential-events-los-angeles-harperandhoneyco-2267618"
+    }
+   ]
+  },
+  {
+   "term": "identify potential insurance",
+   "count": 2,
+   "sources": 3,
+   "ratio": 95.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Policy Limits Search Services",
+     "url": "https://huludirectory.com/listing/policy-limits-search-services-2267621"
+    },
+    {
+     "name": "Rockpoint Research – Policy Limits Search Services",
+     "url": "https://directory6.org/listing/rockpoint-research-–-policy-limits-search-services-732096"
+    }
+   ]
+  },
+  {
+   "term": "room layout planner",
+   "count": 2,
+   "sources": 2,
+   "ratio": 95.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Room Layout Planner",
+     "url": "https://azn8.com/listing/room-layout-planner"
+    },
+    {
+     "name": "Room Layout Planner Free 2D/3D room designer & floor plan ma",
+     "url": "https://thehackstack.com/s/roomlayoutplanner"
+    }
+   ]
+  }
+ ],
+ "clusters": [
+  {
+   "term": "air duct dryer",
+   "size": 5,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Air duct & dryer vent cleaning and restoration",
+     "url": "https://forevervent.com/"
+    },
+    {
+     "name": "Forever Vent — Air Duct & Dryer Vent Cleaning",
+     "url": "https://exampledir.com/listing/forever-vent-—-air-duct-and-dryer-vent-cleaning-319017"
+    },
+    {
+     "name": "Forever Vent — Air Duct & Dryer Vent Cleaning and Restoratio",
+     "url": "https://exampledir.com/listing/forever-vent-—-air-duct-and-dryer-vent-cleaning-and-restoration-319003"
+    },
+    {
+     "name": "Forever Vent Air Duct & Dryer Vent cleaning And Restoration ",
+     "url": "https://thehackstack.com/s/forevervent"
+    }
+   ]
+  },
+  {
+   "term": "compare common",
+   "size": 9,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Allentown Electrician PA - Allentown Electrician Guide",
+     "url": "https://aweblist.org/listing/allentown-electrician-pa--allentown-electrician-guide-985304"
+    },
+    {
+     "name": "Appliance Repair Apex NC - Apex Appliance Repair Guide",
+     "url": "https://aweblist.org/listing/appliance-repair-apex-nc--apex-appliance-repair-guide-985298"
+    },
+    {
+     "name": "Electrical Panel Upgrade USA - Electrical Panel Upgrade Guid",
+     "url": "https://aweblist.org/listing/electrical-panel-upgrade-usa--electrical-panel-upgrade-guide-985302"
+    },
+    {
+     "name": "Georgetown Plumbing Pros",
+     "url": "https://zearches.com/site/local-services/georgetownplumbingpros-com-171deb0981"
+    }
+   ]
+  },
+  {
+   "term": "price specification finance",
+   "size": 4,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Desi Machine Pvt. Ltd.",
+     "url": "https://zearches.com/site/ecommerce-shops/desimachines-com-df777361af"
+    },
+    {
+     "name": "Desi Machines",
+     "url": "https://azn8.com/listing/desi-machines"
+    },
+    {
+     "name": "Desi Machines — Construction Equipment Comparison India",
+     "url": "https://exampledir.com/listing/desi-machines-—-construction-equipment-comparison-india-319010"
+    },
+    {
+     "name": "DesiMachines",
+     "url": "https://exampledir.com/listing/desimachines-319009"
+    }
+   ]
+  },
+  {
+   "term": "uniclinic hazra road",
+   "size": 3,
+   "sources": 4,
+   "examples": [
+    {
+     "name": "Best Cardiologist in Kolkata | ECG, Echo & TMT",
+     "url": "https://aweblist.org/listing/best-cardiologist-in-kolkata-ecg-echo-and-tmt-985309"
+    },
+    {
+     "name": "Digital X-Ray Centre Near You in Kolkata | Quick Reports",
+     "url": "https://exampledir.com/listing/digital-x-ray-centre-near-you-in-kolkata-quick-reports-319006"
+    },
+    {
+     "name": "Paediatrician Near Me in Kolkata for Child Care",
+     "url": "https://aweblist.org/listing/paediatrician-near-me-in-kolkata-for-child-care-985306"
+    }
+   ]
+  },
+  {
+   "term": "rfid iot",
+   "size": 5,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Infotronicx",
+     "url": "https://infotronicx.com/"
+    },
+    {
+     "name": "Infotronicx Enterprise Software and Automation Solutions",
+     "url": "https://exampledir.com/listing/infotronicx-enterprise-software-and-automation-solutions-319000"
+    },
+    {
+     "name": "Infotronicx Enterprise Software and RFID Solutions",
+     "url": "https://exampledir.com/listing/infotronicx-enterprise-software-and-rfid-solutions-318999"
+    },
+    {
+     "name": "Infotronicx Enterprise software for RFID, IoT and industrial",
+     "url": "https://thehackstack.com/s/infotronicx"
+    }
+   ]
+  },
+  {
+   "term": "surrey food",
+   "size": 8,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Best Biryani Surrey | surrey food",
+     "url": "https://exampledir.com/listing/best-biryani-surrey-surrey-food-318970"
+    },
+    {
+     "name": "Best Biryani Surrey | surrey food bc",
+     "url": "https://huludirectory.com/listing/best-biryani-surrey-surrey-food-bc-2267607"
+    },
+    {
+     "name": "Best Butter Chicken in Surrey | surrey food bc",
+     "url": "https://exampledir.com/listing/best-butter-chicken-in-surrey-surrey-food-bc-318972"
+    },
+    {
+     "name": "Best Indian Restaurant Near Me | surrey food",
+     "url": "https://exampledir.com/listing/best-indian-restaurant-near-me-surrey-food-318973"
+    }
+   ]
+  },
+  {
+   "term": "machine side",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Desi Machines",
+     "url": "https://azn8.com/listing/desi-machines"
+    },
+    {
+     "name": "Desi Machines Compare construction machines side by side 💬 0",
+     "url": "https://thehackstack.com/s/desimachines"
+    },
+    {
+     "name": "Desi Machines — Construction Equipment Comparison India",
+     "url": "https://exampledir.com/listing/desi-machines-—-construction-equipment-comparison-india-319010"
+    }
+   ]
+  },
+  {
+   "term": "quote jobs",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "CoatDesk - Painting Estimator Software",
+     "url": "https://dealmyapp.com/listings/coatdesk-painting-estimator-software"
+    },
+    {
+     "name": "JobGlow",
+     "url": "https://jobglow.pages.dev/"
+    },
+    {
+     "name": "Launch OS",
+     "url": "https://tooltrove.net/launch-os"
+    }
+   ]
+  }
+ ],
+ "signals": [
+  "小词「air duct dryer」今日 5 个产品/3 个目录：Forever Vent — Phoenix Air Duct & Dryer Vent Cleaning、Forever Vent — Air Duct & Dryer Vent Cleaning",
+  "小词「compare common」今日 9 个产品/2 个目录：Electrical Panel Upgrade USA - Electrical Panel Upgrade Guid、Washing Machine Repair USA - Washing Machine Repair Guide",
+  "小词「price specification finance」今日 4 个产品/2 个目录：Desi Machines、Desi Machines — Construction Equipment Comparison India",
+  "同日小簇「air duct dryer」5 个相似产品：Air duct & dryer vent cleaning and restoration、Forever Vent — Air Duct & Dryer Vent Cleaning、Forever Vent — Air Duct & Dryer Vent Cleaning and Restoratio",
+  "同日小簇「compare common」9 个相似产品：Allentown Electrician PA - Allentown Electrician Guide、Appliance Repair Apex NC - Apex Appliance Repair Guide、Electrical Panel Upgrade USA - Electrical Panel Upgrade Guid",
+  "跨目录同时出现：blog.google（5 个目录）",
+  "跨目录同时出现：perplexity.ai（5 个目录）"
+ ],
+ "repo": "https://github.com/i3u8/launch-directory-radar",
+ "report_url": "https://github.com/i3u8/launch-directory-radar/blob/main/reports/2026-12-15.md",
+ "niche_groups": "- 管道与通风清洁服务：air duct dryer、duct dryer vent —— 提供住宅/商业空调管道及烘干机排风管道的专业清洗服务\n- 本地餐饮发现与推荐：surrey food、aromatic rice traditional、authentic spice choose —— 围绕英国萨里地区南亚/英式餐饮（Biryani、Butter Chicken 等）做本地美食推荐与口碑聚合\n- B2B 销售情报与外联触达：b2b outreach research、reach b2b account —— 为 B2B 销售团队提供外联研究、意向信号监测和精准账户触达工具\n- 设备与家电比价决策指南：compare common、price specification finance、compare construction equipment、desi machine —— 面向印度等市场做家电、建筑机械的价格规格对比与选购决策\n- 本地医疗与儿童健康服务：uniclinic hazra road —— 聚合印度加尔各答 Hazra Road 周边儿科、数字 X 光等本地诊所信息\n- 活动体验与场景化服务：custom hat bar、end luxury sedan、indoor play equipment、reliable snow plowing、sell flight stay、automated music label、rfid iot、infotronicx enterprise、evaluate defendant recoverability —— 涵盖定制活"
+}

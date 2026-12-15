@@ -7,36 +7,36 @@
 ## 最新结果 Latest
 
 <!-- LATEST:START -->
-**2026-12-14** · 新增 1336 · 监控 197 个目录（今日成功 146）
+**2026-12-15** · 新增 1507 · 监控 197 个目录（今日成功 172）
 
 聚焦小词 Top 15:
 
-- `ahead digital` ×5（2 目录） 🆕：C Ahead Digital Technology Services；C Ahead Digital — Technology Consulting & IT Services
-- `mon type matchup` ×2（2 目录） 🆕：Pokémon Type Chart: Weakness Chart & Dual-Type Calculator — ；TypeChart
-- `amul cheese delivery` ×2（2 目录） 🆕：Amul Cheese Delivery in Dubai – Add More Flavour to Your Eve；Amul Cheese Delivery Across UAE: A Tasty Source of Protein a
-- `block puzzle torture` ×2（3 目录） 🆕：Block Puzzle Play；Block Puzzle Torture
-- `break even price` ×2（2 目录） 🆕：SpoolBrief；Free JPY profit margin calculator for Japanese ecommerce | B
-- `checker local technical` ×2（2 目录） 🆕：UTC Schedule Gap Checker – Local Technical Review Tools；UTC Schedule Gap Checker – Local Technical Review
-- `clinic living plus` ×2（3 目录） 🆕：Clinic Living Plus；Clinic Living Plus Personalised care guided by diagnostics 💬
-- `compare spreadsheet export` ×2（2 目录） 🆕：Compare Spreadsheet Exports by CTP Studios；Compare Spreadsheet Exports
-- `doon defence dreamer` ×2（3 目录） 🆕：Doon Defence Dreamers – NDA and SSB Coaching；Doon Defence Dreamers ltd
-- `gopiban logistic reliable` ×2（2 目录） 🆕：Gopiban Logistics - Reliable Logistics and Best Logistics Co；Gopiban Logistics - Reliable ODC Best Transport Company in G
-- `kyrgyzstan neet qualified` ×2（2 目录） 🆕：Osh state university Admission Guidance for MBBS Aspirants；Osh state university MBBS Guidance for Students and Parents
-- `live event seating` ×2（2 目录） 🆕：Live Event Seating；Live Event Seating Sell reserved tickets through your WooCom
-- `air navigation aviation` ×2（2 目录） 🆕：Best DGCA Ground Classes in Delhi for Aviation Students；Top Pilot Training in Delhi for Aspiring Commercial Pilots
-- `qxp india` ×3（2 目录） 🆕：QXP India Bespoke Travel Planning；QXP India Travel Planning
-- `domain storefront` ×2（2 目录） 🆕：MyCatalog；CanalDomains
+- `air duct dryer` ×5（3 目录） 🆕：Forever Vent — Phoenix Air Duct & Dryer Vent Cleaning；Forever Vent — Air Duct & Dryer Vent Cleaning
+- `compare common` ×9（2 目录） 🆕：Electrical Panel Upgrade USA - Electrical Panel Upgrade Guid；Washing Machine Repair USA - Washing Machine Repair Guide
+- `price specification finance` ×4（2 目录） 🆕：Desi Machines；Desi Machines — Construction Equipment Comparison India
+- `uniclinic hazra road` ×3（4 目录） 🆕：Paediatrician Near Me in Kolkata for Child Care；Digital X-Ray Centre Near You in Kolkata | Quick Reports
+- `rfid iot` ×5（2 目录） 🆕：Infotronicx；Infotronicx - Enterprise Software, RFID and IoT Solutions
+- `surrey food` ×8（2 目录）：Best Biryani Surrey | surrey food；Best Biryani Surrey | surrey food bc
+- `sell flight stay` ×2（2 目录） 🆕：PHPTRAVELS；PHPTRAVELS Sell flights, stays and tours under your own bran
+- `automated music label` ×2（4 目录） 🆕：Rthyms；Rthyms World first automated music label 💬 0 Comments
+- `b2b outreach research` ×2（2 目录） 🆕：Outreach Index；Outreach Index B2B outreach research: tools, prices and data
+- `custom hat bar` ×2（2 目录） 🆕：Corporate Events Los Angeles | Harperandhoney.co；Experiential Events Los Angeles | Harperandhoney.co
+- `end luxury sedan` ×2（2 目录） 🆕：exotic car rental dubai | LavishCars；luxury car hire dubai | LavishCars
+- `evaluate defendant recoverability` ×2（3 目录） 🆕：Policy Limits Search Services；Rockpoint Research – Policy Limits Search Services
+- `indoor play equipment` ×2（2 目录） 🆕：Looking for Preschool Indoor Play Equipment for Young Childr；Childrens Indoor Play Equipment for Preschools and Activity 
+- `reach b2b account` ×2（2 目录） 🆕：IntentSignal；IntentSignal Reach B2B accounts when they show a reason to b
+- `reliable snow plowing` ×2（2 目录） 🆕：snow plowing and snow removal services in Buffalo, NY；Snow Plowing & Removal in Buffalo, NY | Redefine Landscaping
 
 微赛道归纳:
 
-- 航空飞行培训与地面课程：air navigation aviation、aviation meteorology air —— 面向印度航空学员提供DGCA地面班及商业飞行员培训服务
-- 印度留学与考试辅导：kyrgyzstan neet qualified、doon defence dreamer —— 为NEET/MBBS及NDA/SSB考生提供海外院校申请和军事考试辅导
-- 游戏工具与休闲小游戏：mon type matchup、pok mon type、block puzzle torture —— 宝可梦属性克制计算器及方块拼图类休闲游戏
-- 电商物流与跨境配送：amul cheese delivery、gopiban logistic reliable —— 面向中东地区的食品配送及印度国内物流专线服务
-- 个性化健康管理与诊所服务：clinic living plus、personalised care guided —— 基于诊断数据的个性化健康管理平台
-- 开发者工具与商务效率：roundcube signature、compare spreadsheet export、break even price、domain storefront、live event seating、checker local technical、gap checker local、ahead digital、qxp india、hand pose —— 涵盖邮件签名管理、
+- 管道与通风清洁服务：air duct dryer、duct dryer vent —— 提供住宅/商业空调管道及烘干机排风管道的专业清洗服务
+- 本地餐饮发现与推荐：surrey food、aromatic rice traditional、authentic spice choose —— 围绕英国萨里地区南亚/英式餐饮（Biryani、Butter Chicken 等）做本地美食推荐与口碑聚合
+- B2B 销售情报与外联触达：b2b outreach research、reach b2b account —— 为 B2B 销售团队提供外联研究、意向信号监测和精准账户触达工具
+- 设备与家电比价决策指南：compare common、price specification finance、compare construction equipment、desi machine —— 面向印度等市场做家电、建筑机械的价格规格对比与选购决策
+- 本地医疗与儿童健康服务：uniclinic hazra road —— 聚合印度加尔各答 Hazra Road 周边儿科、数字 X 光等本地诊所信息
+- 活动体验与场景化服务：custom hat bar、end luxury sedan、indoor play equipment、reliable snow plowing、sell flight stay、automated music label、rfid iot、infotronicx enterprise、evaluate defendant recoverability —— 涵盖定制活
 
-完整报告: [reports/2026-12-14.md](reports/2026-12-14.md)
+完整报告: [reports/2026-12-15.md](reports/2026-12-15.md)
 <!-- LATEST:END -->
 
 ## 筛查概况 Screening summary
