@@ -7,36 +7,36 @@
 ## 最新结果 Latest
 
 <!-- LATEST:START -->
-**2026-12-15** · 新增 1507 · 监控 197 个目录（今日成功 172）
+**2026-12-16** · 新增 1457 · 监控 197 个目录（今日成功 172）
 
 聚焦小词 Top 15:
 
-- `air duct dryer` ×5（3 目录） 🆕：Forever Vent — Phoenix Air Duct & Dryer Vent Cleaning；Forever Vent — Air Duct & Dryer Vent Cleaning
-- `compare common` ×9（2 目录） 🆕：Electrical Panel Upgrade USA - Electrical Panel Upgrade Guid；Washing Machine Repair USA - Washing Machine Repair Guide
-- `price specification finance` ×4（2 目录） 🆕：Desi Machines；Desi Machines — Construction Equipment Comparison India
-- `uniclinic hazra road` ×3（4 目录） 🆕：Paediatrician Near Me in Kolkata for Child Care；Digital X-Ray Centre Near You in Kolkata | Quick Reports
-- `rfid iot` ×5（2 目录） 🆕：Infotronicx；Infotronicx - Enterprise Software, RFID and IoT Solutions
-- `surrey food` ×8（2 目录）：Best Biryani Surrey | surrey food；Best Biryani Surrey | surrey food bc
-- `sell flight stay` ×2（2 目录） 🆕：PHPTRAVELS；PHPTRAVELS Sell flights, stays and tours under your own bran
-- `automated music label` ×2（4 目录） 🆕：Rthyms；Rthyms World first automated music label 💬 0 Comments
-- `b2b outreach research` ×2（2 目录） 🆕：Outreach Index；Outreach Index B2B outreach research: tools, prices and data
-- `custom hat bar` ×2（2 目录） 🆕：Corporate Events Los Angeles | Harperandhoney.co；Experiential Events Los Angeles | Harperandhoney.co
-- `end luxury sedan` ×2（2 目录） 🆕：exotic car rental dubai | LavishCars；luxury car hire dubai | LavishCars
-- `evaluate defendant recoverability` ×2（3 目录） 🆕：Policy Limits Search Services；Rockpoint Research – Policy Limits Search Services
-- `indoor play equipment` ×2（2 目录） 🆕：Looking for Preschool Indoor Play Equipment for Young Childr；Childrens Indoor Play Equipment for Preschools and Activity 
-- `reach b2b account` ×2（2 目录） 🆕：IntentSignal；IntentSignal Reach B2B accounts when they show a reason to b
-- `reliable snow plowing` ×2（2 目录） 🆕：snow plowing and snow removal services in Buffalo, NY；Snow Plowing & Removal in Buffalo, NY | Redefine Landscaping
+- `adverse event monitoring` ×2（2 目录） 🆕：Pharmacovigilance Services in Malaysia；expert Pharmacovigilance Services in Malaysia
+- `apex plastering render` ×2（3 目录） 🆕：Apex Plastering & Render Aberdeen；Apex Plastering & Render Aberdeen Harling and render for hom
+- `california living trust` ×2（3 目录） 🆕：Law Offices of Robert P. Bergman；Law Offices of Robert P. Bergman California living trusts, w
+- `discoloration soften fine` ×2（2 目录） 🆕：Revive Your Radiance: Laser Skin Rejuvenation in Hattiesburg；Revitalize Your Skin: SkinMedica Chemical Peels in Cincinnat
+- `fragen sie sich` ×2（2 目录） 🆕：Wie kann ich Lufthansa direkt kontaktieren?；Wie kann ich Ryanair direkt kontaktieren?
+- `pet import guide` ×2（2 目录） 🆕：Pet Import Guide；Pet Import Guide Free pet import rules checker with printabl
+- `sunaina singh design` ×2（2 目录） 🆕：Sunaina Singh Designs | Wedding Design & Decor；Sunaina Singh Designs
+- `mine planning` ×3（2 目录） 🆕：Shanvi Resources - Mineral Exploration & Mine Planning；Shanvi Resources — Mineral Exploration Consultancy
+- `wedding design` ×3（2 目录） 🆕：Weddings By Sunaina Singh；Sunaina Singh Designs | Wedding Design & Decor
+- `3d squishy` ×2（2 目录） 🆕：FUNI Games；SquishyLoop
+- `animate friend` ×2（2 目录） 🆕：Get Vector Animation；Get Vector Animation Animate friends or pets together from s
+- `mid call` ×2（2 目录） 🆕：Note to Self: Grounded Entity Memory for Conversational ASR；CallForMe
+- `pasadena texa` ×2（2 目录） 🆕：Texas Dental Implants；Michael Nugent DDS
+- `tour operator` ×9（2 目录）：Padua Travel Guide；Palermo Italy Travel Guide
+- `aberdeen managed` ×2（3 目录） 🆕：Apex Services Aberdeen；Apex Services Aberdeen Home improvements in Aberdeen, manage
 
 微赛道归纳:
 
-- 管道与通风清洁服务：air duct dryer、duct dryer vent —— 提供住宅/商业空调管道及烘干机排风管道的专业清洗服务
-- 本地餐饮发现与推荐：surrey food、aromatic rice traditional、authentic spice choose —— 围绕英国萨里地区南亚/英式餐饮（Biryani、Butter Chicken 等）做本地美食推荐与口碑聚合
-- B2B 销售情报与外联触达：b2b outreach research、reach b2b account —— 为 B2B 销售团队提供外联研究、意向信号监测和精准账户触达工具
-- 设备与家电比价决策指南：compare common、price specification finance、compare construction equipment、desi machine —— 面向印度等市场做家电、建筑机械的价格规格对比与选购决策
-- 本地医疗与儿童健康服务：uniclinic hazra road —— 聚合印度加尔各答 Hazra Road 周边儿科、数字 X 光等本地诊所信息
-- 活动体验与场景化服务：custom hat bar、end luxury sedan、indoor play equipment、reliable snow plowing、sell flight stay、automated music label、rfid iot、infotronicx enterprise、evaluate defendant recoverability —— 涵盖定制活
+- 药物警戒与合规服务：adverse event monitoring、authority hsa requirement —— 为药企提供不良事件监测及法规合规方面的专业咨询服务
+- 本地家装与物业管理：apex plastering render、aberdeen managed、plastering render aberdeen —— 阿伯丁地区 plastering/render 施工及住宅综合管理服务
+- 遗嘱信托法律规划：california living trust、living trust will —— 加州遗嘱信托与遗产规划法律服务
+- 激光护肤与皮肤焕新：discoloration soften fine、soften fine line —— 激光焕肤、化学剥脱等淡化细纹与色素沉着的医美项目
+- 旅行指南与目的地服务：tour operator、fragen sie sich、vielleicht fragen sie —— 意大利/欧洲目的地旅行指南及航司联系方式查询
+- 婚礼设计与矿产勘探咨询：wedding design、sunaina singh design、mine planning、shanvi resource —— 婚礼视觉设计装饰，以及矿产勘探与矿山规划工程咨询
 
-完整报告: [reports/2026-12-15.md](reports/2026-12-15.md)
+完整报告: [reports/2026-12-16.md](reports/2026-12-16.md)
 <!-- LATEST:END -->
 
 ## 筛查概况 Screening summary

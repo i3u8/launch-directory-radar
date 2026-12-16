@@ -1,0 +1,681 @@
+{
+ "date": "2026-12-16",
+ "sources_total": 478,
+ "sources_enabled": 197,
+ "sources_ok": 172,
+ "sources_failed": 25,
+ "failed_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "hyzenpro-com",
+  "madewithstack-com",
+  "promoteindex-com",
+  "agentsearchengine-app",
+  "agentsindex-ai",
+  "foundr-ai",
+  "verzeichnis4you-de",
+  "aiagentautomation-site",
+  "aier-im",
+  "aiimagetools-io",
+  "apprater-net",
+  "discoverly-tech",
+  "dowseai-com",
+  "humanornot-co",
+  "justbuildapps-com",
+  "listai-cc",
+  "nextweekai-com"
+ ],
+ "flagged_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "hyzenpro-com",
+  "madewithstack-com",
+  "promoteindex-com",
+  "agentsearchengine-app",
+  "foundr-ai",
+  "verzeichnis4you-de",
+  "aiagentautomation-site",
+  "aier-im",
+  "apprater-net",
+  "discoverly-tech",
+  "dowseai-com",
+  "humanornot-co",
+  "justbuildapps-com",
+  "listai-cc",
+  "nextweekai-com",
+  "openfuture-ai",
+  "phototoolfinder-com",
+  "tools-landin-page",
+  "trillionagent-com",
+  "webinhalt-de"
+ ],
+ "new_today": 1457,
+ "new_today_unique": 1371,
+ "ai_share_today": 0.22,
+ "ai_share_30d": 0.24,
+ "niche_terms": [
+  {
+   "term": "adverse event monitoring",
+   "count": 2,
+   "sources": 2,
+   "ratio": 99.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Pharmacovigilance Services in Malaysia",
+     "url": "https://directory6.org/listing/pharmacovigilance-services-in-malaysia-732376"
+    },
+    {
+     "name": "expert Pharmacovigilance Services in Malaysia",
+     "url": "https://aweblist.org/listing/expert-pharmacovigilance-services-in malaysia-985625"
+    }
+   ]
+  },
+  {
+   "term": "apex plastering render",
+   "count": 2,
+   "sources": 3,
+   "ratio": 99.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Apex Plastering & Render Aberdeen",
+     "url": "https://plasteringaberdeen.co.uk/"
+    },
+    {
+     "name": "Apex Plastering & Render Aberdeen Harling and render for hom",
+     "url": "https://thehackstack.com/s/plasteringaberdeen"
+    }
+   ]
+  },
+  {
+   "term": "california living trust",
+   "count": 2,
+   "sources": 3,
+   "ratio": 99.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Law Offices of Robert P. Bergman",
+     "url": "https://lawbob.com/"
+    },
+    {
+     "name": "Law Offices of Robert P. Bergman California living trusts, w",
+     "url": "https://thehackstack.com/s/lawbob"
+    }
+   ]
+  },
+  {
+   "term": "discoloration soften fine",
+   "count": 2,
+   "sources": 2,
+   "ratio": 99.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Revive Your Radiance: Laser Skin Rejuvenation in Hattiesburg",
+     "url": "https://directory6.org/listing/revive-your-radiance-laser-skin-rejuvenation-in-hattiesburg-ms-732379"
+    },
+    {
+     "name": "Revitalize Your Skin: SkinMedica Chemical Peels in Cincinnat",
+     "url": "https://huludirectory.com/listing/revitalize-your-skin-skinmedica-chemical-peels-in-cincinnati-oh-2267878"
+    }
+   ]
+  },
+  {
+   "term": "fragen sie sich",
+   "count": 2,
+   "sources": 2,
+   "ratio": 99.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Wie kann ich Lufthansa direkt kontaktieren?",
+     "url": "https://aweblist.org/listing/wie-kann-ich-lufthansa-direkt-kontaktieren-985618"
+    },
+    {
+     "name": "Wie kann ich Ryanair direkt kontaktieren?",
+     "url": "https://aweblist.org/listing/wie-kann-ich-ryanair-direkt-kontaktieren-985617"
+    }
+   ]
+  },
+  {
+   "term": "pet import guide",
+   "count": 2,
+   "sources": 2,
+   "ratio": 99.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Pet Import Guide",
+     "url": "https://zearches.com/site/travel-tourism/petimportguide-com-fc1eb23911"
+    },
+    {
+     "name": "Pet Import Guide Free pet import rules checker with printabl",
+     "url": "https://thehackstack.com/s/petimportguide"
+    }
+   ]
+  },
+  {
+   "term": "sunaina singh design",
+   "count": 2,
+   "sources": 2,
+   "ratio": 99.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Sunaina Singh Designs | Wedding Design & Decor",
+     "url": "https://exampledir.com/listing/sunaina-singh-designs-wedding-design-and-decor-319273"
+    },
+    {
+     "name": "Sunaina Singh Designs",
+     "url": "https://sunainasinghdesigns.com/"
+    }
+   ]
+  },
+  {
+   "term": "mine planning",
+   "count": 3,
+   "sources": 2,
+   "ratio": 149.3,
+   "new": true,
+   "examples": [
+    {
+     "name": "Shanvi Resources - Mineral Exploration & Mine Planning",
+     "url": "https://exampledir.com/listing/shanvi-resources--mineral-exploration-and-mine-planning-319280"
+    },
+    {
+     "name": "Shanvi Resources — Mineral Exploration Consultancy",
+     "url": "https://exampledir.com/listing/shanvi-resources-—-mineral-exploration-consultancy-319279"
+    },
+    {
+     "name": "Shanvi Resources",
+     "url": "https://shanviresources.com/"
+    }
+   ]
+  },
+  {
+   "term": "wedding design",
+   "count": 3,
+   "sources": 2,
+   "ratio": 149.3,
+   "new": true,
+   "examples": [
+    {
+     "name": "Weddings By Sunaina Singh",
+     "url": "https://exampledir.com/listing/weddings-by-sunaina-singh-319272"
+    },
+    {
+     "name": "Sunaina Singh Designs | Wedding Design & Decor",
+     "url": "https://exampledir.com/listing/sunaina-singh-designs-wedding-design-and-decor-319273"
+    },
+    {
+     "name": "Wedding Desi",
+     "url": "https://sunainasinghdesigns.com/"
+    }
+   ]
+  },
+  {
+   "term": "3d squishy",
+   "count": 2,
+   "sources": 2,
+   "ratio": 99.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "FUNI Games",
+     "url": "https://webrankdirectory.org/listing/funi-games"
+    },
+    {
+     "name": "SquishyLoop",
+     "url": "https://squishyloop.com/"
+    }
+   ]
+  },
+  {
+   "term": "animate friend",
+   "count": 2,
+   "sources": 2,
+   "ratio": 99.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Get Vector Animation",
+     "url": "https://getvectoranimation.com/"
+    },
+    {
+     "name": "Get Vector Animation Animate friends or pets together from s",
+     "url": "https://thehackstack.com/s/getvectoranimation"
+    }
+   ]
+  },
+  {
+   "term": "mid call",
+   "count": 2,
+   "sources": 2,
+   "ratio": 99.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Note to Self: Grounded Entity Memory for Conversational ASR",
+     "url": "https://arxiv.org/abs/2612.23471"
+    },
+    {
+     "name": "CallForMe",
+     "url": "https://auth.pitchwall.co/product/callforme"
+    }
+   ]
+  },
+  {
+   "term": "pasadena texa",
+   "count": 2,
+   "sources": 2,
+   "ratio": 99.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Texas Dental Implants",
+     "url": "https://texas-dental-implants.com/"
+    },
+    {
+     "name": "Michael Nugent DDS",
+     "url": "https://thepasadenatexasdentist.com/"
+    }
+   ]
+  },
+  {
+   "term": "tour operator",
+   "count": 9,
+   "sources": 2,
+   "ratio": 16.6,
+   "new": false,
+   "examples": [
+    {
+     "name": "Padua Travel Guide",
+     "url": "https://exampledir.com/listing/padua-travel-guide-319231"
+    },
+    {
+     "name": "Palermo Italy Travel Guide",
+     "url": "https://exampledir.com/listing/palermo-italy-travel-guide-319232"
+    },
+    {
+     "name": "Reykjavik Food Tours",
+     "url": "https://exampledir.com/listing/reykjavik-food-tours-319233"
+    }
+   ]
+  },
+  {
+   "term": "aberdeen managed",
+   "count": 2,
+   "sources": 3,
+   "ratio": 99.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Apex Services Aberdeen",
+     "url": "https://apexservicesaberdeen.co.uk/"
+    },
+    {
+     "name": "Apex Services Aberdeen Home improvements in Aberdeen, manage",
+     "url": "https://thehackstack.com/s/apexservicesaberdeen"
+    }
+   ]
+  }
+ ],
+ "new_terms": [
+  {
+   "term": "authority hsa requirement",
+   "count": 2,
+   "sources": 2,
+   "ratio": 99.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Pharmacovigilance Services in Malaysia",
+     "url": "https://directory6.org/listing/pharmacovigilance-services-in-malaysia-732376"
+    },
+    {
+     "name": "expert Pharmacovigilance Services in Malaysia",
+     "url": "https://aweblist.org/listing/expert-pharmacovigilance-services-in malaysia-985625"
+    }
+   ]
+  },
+  {
+   "term": "living trust will",
+   "count": 2,
+   "sources": 3,
+   "ratio": 99.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Law Offices of Robert P. Bergman",
+     "url": "https://lawbob.com/"
+    },
+    {
+     "name": "Law Offices of Robert P. Bergman California living trusts, w",
+     "url": "https://thehackstack.com/s/lawbob"
+    }
+   ]
+  },
+  {
+   "term": "plastering render aberdeen",
+   "count": 2,
+   "sources": 3,
+   "ratio": 99.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Apex Plastering & Render Aberdeen",
+     "url": "https://plasteringaberdeen.co.uk/"
+    },
+    {
+     "name": "Apex Plastering & Render Aberdeen Harling and render for hom",
+     "url": "https://thehackstack.com/s/plasteringaberdeen"
+    }
+   ]
+  },
+  {
+   "term": "soften fine line",
+   "count": 2,
+   "sources": 2,
+   "ratio": 99.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Revive Your Radiance: Laser Skin Rejuvenation in Hattiesburg",
+     "url": "https://directory6.org/listing/revive-your-radiance-laser-skin-rejuvenation-in-hattiesburg-ms-732379"
+    },
+    {
+     "name": "Revitalize Your Skin: SkinMedica Chemical Peels in Cincinnat",
+     "url": "https://huludirectory.com/listing/revitalize-your-skin-skinmedica-chemical-peels-in-cincinnati-oh-2267878"
+    }
+   ]
+  },
+  {
+   "term": "vielleicht fragen sie",
+   "count": 2,
+   "sources": 2,
+   "ratio": 99.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Wie kann ich Lufthansa direkt kontaktieren?",
+     "url": "https://aweblist.org/listing/wie-kann-ich-lufthansa-direkt-kontaktieren-985618"
+    },
+    {
+     "name": "Wie kann ich Ryanair direkt kontaktieren?",
+     "url": "https://aweblist.org/listing/wie-kann-ich-ryanair-direkt-kontaktieren-985617"
+    }
+   ]
+  },
+  {
+   "term": "shanvi resource",
+   "count": 3,
+   "sources": 2,
+   "ratio": 149.3,
+   "new": true,
+   "examples": [
+    {
+     "name": "Shanvi Resources",
+     "url": "https://exampledir.com/listing/shanvi-resources-319277"
+    },
+    {
+     "name": "Shanvi Resources - Mineral Exploration & Mine Planning",
+     "url": "https://exampledir.com/listing/shanvi-resources--mineral-exploration-and-mine-planning-319280"
+    },
+    {
+     "name": "Shanvi Resources — Mineral Exploration Consultancy",
+     "url": "https://exampledir.com/listing/shanvi-resources-—-mineral-exploration-consultancy-319279"
+    }
+   ]
+  },
+  {
+   "term": "sunaina singh",
+   "count": 3,
+   "sources": 2,
+   "ratio": 149.3,
+   "new": true,
+   "examples": [
+    {
+     "name": "Weddings By Sunaina Singh",
+     "url": "https://exampledir.com/listing/weddings-by-sunaina-singh-319272"
+    },
+    {
+     "name": "Sunaina Singh Designs | Wedding Design & Decor",
+     "url": "https://exampledir.com/listing/sunaina-singh-designs-wedding-design-and-decor-319273"
+    },
+    {
+     "name": "Sunaina Singh Designs",
+     "url": "https://sunainasinghdesigns.com/"
+    }
+   ]
+  },
+  {
+   "term": "pets together",
+   "count": 2,
+   "sources": 2,
+   "ratio": 99.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Get Vector Animation",
+     "url": "https://getvectoranimation.com/"
+    },
+    {
+     "name": "Get Vector Animation Animate friends or pets together from s",
+     "url": "https://thehackstack.com/s/getvectoranimation"
+    }
+   ]
+  },
+  {
+   "term": "apex roofing",
+   "count": 2,
+   "sources": 2,
+   "ratio": 99.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Apex Roofing Services",
+     "url": "https://apexroofingservices.co.uk/"
+    },
+    {
+     "name": "Apex Roofing Services Roofing for homes, landlords and comme",
+     "url": "https://thehackstack.com/s/apexroofingservices"
+    }
+   ]
+  },
+  {
+   "term": "blurry scratched",
+   "count": 2,
+   "sources": 2,
+   "ratio": 99.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "FixMyBarcode",
+     "url": "https://huludirectory.com/listing/fixmybarcode-2267831"
+    },
+    {
+     "name": "FixMyQR",
+     "url": "https://zearches.com/site/general/fixmyqr-com-c6a33d3a3e"
+    }
+   ]
+  }
+ ],
+ "clusters": [
+  {
+   "term": "mine planning",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Shanvi Resources",
+     "url": "https://shanviresources.com/"
+    },
+    {
+     "name": "Shanvi Resources — Mineral Exploration Consultancy",
+     "url": "https://exampledir.com/listing/shanvi-resources-—-mineral-exploration-consultancy-319279"
+    },
+    {
+     "name": "Shanvi Resources - Mineral Exploration & Mine Planning",
+     "url": "https://exampledir.com/listing/shanvi-resources--mineral-exploration-and-mine-planning-319280"
+    }
+   ]
+  },
+  {
+   "term": "sunaina singh",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Sunaina Singh Designs",
+     "url": "https://sunainasinghdesigns.com/"
+    },
+    {
+     "name": "Sunaina Singh Designs | Wedding Design & Decor",
+     "url": "https://exampledir.com/listing/sunaina-singh-designs-wedding-design-and-decor-319273"
+    },
+    {
+     "name": "Weddings By Sunaina Singh",
+     "url": "https://exampledir.com/listing/weddings-by-sunaina-singh-319272"
+    }
+   ]
+  },
+  {
+   "term": "wedding design",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Sunaina Singh Designs | Wedding Design & Decor",
+     "url": "https://exampledir.com/listing/sunaina-singh-designs-wedding-design-and-decor-319273"
+    },
+    {
+     "name": "Wedding Desi",
+     "url": "https://sunainasinghdesigns.com/"
+    },
+    {
+     "name": "Weddings By Sunaina Singh",
+     "url": "https://exampledir.com/listing/weddings-by-sunaina-singh-319272"
+    }
+   ]
+  },
+  {
+   "term": "tour operator",
+   "size": 9,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Padua Travel Guide",
+     "url": "https://exampledir.com/listing/padua-travel-guide-319231"
+    },
+    {
+     "name": "Palermo Italy Travel Guide",
+     "url": "https://exampledir.com/listing/palermo-italy-travel-guide-319232"
+    },
+    {
+     "name": "Reykjavik Food Tours",
+     "url": "https://exampledir.com/listing/reykjavik-food-tours-319233"
+    },
+    {
+     "name": "Thessaloniki Travel Guide",
+     "url": "https://exampledir.com/listing/thessaloniki-travel-guide-319234"
+    }
+   ]
+  },
+  {
+   "term": "steady trade",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Steady Trades Board Foot Calculator Estimate lumber board fe",
+     "url": "https://thehackstack.com/s/steadytrades-usefulgoodsco"
+    },
+    {
+     "name": "Steady Trades Carpet Cleaning Invoice & Estimate App",
+     "url": "https://usefulgoodsco.com/carpet-cleaning-invoice-estimate-app"
+    },
+    {
+     "name": "Steady Trades Pet Portrait Lesson Invoice Quote",
+     "url": "https://launchsignal.ai/l/steady-trades-pet-portrait-lesson-invoice-quote-"
+    }
+   ]
+  },
+  {
+   "term": "lead capture",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Flowzo.ai",
+     "url": "https://postlaunchkit.com/directory/flowzoai"
+    },
+    {
+     "name": "Phoenix Pulse",
+     "url": "https://launchingnext.com/s/phoenix-pulse/203730"
+    },
+    {
+     "name": "SoftSync",
+     "url": "https://softsync.ai/"
+    }
+   ]
+  },
+  {
+   "term": "dryer vent cleaning",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Air Duct And Dryer Vent Cleaning And Restoration",
+     "url": "https://aitoolseekers.com/tools/air-duct-and-dryer-vent-cleaning-and-restoration"
+    },
+    {
+     "name": "Air Duct And Dryer Vent Cleaning And Restoration.Md",
+     "url": "https://aitoolseekers.com/tools/air-duct-and-dryer-vent-cleaning-and-restoration.md"
+    },
+    {
+     "name": "Air Duct Dryer Vent Cleaning And Restoration",
+     "url": "https://launchsignal.ai/l/air-duct-dryer-vent-cleaning-and-restoration"
+    }
+   ]
+  },
+  {
+   "term": "decision model",
+   "size": 4,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Google Launches Gemini Decision 2: Faster Zero-Output-Token ",
+     "url": "https://intelligencebeat.com/news/google-launches-gemini-decision-2-model-decisions-api"
+    },
+    {
+     "name": "Nvidia enters the decision model race with an open-weight ch",
+     "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model"
+    },
+    {
+     "name": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for ",
+     "url": "https://marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model"
+    },
+    {
+     "name": "Reasoning Without Generation: Constraint Solving with a Froz",
+     "url": "https://arxiv.org/abs/2612.23085"
+    }
+   ]
+  }
+ ],
+ "signals": [
+  "小词「adverse event monitoring」今日 2 个产品/2 个目录：Pharmacovigilance Services in Malaysia、expert Pharmacovigilance Services in Malaysia",
+  "小词「apex plastering render」今日 2 个产品/3 个目录：Apex Plastering & Render Aberdeen、Apex Plastering & Render Aberdeen Harling and render for hom",
+  "小词「california living trust」今日 2 个产品/3 个目录：Law Offices of Robert P. Bergman、Law Offices of Robert P. Bergman California living trusts, w",
+  "同日小簇「mine planning」3 个相似产品：Shanvi Resources、Shanvi Resources — Mineral Exploration Consultancy、Shanvi Resources - Mineral Exploration & Mine Planning",
+  "同日小簇「sunaina singh」3 个相似产品：Sunaina Singh Designs、Sunaina Singh Designs | Wedding Design & Decor、Weddings By Sunaina Singh",
+  "跨目录同时出现：softsync.ai（4 个目录）",
+  "跨目录同时出现：ai-tattoo.org（3 个目录）"
+ ],
+ "repo": "https://github.com/i3u8/launch-directory-radar",
+ "report_url": "https://github.com/i3u8/launch-directory-radar/blob/main/reports/2026-12-16.md",
+ "niche_groups": "- 药物警戒与合规服务：adverse event monitoring、authority hsa requirement —— 为药企提供不良事件监测及法规合规方面的专业咨询服务\n- 本地家装与物业管理：apex plastering render、aberdeen managed、plastering render aberdeen —— 阿伯丁地区 plastering/render 施工及住宅综合管理服务\n- 遗嘱信托法律规划：california living trust、living trust will —— 加州遗嘱信托与遗产规划法律服务\n- 激光护肤与皮肤焕新：discoloration soften fine、soften fine line —— 激光焕肤、化学剥脱等淡化细纹与色素沉着的医美项目\n- 旅行指南与目的地服务：tour operator、fragen sie sich、vielleicht fragen sie —— 意大利/欧洲目的地旅行指南及航司联系方式查询\n- 婚礼设计与矿产勘探咨询：wedding design、sunaina singh design、mine planning、shanvi resource —— 婚礼视觉设计装饰，以及矿产勘探与矿山规划工程咨询"
+}
