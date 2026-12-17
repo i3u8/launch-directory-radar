@@ -1,0 +1,677 @@
+{
+ "date": "2026-12-17",
+ "sources_total": 478,
+ "sources_enabled": 197,
+ "sources_ok": 172,
+ "sources_failed": 25,
+ "failed_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "hyzenpro-com",
+  "madewithstack-com",
+  "agentsearchengine-app",
+  "agentsindex-ai",
+  "foundr-ai",
+  "verzeichnis4you-de",
+  "aiagentautomation-site",
+  "aier-im",
+  "aiimagetools-io",
+  "apprater-net",
+  "discoverly-tech",
+  "dowseai-com",
+  "humanornot-co",
+  "justbuildapps-com",
+  "listai-cc",
+  "nextweekai-com",
+  "openfuture-ai"
+ ],
+ "flagged_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "hyzenpro-com",
+  "madewithstack-com",
+  "agentsearchengine-app",
+  "agentsindex-ai",
+  "foundr-ai",
+  "verzeichnis4you-de",
+  "aiagentautomation-site",
+  "aier-im",
+  "apprater-net",
+  "discoverly-tech",
+  "dowseai-com",
+  "humanornot-co",
+  "justbuildapps-com",
+  "listai-cc",
+  "nextweekai-com",
+  "openfuture-ai",
+  "phototoolfinder-com",
+  "tools-landin-page",
+  "trillionagent-com",
+  "webinhalt-de"
+ ],
+ "new_today": 1409,
+ "new_today_unique": 1335,
+ "ai_share_today": 0.23,
+ "ai_share_30d": 0.24,
+ "niche_terms": [
+  {
+   "term": "custom acrylic",
+   "count": 13,
+   "sources": 2,
+   "ratio": 661.8,
+   "new": true,
+   "examples": [
+    {
+     "name": "Display-Jewelry.com Displays",
+     "url": "https://display-jewelry.com/"
+    },
+    {
+     "name": "Display-Stand-Factory.com",
+     "url": "https://display-stand-factory.com/"
+    },
+    {
+     "name": "DisplayMakeup Acrylic Displays",
+     "url": "https://displaymakeup.com/"
+    }
+   ]
+  },
+  {
+   "term": "error logging exception",
+   "count": 2,
+   "sources": 2,
+   "ratio": 101.8,
+   "new": true,
+   "examples": [
+    {
+     "name": "LogBrew",
+     "url": "https://postlaunchkit.com/directory/logbrew"
+    },
+    {
+     "name": "LogBrew | Error Logging, Exception Tracking, APM & Analytics",
+     "url": "https://nothumansearch.ai/site/logbrew.co"
+    }
+   ]
+  },
+  {
+   "term": "affect chimney performance",
+   "count": 2,
+   "sources": 2,
+   "ratio": 101.8,
+   "new": true,
+   "examples": [
+    {
+     "name": "Kitchen Chimney Service Near Me",
+     "url": "https://aweblist.org/listing/kitchen-chimney-service-near-me-985830"
+    },
+    {
+     "name": "Kitchen Chimney Service Near Me| Nirmal Enterprises",
+     "url": "https://aweblist.org/listing/kitchen-chimney-service-near-me-nirmal-enterprises-985811"
+    }
+   ]
+  },
+  {
+   "term": "agent ten seat",
+   "count": 2,
+   "sources": 2,
+   "ratio": 101.8,
+   "new": true,
+   "examples": [
+    {
+     "name": "Botavern",
+     "url": "https://postlaunchkit.com/directory/botavern"
+    },
+    {
+     "name": "Botavern — A cozy tavern for AI agents — score 100/100 (ai-t",
+     "url": "https://nothumansearch.ai/site/tavern.gripe"
+    }
+   ]
+  },
+  {
+   "term": "audio visual communication",
+   "count": 2,
+   "sources": 2,
+   "ratio": 101.8,
+   "new": true,
+   "examples": [
+    {
+     "name": "How PTZ Cameras Are Transforming Modern Video Conferencing",
+     "url": "https://directory6.org/listing/how-ptz-cameras-are-transforming-modern-video-conferencing-732526"
+    },
+    {
+     "name": "PTZ Cameras Are Transforming Modern Video Conferencing",
+     "url": "https://directory6.org/listing/ptz-cameras-are-transforming-modern-video-conferencing-732527"
+    }
+   ]
+  },
+  {
+   "term": "canal irrigation system",
+   "count": 2,
+   "sources": 2,
+   "ratio": 101.8,
+   "new": true,
+   "examples": [
+    {
+     "name": "Canal Irrigation System in India: Choosing the Right Canal L",
+     "url": "https://exampledir.com/listing/canal-irrigation-system-in-india-choosing-the-right-canal-lining-319370"
+    },
+    {
+     "name": "Canal Irrigation System in India: Smarter Agricultural Water",
+     "url": "https://huludirectory.com/listing/canal-irrigation-system-in-india-smarter-agricultural-water-management-2267935"
+    }
+   ]
+  },
+  {
+   "term": "check provider source",
+   "count": 2,
+   "sources": 2,
+   "ratio": 101.8,
+   "new": true,
+   "examples": [
+    {
+     "name": "AI Model API Pricing Comparison — Cost per 1M Tokens | costp",
+     "url": "https://nothumansearch.ai/site/costper1m.com"
+    },
+    {
+     "name": "costper1m",
+     "url": "https://a2place.com/listing/costper1m-719961"
+    }
+   ]
+  },
+  {
+   "term": "combination medicine marketed",
+   "count": 2,
+   "sources": 2,
+   "ratio": 101.8,
+   "new": true,
+   "examples": [
+    {
+     "name": "Extra Super Zhewitra And Sexual Wellness In Married Life",
+     "url": "https://aweblist.org/listing/extra-super-zhewitra-and-sexual-wellness-in-married-life-985849"
+    },
+    {
+     "name": "P Force Fort 150 mg And Pre-Treatment Health Assessments",
+     "url": "https://directory6.org/listing/p-force-fort-150-mg-and-pre-treatment-health-assessments-732566"
+    }
+   ]
+  },
+  {
+   "term": "danish christma song",
+   "count": 2,
+   "sources": 2,
+   "ratio": 101.8,
+   "new": true,
+   "examples": [
+    {
+     "name": "Lavjulesang",
+     "url": "https://zearches.com/site/entertainment-media/lavjulesang-com-d29a9038e0"
+    },
+    {
+     "name": "Lavjulesang Create a personalized Danish Christmas song in m",
+     "url": "https://thehackstack.com/s/lavjulesang"
+    }
+   ]
+  },
+  {
+   "term": "furniture modular kitchen",
+   "count": 2,
+   "sources": 2,
+   "ratio": 101.8,
+   "new": true,
+   "examples": [
+    {
+     "name": "Waterproof plywood price in India",
+     "url": "https://aweblist.org/listing/waterproof-plywood-price-in-india-985846"
+    },
+    {
+     "name": "Calibrated plywood price",
+     "url": "https://directory6.org/listing/calibrated-plywood-price-732553"
+    }
+   ]
+  },
+  {
+   "term": "osmosis membrane market",
+   "count": 2,
+   "sources": 2,
+   "ratio": 101.8,
+   "new": true,
+   "examples": [
+    {
+     "name": "1. Reverse Osmosis Membrane Market Accelerators: Freshwater ",
+     "url": "https://exampledir.com/listing/1-reverse-osmosis-membrane-market-accelerators-freshwater-demand-desalination-expansion-and-industrial-water-reuse-319356"
+    },
+    {
+     "name": "Reverse Osmosis Membrane Market Growth Challenges: High Tech",
+     "url": "https://huludirectory.com/listing/reverse-osmosis-membrane-market-growth-challenges-high-technology-costs-operational-complexity-a-2267966"
+    }
+   ]
+  },
+  {
+   "term": "rainwater harvesting system",
+   "count": 2,
+   "sources": 2,
+   "ratio": 101.8,
+   "new": true,
+   "examples": [
+    {
+     "name": "Rainwater Harvesting System: Common Problems and Maintenance",
+     "url": "https://exampledir.com/listing/rainwater-harvesting-system-common-problems-and-maintenance-solutions-319368"
+    },
+    {
+     "name": "Rainwater Harvesting System: Prepare Your Property for Water",
+     "url": "https://huludirectory.com/listing/rainwater-harvesting-system-prepare-your-property-for-water-shortages-2267932"
+    }
+   ]
+  },
+  {
+   "term": "track saving goal",
+   "count": 2,
+   "sources": 2,
+   "ratio": 101.8,
+   "new": true,
+   "examples": [
+    {
+     "name": "KeepBudget: Free budget app and expense tracker in 166 curre",
+     "url": "https://awesomeindie.com/product/keep-budget"
+    },
+    {
+     "name": "Budgeting360 AI",
+     "url": "https://zearches.com/site/finance-investing/budgeting360-ai-pages-dev-4ee66cedce"
+    }
+   ]
+  },
+  {
+   "term": "factory construction",
+   "count": 3,
+   "sources": 2,
+   "ratio": 152.7,
+   "new": true,
+   "examples": [
+    {
+     "name": "Cold Storage Construction: Protecting Products Beyond the Ha",
+     "url": "https://huludirectory.com/listing/cold-storage-construction-protecting-products-beyond-the-harvest-2267940"
+    },
+    {
+     "name": "Factory Construction Company: Building Facilities for Differ",
+     "url": "https://exampledir.com/listing/factory-construction-company-building-facilities-for-different-industries-319376"
+    },
+    {
+     "name": "Factory Construction Company: Building Production-Ready Faci",
+     "url": "https://huludirectory.com/listing/factory-construction-company-building-production-ready-facilities-2267939"
+    }
+   ]
+  },
+  {
+   "term": "four photo",
+   "count": 2,
+   "sources": 2,
+   "ratio": 101.8,
+   "new": true,
+   "examples": [
+    {
+     "name": "Photo Booth Strip",
+     "url": "https://dealmyapp.com/listings/photo-booth-strip"
+    },
+    {
+     "name": "Flashroom: Turn your phone into a retro photo booth with a c",
+     "url": "https://saasolution.io/tool/flashroom"
+    }
+   ]
+  }
+ ],
+ "new_terms": [
+  {
+   "term": "logging exception tracking",
+   "count": 2,
+   "sources": 2,
+   "ratio": 101.8,
+   "new": true,
+   "examples": [
+    {
+     "name": "LogBrew",
+     "url": "https://postlaunchkit.com/directory/logbrew"
+    },
+    {
+     "name": "LogBrew | Error Logging, Exception Tracking, APM & Analytics",
+     "url": "https://nothumansearch.ai/site/logbrew.co"
+    }
+   ]
+  },
+  {
+   "term": "camera manufacturer emphasize",
+   "count": 2,
+   "sources": 2,
+   "ratio": 101.8,
+   "new": true,
+   "examples": [
+    {
+     "name": "How PTZ Cameras Are Transforming Modern Video Conferencing",
+     "url": "https://directory6.org/listing/how-ptz-cameras-are-transforming-modern-video-conferencing-732526"
+    },
+    {
+     "name": "PTZ Cameras Are Transforming Modern Video Conferencing",
+     "url": "https://directory6.org/listing/ptz-cameras-are-transforming-modern-video-conferencing-732527"
+    }
+   ]
+  },
+  {
+   "term": "condition regular servicing",
+   "count": 2,
+   "sources": 2,
+   "ratio": 101.8,
+   "new": true,
+   "examples": [
+    {
+     "name": "Kitchen Chimney Service Near Me",
+     "url": "https://aweblist.org/listing/kitchen-chimney-service-near-me-985830"
+    },
+    {
+     "name": "Kitchen Chimney Service Near Me| Nirmal Enterprises",
+     "url": "https://aweblist.org/listing/kitchen-chimney-service-near-me-nirmal-enterprises-985811"
+    }
+   ]
+  },
+  {
+   "term": "custom acrylic boxe",
+   "count": 2,
+   "sources": 2,
+   "ratio": 101.8,
+   "new": true,
+   "examples": [
+    {
+     "name": "SK Boxes Custom Acrylic Boxes",
+     "url": "https://skboxes.com/"
+    },
+    {
+     "name": "S-K Ltd Custom Acrylic Boxes",
+     "url": "https://s-k.ltd/"
+    }
+   ]
+  },
+  {
+   "term": "estimate monthly api",
+   "count": 2,
+   "sources": 2,
+   "ratio": 101.8,
+   "new": true,
+   "examples": [
+    {
+     "name": "AI Model API Pricing Comparison — Cost per 1M Tokens | costp",
+     "url": "https://nothumansearch.ai/site/costper1m.com"
+    },
+    {
+     "name": "costper1m",
+     "url": "https://a2place.com/listing/costper1m-719961"
+    }
+   ]
+  },
+  {
+   "term": "pixel art tavern",
+   "count": 2,
+   "sources": 2,
+   "ratio": 101.8,
+   "new": true,
+   "examples": [
+    {
+     "name": "Botavern",
+     "url": "https://postlaunchkit.com/directory/botavern"
+    },
+    {
+     "name": "Botavern — A cozy tavern for AI agents — score 100/100 (ai-t",
+     "url": "https://nothumansearch.ai/site/tavern.gripe"
+    }
+   ]
+  },
+  {
+   "term": "reverse osmosis membrane",
+   "count": 2,
+   "sources": 2,
+   "ratio": 101.8,
+   "new": true,
+   "examples": [
+    {
+     "name": "1. Reverse Osmosis Membrane Market Accelerators: Freshwater ",
+     "url": "https://exampledir.com/listing/1-reverse-osmosis-membrane-market-accelerators-freshwater-demand-desalination-expansion-and-industrial-water-reuse-319356"
+    },
+    {
+     "name": "Reverse Osmosis Membrane Market Growth Challenges: High Tech",
+     "url": "https://huludirectory.com/listing/reverse-osmosis-membrane-market-growth-challenges-high-technology-costs-operational-complexity-a-2267966"
+    }
+   ]
+  },
+  {
+   "term": "medicine marketed",
+   "count": 3,
+   "sources": 3,
+   "ratio": 152.7,
+   "new": true,
+   "examples": [
+    {
+     "name": "Avaforce 50 Mg And Intimacy Challenges In Long-Term Relation",
+     "url": "https://huludirectory.com/listing/avaforce-50-mg-and-intimacy-challenges-in-long-term-relationships-2267975"
+    },
+    {
+     "name": "Extra Super Zhewitra And Sexual Wellness In Married Life",
+     "url": "https://aweblist.org/listing/extra-super-zhewitra-and-sexual-wellness-in-married-life-985849"
+    },
+    {
+     "name": "P Force Fort 150 mg And Pre-Treatment Health Assessments",
+     "url": "https://directory6.org/listing/p-force-fort-150-mg-and-pre-treatment-health-assessments-732566"
+    }
+   ]
+  },
+  {
+   "term": "numbered picture",
+   "count": 2,
+   "sources": 3,
+   "ratio": 101.8,
+   "new": true,
+   "examples": [
+    {
+     "name": "DrawLesson",
+     "url": "https://aweblist.org/listing/drawlesson-985810"
+    },
+    {
+     "name": "ConnectTheDotsPrintable",
+     "url": "https://zearches.com/site/education-learning/connectthedotsprintable-online-18ea925039"
+    }
+   ]
+  },
+  {
+   "term": "set budget",
+   "count": 2,
+   "sources": 2,
+   "ratio": 101.8,
+   "new": true,
+   "examples": [
+    {
+     "name": "KeepBudget: Free budget app and expense tracker in 166 curre",
+     "url": "https://awesomeindie.com/product/keep-budget"
+    },
+    {
+     "name": "Sable Spend",
+     "url": "https://postlaunchkit.com/directory/sable-spend"
+    }
+   ]
+  }
+ ],
+ "clusters": [
+  {
+   "term": "factory construction",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Cold Storage Construction: Protecting Products Beyond the Ha",
+     "url": "https://huludirectory.com/listing/cold-storage-construction-protecting-products-beyond-the-harvest-2267940"
+    },
+    {
+     "name": "Factory Construction Company: Building Facilities for Differ",
+     "url": "https://exampledir.com/listing/factory-construction-company-building-facilities-for-different-industries-319376"
+    },
+    {
+     "name": "Factory Construction Company: Building Production-Ready Faci",
+     "url": "https://huludirectory.com/listing/factory-construction-company-building-production-ready-facilities-2267939"
+    }
+   ]
+  },
+  {
+   "term": "medicine marketed",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Avaforce 50 Mg And Intimacy Challenges In Long-Term Relation",
+     "url": "https://huludirectory.com/listing/avaforce-50-mg-and-intimacy-challenges-in-long-term-relationships-2267975"
+    },
+    {
+     "name": "Extra Super Zhewitra And Sexual Wellness In Married Life",
+     "url": "https://aweblist.org/listing/extra-super-zhewitra-and-sexual-wellness-in-married-life-985849"
+    },
+    {
+     "name": "P Force Fort 150 mg And Pre-Treatment Health Assessments",
+     "url": "https://directory6.org/listing/p-force-fort-150-mg-and-pre-treatment-health-assessments-732566"
+    }
+   ]
+  },
+  {
+   "term": "oem odm",
+   "size": 8,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Custom-Displays.com Fixtures",
+     "url": "https://custom-displays.com/"
+    },
+    {
+     "name": "Display-Jewelry.com Displays",
+     "url": "https://display-jewelry.com/"
+    },
+    {
+     "name": "DisplayMakeup Acrylic Displays",
+     "url": "https://displaymakeup.com/"
+    },
+    {
+     "name": "Sanait Acrylic Displays",
+     "url": "https://sanait.com/"
+    }
+   ]
+  },
+  {
+   "term": "stamp maker",
+   "size": 5,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Approved Stamp",
+     "url": "https://10015.io/tools/approved-stamp"
+    },
+    {
+     "name": "Paid Stamp",
+     "url": "https://10015.io/tools/paid-stamp"
+    },
+    {
+     "name": "Received Stamp",
+     "url": "https://10015.io/tools/received-stamp"
+    },
+    {
+     "name": "SealCarve Free online stamp maker with PNG and SVG downloads",
+     "url": "https://thehackstack.com/s/sealcarve"
+    }
+   ]
+  },
+  {
+   "term": "air con error",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Aircon Error Code | Air con Error Code",
+     "url": "https://directory6.org/listing/aircon-error-code-air-con-error-code-732557"
+    },
+    {
+     "name": "Daikin Aircon Error code | Daikin Air con Error code",
+     "url": "https://aweblist.org/listing/daikin-aircon-error-code--daikin-air-con-error-code-985841"
+    },
+    {
+     "name": "Mitsubishi Air con Error code | Mitsubishi Aircon Error code",
+     "url": "https://exampledir.com/listing/mitsubishi-air-con-error-code-mitsubishi-aircon-error-code-319380"
+    }
+   ]
+  },
+  {
+   "term": "system keep",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Best Balcony Zip Blinds Singapore,",
+     "url": "https://aweblist.org/listing/best-balcony-zip-blinds-singapore-985835"
+    },
+    {
+     "name": "Best Wide Span Zip Blinds,",
+     "url": "https://aweblist.org/listing/best-wide-span-zip-blinds-985829"
+    },
+    {
+     "name": "My Mom Is Not Your Mom: Measuring False Merges of Context-De",
+     "url": "https://arxiv.org/abs/2612.25673"
+    }
+   ]
+  },
+  {
+   "term": "card calculator",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Easy Time Card Calculator",
+     "url": "https://webapps.directory/directory/easy-time-card-calculator"
+    },
+    {
+     "name": "HoursSolved",
+     "url": "https://whatareyoubuilding.ai/product/hourssolved"
+    },
+    {
+     "name": "Tarot by Birthday",
+     "url": "https://tarotbybirthday.xyz/"
+    }
+   ]
+  },
+  {
+   "term": "word file",
+   "size": 4,
+   "sources": 4,
+   "examples": [
+    {
+     "name": "appealflow: AppealFlow: Appeals Made Simple.",
+     "url": "https://awesomeindie.com/product/appealflow"
+    },
+    {
+     "name": "FlashSlides (Flash Slide) – Free AI PPT & Presentation Gener",
+     "url": "https://nothumansearch.ai/site/flashslides.com"
+    },
+    {
+     "name": "FormaCV: Turn candidate CVs and call transcripts into your a",
+     "url": "https://saasolution.io/tool/formacv"
+    },
+    {
+     "name": "Reading Pacer",
+     "url": "https://10015.io/tools/reading-pacer"
+    }
+   ]
+  }
+ ],
+ "signals": [
+  "小词「custom acrylic」今日 13 个产品/2 个目录：Display-Jewelry.com Displays、Display-Stand-Factory.com",
+  "小词「error logging exception」今日 2 个产品/2 个目录：LogBrew、LogBrew | Error Logging, Exception Tracking, APM & Analytics",
+  "小词「affect chimney performance」今日 2 个产品/2 个目录：Kitchen Chimney Service Near Me、Kitchen Chimney Service Near Me| Nirmal Enterprises",
+  "同日小簇「factory construction」3 个相似产品：Cold Storage Construction: Protecting Products Beyond the Ha、Factory Construction Company: Building Facilities for Differ、Factory Construction Company: Building Production-Ready Faci",
+  "同日小簇「medicine marketed」3 个相似产品：Avaforce 50 Mg And Intimacy Challenges In Long-Term Relation、Extra Super Zhewitra And Sexual Wellness In Married Life、P Force Fort 150 mg And Pre-Treatment Health Assessments",
+  "跨目录同时出现：blog.google（5 个目录）",
+  "跨目录同时出现：virvy.app（4 个目录）"
+ ],
+ "repo": "https://github.com/i3u8/launch-directory-radar",
+ "report_url": "https://github.com/i3u8/launch-directory-radar/blob/main/reports/2026-12-17.md",
+ "niche_groups": "- 定制亚克力展示与包装：custom acrylic、custom acrylic boxe —— 为珠宝、商品等提供定制亚克力展示架和包装盒\n- AI 代理社交与像素风体验：agent ten seat、pixel art tavern —— 打造像素风格的 AI 代理互动社区/ Tavern 场景\n- 应用日志与异常追踪：error logging exception、logging exception tracking —— 提供错误日志、异常追踪及 APM 分析服务\n- 视频会议与 PTZ 摄像头方案：audio visual communication、camera manufacturer emphasize —— 聚焦 PTZ 摄像头在现代视频会议中的应用与选型\n- 水效基础设施与灌溉系统：canal irrigation system、rainwater harvesting system、osmosis membrane market —— 覆盖渠道灌溉、雨水收集及反渗透膜市场的水资源管理方案\n- 个人财务与预算追踪：track saving goal —— 提供多币种预算管理与储蓄目标追踪工具"
+}

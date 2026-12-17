@@ -1,27 +1,27 @@
-# 每日目录雷达 2026-12-16
+# 每日目录雷达 2026-12-17
 
-- 监控目录 197 / 筛查目录 478；今日成功 172，失败 25；连续失败预警：canadawebdir-com, canadiandirectory-org, sitelike-org, hyzenpro-com, madewithstack-com, promoteindex-com, agentsearchengine-app, foundr-ai, verzeichnis4you-de, aiagentautomation-site, aier-im, apprater-net, discoverly-tech, dowseai-com, humanornot-co, justbuildapps-com, listai-cc, nextweekai-com, openfuture-ai, phototoolfinder-com, tools-landin-page, trillionagent-com, webinhalt-de
-- 今日新增条目 **1457**（去重后 1371）；7 天基线 8743，30 天基线 34109
-- 语料 67648 个产品；出现率超过阈值的泛词与 `generic_terms.txt` 中的大词已被抑制。AI 相关占比：今日 0.22，30天 0.24
+- 监控目录 197 / 筛查目录 478；今日成功 172，失败 25；连续失败预警：canadawebdir-com, canadiandirectory-org, sitelike-org, hyzenpro-com, madewithstack-com, agentsearchengine-app, agentsindex-ai, foundr-ai, verzeichnis4you-de, aiagentautomation-site, aier-im, apprater-net, discoverly-tech, dowseai-com, humanornot-co, justbuildapps-com, listai-cc, nextweekai-com, openfuture-ai, phototoolfinder-com, tools-landin-page, trillionagent-com, webinhalt-de
+- 今日新增条目 **1409**（去重后 1335）；7 天基线 8826，30 天基线 33980
+- 语料 68716 个产品；出现率超过阈值的泛词与 `generic_terms.txt` 中的大词已被抑制。AI 相关占比：今日 0.23，30天 0.24
 
 ## 微赛道归纳（LLM）
 
-- 药物警戒与合规服务：adverse event monitoring、authority hsa requirement —— 为药企提供不良事件监测及法规合规方面的专业咨询服务
-- 本地家装与物业管理：apex plastering render、aberdeen managed、plastering render aberdeen —— 阿伯丁地区 plastering/render 施工及住宅综合管理服务
-- 遗嘱信托法律规划：california living trust、living trust will —— 加州遗嘱信托与遗产规划法律服务
-- 激光护肤与皮肤焕新：discoloration soften fine、soften fine line —— 激光焕肤、化学剥脱等淡化细纹与色素沉着的医美项目
-- 旅行指南与目的地服务：tour operator、fragen sie sich、vielleicht fragen sie —— 意大利/欧洲目的地旅行指南及航司联系方式查询
-- 婚礼设计与矿产勘探咨询：wedding design、sunaina singh design、mine planning、shanvi resource —— 婚礼视觉设计装饰，以及矿产勘探与矿山规划工程咨询
+- 定制亚克力展示与包装：custom acrylic、custom acrylic boxe —— 为珠宝、商品等提供定制亚克力展示架和包装盒
+- AI 代理社交与像素风体验：agent ten seat、pixel art tavern —— 打造像素风格的 AI 代理互动社区/ Tavern 场景
+- 应用日志与异常追踪：error logging exception、logging exception tracking —— 提供错误日志、异常追踪及 APM 分析服务
+- 视频会议与 PTZ 摄像头方案：audio visual communication、camera manufacturer emphasize —— 聚焦 PTZ 摄像头在现代视频会议中的应用与选型
+- 水效基础设施与灌溉系统：canal irrigation system、rainwater harvesting system、osmosis membrane market —— 覆盖渠道灌溉、雨水收集及反渗透膜市场的水资源管理方案
+- 个人财务与预算追踪：track saving goal —— 提供多币种预算管理与储蓄目标追踪工具
 
 ## 信号 Signals
 
-- 小词「adverse event monitoring」今日 2 个产品/2 个目录：Pharmacovigilance Services in Malaysia、expert Pharmacovigilance Services in Malaysia
-- 小词「apex plastering render」今日 2 个产品/3 个目录：Apex Plastering & Render Aberdeen、Apex Plastering & Render Aberdeen Harling and render for hom
-- 小词「california living trust」今日 2 个产品/3 个目录：Law Offices of Robert P. Bergman、Law Offices of Robert P. Bergman California living trusts, w
-- 同日小簇「mine planning」3 个相似产品：Shanvi Resources、Shanvi Resources — Mineral Exploration Consultancy、Shanvi Resources - Mineral Exploration & Mine Planning
-- 同日小簇「sunaina singh」3 个相似产品：Sunaina Singh Designs、Sunaina Singh Designs | Wedding Design & Decor、Weddings By Sunaina Singh
-- 跨目录同时出现：softsync.ai（4 个目录）
-- 跨目录同时出现：ai-tattoo.org（3 个目录）
+- 小词「custom acrylic」今日 13 个产品/2 个目录：Display-Jewelry.com Displays、Display-Stand-Factory.com
+- 小词「error logging exception」今日 2 个产品/2 个目录：LogBrew、LogBrew | Error Logging, Exception Tracking, APM & Analytics
+- 小词「affect chimney performance」今日 2 个产品/2 个目录：Kitchen Chimney Service Near Me、Kitchen Chimney Service Near Me| Nirmal Enterprises
+- 同日小簇「factory construction」3 个相似产品：Cold Storage Construction: Protecting Products Beyond the Ha、Factory Construction Company: Building Facilities for Differ、Factory Construction Company: Building Production-Ready Faci
+- 同日小簇「medicine marketed」3 个相似产品：Avaforce 50 Mg And Intimacy Challenges In Long-Term Relation、Extra Super Zhewitra And Sexual Wellness In Married Life、P Force Fort 150 mg And Pre-Treatment Health Assessments
+- 跨目录同时出现：blog.google（5 个目录）
+- 跨目录同时出现：virvy.app（4 个目录）
 
 ## 聚焦小词 Top 15
 
@@ -29,75 +29,75 @@
 
 | # | 词 | 今日 | 目录数 | vs30d | 示例产品 |
 |---|---|---|---|---|---|
-| 1 | **adverse event monitoring** | 2 | 2 | 🆕 | [Pharmacovigilance Services in Malaysia](https://directory6.org/listing/pharmacovigilance-services-in-malaysia-732376)；[expert Pharmacovigilance Services in Malaysia](https://aweblist.org/listing/expert-pharmacovigilance-services-in malaysia-985625) |
-| 2 | **apex plastering render** | 2 | 3 | 🆕 | [Apex Plastering & Render Aberdeen](https://plasteringaberdeen.co.uk/)；[Apex Plastering & Render Aberdeen Harling and render for hom](https://thehackstack.com/s/plasteringaberdeen) |
-| 3 | **california living trust** | 2 | 3 | 🆕 | [Law Offices of Robert P. Bergman](https://lawbob.com/)；[Law Offices of Robert P. Bergman California living trusts, w](https://thehackstack.com/s/lawbob) |
-| 4 | **discoloration soften fine** | 2 | 2 | 🆕 | [Revive Your Radiance: Laser Skin Rejuvenation in Hattiesburg](https://directory6.org/listing/revive-your-radiance-laser-skin-rejuvenation-in-hattiesburg-ms-732379)；[Revitalize Your Skin: SkinMedica Chemical Peels in Cincinnat](https://huludirectory.com/listing/revitalize-your-skin-skinmedica-chemical-peels-in-cincinnati-oh-2267878) |
-| 5 | **fragen sie sich** | 2 | 2 | 🆕 | [Wie kann ich Lufthansa direkt kontaktieren?](https://aweblist.org/listing/wie-kann-ich-lufthansa-direkt-kontaktieren-985618)；[Wie kann ich Ryanair direkt kontaktieren?](https://aweblist.org/listing/wie-kann-ich-ryanair-direkt-kontaktieren-985617) |
-| 6 | **pet import guide** | 2 | 2 | 🆕 | [Pet Import Guide](https://zearches.com/site/travel-tourism/petimportguide-com-fc1eb23911)；[Pet Import Guide Free pet import rules checker with printabl](https://thehackstack.com/s/petimportguide) |
-| 7 | **sunaina singh design** | 2 | 2 | 🆕 | [Sunaina Singh Designs | Wedding Design & Decor](https://exampledir.com/listing/sunaina-singh-designs-wedding-design-and-decor-319273)；[Sunaina Singh Designs](https://sunainasinghdesigns.com/) |
-| 8 | **mine planning** | 3 | 2 | 🆕 | [Shanvi Resources - Mineral Exploration & Mine Planning](https://exampledir.com/listing/shanvi-resources--mineral-exploration-and-mine-planning-319280)；[Shanvi Resources — Mineral Exploration Consultancy](https://exampledir.com/listing/shanvi-resources-—-mineral-exploration-consultancy-319279)；[Shanvi Resources](https://shanviresources.com/) |
-| 9 | **wedding design** | 3 | 2 | 🆕 | [Weddings By Sunaina Singh](https://exampledir.com/listing/weddings-by-sunaina-singh-319272)；[Sunaina Singh Designs | Wedding Design & Decor](https://exampledir.com/listing/sunaina-singh-designs-wedding-design-and-decor-319273)；[Wedding Desi](https://sunainasinghdesigns.com/) |
-| 10 | **3d squishy** | 2 | 2 | 🆕 | [FUNI Games](https://webrankdirectory.org/listing/funi-games)；[SquishyLoop](https://squishyloop.com/) |
-| 11 | **animate friend** | 2 | 2 | 🆕 | [Get Vector Animation](https://getvectoranimation.com/)；[Get Vector Animation Animate friends or pets together from s](https://thehackstack.com/s/getvectoranimation) |
-| 12 | **mid call** | 2 | 2 | 🆕 | [Note to Self: Grounded Entity Memory for Conversational ASR](https://arxiv.org/abs/2612.23471)；[CallForMe](https://auth.pitchwall.co/product/callforme) |
-| 13 | **pasadena texa** | 2 | 2 | 🆕 | [Texas Dental Implants](https://texas-dental-implants.com/)；[Michael Nugent DDS](https://thepasadenatexasdentist.com/) |
-| 14 | **tour operator** | 9 | 2 | 16.6x | [Padua Travel Guide](https://exampledir.com/listing/padua-travel-guide-319231)；[Palermo Italy Travel Guide](https://exampledir.com/listing/palermo-italy-travel-guide-319232)；[Reykjavik Food Tours](https://exampledir.com/listing/reykjavik-food-tours-319233) |
-| 15 | **aberdeen managed** | 2 | 3 | 🆕 | [Apex Services Aberdeen](https://apexservicesaberdeen.co.uk/)；[Apex Services Aberdeen Home improvements in Aberdeen, manage](https://thehackstack.com/s/apexservicesaberdeen) |
+| 1 | **custom acrylic** | 13 | 2 | 🆕 | [Display-Jewelry.com Displays](https://display-jewelry.com/)；[Display-Stand-Factory.com](https://display-stand-factory.com/)；[DisplayMakeup Acrylic Displays](https://displaymakeup.com/) |
+| 2 | **error logging exception** | 2 | 2 | 🆕 | [LogBrew](https://postlaunchkit.com/directory/logbrew)；[LogBrew | Error Logging, Exception Tracking, APM & Analytics](https://nothumansearch.ai/site/logbrew.co) |
+| 3 | **affect chimney performance** | 2 | 2 | 🆕 | [Kitchen Chimney Service Near Me](https://aweblist.org/listing/kitchen-chimney-service-near-me-985830)；[Kitchen Chimney Service Near Me| Nirmal Enterprises](https://aweblist.org/listing/kitchen-chimney-service-near-me-nirmal-enterprises-985811) |
+| 4 | **agent ten seat** | 2 | 2 | 🆕 | [Botavern](https://postlaunchkit.com/directory/botavern)；[Botavern — A cozy tavern for AI agents — score 100/100 (ai-t](https://nothumansearch.ai/site/tavern.gripe) |
+| 5 | **audio visual communication** | 2 | 2 | 🆕 | [How PTZ Cameras Are Transforming Modern Video Conferencing](https://directory6.org/listing/how-ptz-cameras-are-transforming-modern-video-conferencing-732526)；[PTZ Cameras Are Transforming Modern Video Conferencing](https://directory6.org/listing/ptz-cameras-are-transforming-modern-video-conferencing-732527) |
+| 6 | **canal irrigation system** | 2 | 2 | 🆕 | [Canal Irrigation System in India: Choosing the Right Canal L](https://exampledir.com/listing/canal-irrigation-system-in-india-choosing-the-right-canal-lining-319370)；[Canal Irrigation System in India: Smarter Agricultural Water](https://huludirectory.com/listing/canal-irrigation-system-in-india-smarter-agricultural-water-management-2267935) |
+| 7 | **check provider source** | 2 | 2 | 🆕 | [AI Model API Pricing Comparison — Cost per 1M Tokens | costp](https://nothumansearch.ai/site/costper1m.com)；[costper1m](https://a2place.com/listing/costper1m-719961) |
+| 8 | **combination medicine marketed** | 2 | 2 | 🆕 | [Extra Super Zhewitra And Sexual Wellness In Married Life](https://aweblist.org/listing/extra-super-zhewitra-and-sexual-wellness-in-married-life-985849)；[P Force Fort 150 mg And Pre-Treatment Health Assessments](https://directory6.org/listing/p-force-fort-150-mg-and-pre-treatment-health-assessments-732566) |
+| 9 | **danish christma song** | 2 | 2 | 🆕 | [Lavjulesang](https://zearches.com/site/entertainment-media/lavjulesang-com-d29a9038e0)；[Lavjulesang Create a personalized Danish Christmas song in m](https://thehackstack.com/s/lavjulesang) |
+| 10 | **furniture modular kitchen** | 2 | 2 | 🆕 | [Waterproof plywood price in India](https://aweblist.org/listing/waterproof-plywood-price-in-india-985846)；[Calibrated plywood price](https://directory6.org/listing/calibrated-plywood-price-732553) |
+| 11 | **osmosis membrane market** | 2 | 2 | 🆕 | [1. Reverse Osmosis Membrane Market Accelerators: Freshwater ](https://exampledir.com/listing/1-reverse-osmosis-membrane-market-accelerators-freshwater-demand-desalination-expansion-and-industrial-water-reuse-319356)；[Reverse Osmosis Membrane Market Growth Challenges: High Tech](https://huludirectory.com/listing/reverse-osmosis-membrane-market-growth-challenges-high-technology-costs-operational-complexity-a-2267966) |
+| 12 | **rainwater harvesting system** | 2 | 2 | 🆕 | [Rainwater Harvesting System: Common Problems and Maintenance](https://exampledir.com/listing/rainwater-harvesting-system-common-problems-and-maintenance-solutions-319368)；[Rainwater Harvesting System: Prepare Your Property for Water](https://huludirectory.com/listing/rainwater-harvesting-system-prepare-your-property-for-water-shortages-2267932) |
+| 13 | **track saving goal** | 2 | 2 | 🆕 | [KeepBudget: Free budget app and expense tracker in 166 curre](https://awesomeindie.com/product/keep-budget)；[Budgeting360 AI](https://zearches.com/site/finance-investing/budgeting360-ai-pages-dev-4ee66cedce) |
+| 14 | **factory construction** | 3 | 2 | 🆕 | [Cold Storage Construction: Protecting Products Beyond the Ha](https://huludirectory.com/listing/cold-storage-construction-protecting-products-beyond-the-harvest-2267940)；[Factory Construction Company: Building Facilities for Differ](https://exampledir.com/listing/factory-construction-company-building-facilities-for-different-industries-319376)；[Factory Construction Company: Building Production-Ready Faci](https://huludirectory.com/listing/factory-construction-company-building-production-ready-facilities-2267939) |
+| 15 | **four photo** | 2 | 2 | 🆕 | [Photo Booth Strip](https://dealmyapp.com/listings/photo-booth-strip)；[Flashroom: Turn your phone into a retro photo booth with a c](https://saasolution.io/tool/flashroom) |
 
 ## 新出现的词 New terms（30 天基线中从未出现）
 
-- **authority hsa requirement** × 2（2 个目录）：[Pharmacovigilance Services in Malaysia](https://directory6.org/listing/pharmacovigilance-services-in-malaysia-732376)；[expert Pharmacovigilance Services in Malaysia](https://aweblist.org/listing/expert-pharmacovigilance-services-in malaysia-985625)
-- **living trust will** × 2（3 个目录）：[Law Offices of Robert P. Bergman](https://lawbob.com/)；[Law Offices of Robert P. Bergman California living trusts, w](https://thehackstack.com/s/lawbob)
-- **plastering render aberdeen** × 2（3 个目录）：[Apex Plastering & Render Aberdeen](https://plasteringaberdeen.co.uk/)；[Apex Plastering & Render Aberdeen Harling and render for hom](https://thehackstack.com/s/plasteringaberdeen)
-- **soften fine line** × 2（2 个目录）：[Revive Your Radiance: Laser Skin Rejuvenation in Hattiesburg](https://directory6.org/listing/revive-your-radiance-laser-skin-rejuvenation-in-hattiesburg-ms-732379)；[Revitalize Your Skin: SkinMedica Chemical Peels in Cincinnat](https://huludirectory.com/listing/revitalize-your-skin-skinmedica-chemical-peels-in-cincinnati-oh-2267878)
-- **vielleicht fragen sie** × 2（2 个目录）：[Wie kann ich Lufthansa direkt kontaktieren?](https://aweblist.org/listing/wie-kann-ich-lufthansa-direkt-kontaktieren-985618)；[Wie kann ich Ryanair direkt kontaktieren?](https://aweblist.org/listing/wie-kann-ich-ryanair-direkt-kontaktieren-985617)
-- **shanvi resource** × 3（2 个目录）：[Shanvi Resources](https://exampledir.com/listing/shanvi-resources-319277)；[Shanvi Resources - Mineral Exploration & Mine Planning](https://exampledir.com/listing/shanvi-resources--mineral-exploration-and-mine-planning-319280)；[Shanvi Resources — Mineral Exploration Consultancy](https://exampledir.com/listing/shanvi-resources-—-mineral-exploration-consultancy-319279)
-- **sunaina singh** × 3（2 个目录）：[Weddings By Sunaina Singh](https://exampledir.com/listing/weddings-by-sunaina-singh-319272)；[Sunaina Singh Designs | Wedding Design & Decor](https://exampledir.com/listing/sunaina-singh-designs-wedding-design-and-decor-319273)；[Sunaina Singh Designs](https://sunainasinghdesigns.com/)
-- **pets together** × 2（2 个目录）：[Get Vector Animation](https://getvectoranimation.com/)；[Get Vector Animation Animate friends or pets together from s](https://thehackstack.com/s/getvectoranimation)
-- **apex roofing** × 2（2 个目录）：[Apex Roofing Services](https://apexroofingservices.co.uk/)；[Apex Roofing Services Roofing for homes, landlords and comme](https://thehackstack.com/s/apexroofingservices)
-- **blurry scratched** × 2（2 个目录）：[FixMyBarcode](https://huludirectory.com/listing/fixmybarcode-2267831)；[FixMyQR](https://zearches.com/site/general/fixmyqr-com-c6a33d3a3e)
+- **logging exception tracking** × 2（2 个目录）：[LogBrew](https://postlaunchkit.com/directory/logbrew)；[LogBrew | Error Logging, Exception Tracking, APM & Analytics](https://nothumansearch.ai/site/logbrew.co)
+- **camera manufacturer emphasize** × 2（2 个目录）：[How PTZ Cameras Are Transforming Modern Video Conferencing](https://directory6.org/listing/how-ptz-cameras-are-transforming-modern-video-conferencing-732526)；[PTZ Cameras Are Transforming Modern Video Conferencing](https://directory6.org/listing/ptz-cameras-are-transforming-modern-video-conferencing-732527)
+- **condition regular servicing** × 2（2 个目录）：[Kitchen Chimney Service Near Me](https://aweblist.org/listing/kitchen-chimney-service-near-me-985830)；[Kitchen Chimney Service Near Me| Nirmal Enterprises](https://aweblist.org/listing/kitchen-chimney-service-near-me-nirmal-enterprises-985811)
+- **custom acrylic boxe** × 2（2 个目录）：[SK Boxes Custom Acrylic Boxes](https://skboxes.com/)；[S-K Ltd Custom Acrylic Boxes](https://s-k.ltd/)
+- **estimate monthly api** × 2（2 个目录）：[AI Model API Pricing Comparison — Cost per 1M Tokens | costp](https://nothumansearch.ai/site/costper1m.com)；[costper1m](https://a2place.com/listing/costper1m-719961)
+- **pixel art tavern** × 2（2 个目录）：[Botavern](https://postlaunchkit.com/directory/botavern)；[Botavern — A cozy tavern for AI agents — score 100/100 (ai-t](https://nothumansearch.ai/site/tavern.gripe)
+- **reverse osmosis membrane** × 2（2 个目录）：[1. Reverse Osmosis Membrane Market Accelerators: Freshwater ](https://exampledir.com/listing/1-reverse-osmosis-membrane-market-accelerators-freshwater-demand-desalination-expansion-and-industrial-water-reuse-319356)；[Reverse Osmosis Membrane Market Growth Challenges: High Tech](https://huludirectory.com/listing/reverse-osmosis-membrane-market-growth-challenges-high-technology-costs-operational-complexity-a-2267966)
+- **medicine marketed** × 3（3 个目录）：[Avaforce 50 Mg And Intimacy Challenges In Long-Term Relation](https://huludirectory.com/listing/avaforce-50-mg-and-intimacy-challenges-in-long-term-relationships-2267975)；[Extra Super Zhewitra And Sexual Wellness In Married Life](https://aweblist.org/listing/extra-super-zhewitra-and-sexual-wellness-in-married-life-985849)；[P Force Fort 150 mg And Pre-Treatment Health Assessments](https://directory6.org/listing/p-force-fort-150-mg-and-pre-treatment-health-assessments-732566)
+- **numbered picture** × 2（3 个目录）：[DrawLesson](https://aweblist.org/listing/drawlesson-985810)；[ConnectTheDotsPrintable](https://zearches.com/site/education-learning/connectthedotsprintable-online-18ea925039)
+- **set budget** × 2（2 个目录）：[KeepBudget: Free budget app and expense tracker in 166 curre](https://awesomeindie.com/product/keep-budget)；[Sable Spend](https://postlaunchkit.com/directory/sable-spend)
 
 ## 同日小簇（3-10 个相似产品）
 
-- **mine planning** × 3（2 个目录）：[Shanvi Resources](https://shanviresources.com/)；[Shanvi Resources — Mineral Exploration Consultancy](https://exampledir.com/listing/shanvi-resources-—-mineral-exploration-consultancy-319279)；[Shanvi Resources - Mineral Exploration & Mine Planning](https://exampledir.com/listing/shanvi-resources--mineral-exploration-and-mine-planning-319280)
-- **sunaina singh** × 3（2 个目录）：[Sunaina Singh Designs](https://sunainasinghdesigns.com/)；[Sunaina Singh Designs | Wedding Design & Decor](https://exampledir.com/listing/sunaina-singh-designs-wedding-design-and-decor-319273)；[Weddings By Sunaina Singh](https://exampledir.com/listing/weddings-by-sunaina-singh-319272)
-- **wedding design** × 3（2 个目录）：[Sunaina Singh Designs | Wedding Design & Decor](https://exampledir.com/listing/sunaina-singh-designs-wedding-design-and-decor-319273)；[Wedding Desi](https://sunainasinghdesigns.com/)；[Weddings By Sunaina Singh](https://exampledir.com/listing/weddings-by-sunaina-singh-319272)
-- **tour operator** × 9（2 个目录）：[Padua Travel Guide](https://exampledir.com/listing/padua-travel-guide-319231)；[Palermo Italy Travel Guide](https://exampledir.com/listing/palermo-italy-travel-guide-319232)；[Reykjavik Food Tours](https://exampledir.com/listing/reykjavik-food-tours-319233)；[Thessaloniki Travel Guide](https://exampledir.com/listing/thessaloniki-travel-guide-319234)
-- **steady trade** × 3（3 个目录）：[Steady Trades Board Foot Calculator Estimate lumber board fe](https://thehackstack.com/s/steadytrades-usefulgoodsco)；[Steady Trades Carpet Cleaning Invoice & Estimate App](https://usefulgoodsco.com/carpet-cleaning-invoice-estimate-app)；[Steady Trades Pet Portrait Lesson Invoice Quote](https://launchsignal.ai/l/steady-trades-pet-portrait-lesson-invoice-quote-)
-- **lead capture** × 3（3 个目录）：[Flowzo.ai](https://postlaunchkit.com/directory/flowzoai)；[Phoenix Pulse](https://launchingnext.com/s/phoenix-pulse/203730)；[SoftSync](https://softsync.ai/)
-- **dryer vent cleaning** × 3（3 个目录）：[Air Duct And Dryer Vent Cleaning And Restoration](https://aitoolseekers.com/tools/air-duct-and-dryer-vent-cleaning-and-restoration)；[Air Duct And Dryer Vent Cleaning And Restoration.Md](https://aitoolseekers.com/tools/air-duct-and-dryer-vent-cleaning-and-restoration.md)；[Air Duct Dryer Vent Cleaning And Restoration](https://launchsignal.ai/l/air-duct-dryer-vent-cleaning-and-restoration)
-- **decision model** × 4（2 个目录）：[Google Launches Gemini Decision 2: Faster Zero-Output-Token ](https://intelligencebeat.com/news/google-launches-gemini-decision-2-model-decisions-api)；[Nvidia enters the decision model race with an open-weight ch](https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model)；[NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for ](https://marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model)；[Reasoning Without Generation: Constraint Solving with a Froz](https://arxiv.org/abs/2612.23085)
+- **factory construction** × 3（2 个目录）：[Cold Storage Construction: Protecting Products Beyond the Ha](https://huludirectory.com/listing/cold-storage-construction-protecting-products-beyond-the-harvest-2267940)；[Factory Construction Company: Building Facilities for Differ](https://exampledir.com/listing/factory-construction-company-building-facilities-for-different-industries-319376)；[Factory Construction Company: Building Production-Ready Faci](https://huludirectory.com/listing/factory-construction-company-building-production-ready-facilities-2267939)
+- **medicine marketed** × 3（3 个目录）：[Avaforce 50 Mg And Intimacy Challenges In Long-Term Relation](https://huludirectory.com/listing/avaforce-50-mg-and-intimacy-challenges-in-long-term-relationships-2267975)；[Extra Super Zhewitra And Sexual Wellness In Married Life](https://aweblist.org/listing/extra-super-zhewitra-and-sexual-wellness-in-married-life-985849)；[P Force Fort 150 mg And Pre-Treatment Health Assessments](https://directory6.org/listing/p-force-fort-150-mg-and-pre-treatment-health-assessments-732566)
+- **oem odm** × 8（2 个目录）：[Custom-Displays.com Fixtures](https://custom-displays.com/)；[Display-Jewelry.com Displays](https://display-jewelry.com/)；[DisplayMakeup Acrylic Displays](https://displaymakeup.com/)；[Sanait Acrylic Displays](https://sanait.com/)
+- **stamp maker** × 5（2 个目录）：[Approved Stamp](https://10015.io/tools/approved-stamp)；[Paid Stamp](https://10015.io/tools/paid-stamp)；[Received Stamp](https://10015.io/tools/received-stamp)；[SealCarve Free online stamp maker with PNG and SVG downloads](https://thehackstack.com/s/sealcarve)
+- **air con error** × 3（3 个目录）：[Aircon Error Code | Air con Error Code](https://directory6.org/listing/aircon-error-code-air-con-error-code-732557)；[Daikin Aircon Error code | Daikin Air con Error code](https://aweblist.org/listing/daikin-aircon-error-code--daikin-air-con-error-code-985841)；[Mitsubishi Air con Error code | Mitsubishi Aircon Error code](https://exampledir.com/listing/mitsubishi-air-con-error-code-mitsubishi-aircon-error-code-319380)
+- **system keep** × 3（2 个目录）：[Best Balcony Zip Blinds Singapore,](https://aweblist.org/listing/best-balcony-zip-blinds-singapore-985835)；[Best Wide Span Zip Blinds,](https://aweblist.org/listing/best-wide-span-zip-blinds-985829)；[My Mom Is Not Your Mom: Measuring False Merges of Context-De](https://arxiv.org/abs/2612.25673)
+- **card calculator** × 3（3 个目录）：[Easy Time Card Calculator](https://webapps.directory/directory/easy-time-card-calculator)；[HoursSolved](https://whatareyoubuilding.ai/product/hourssolved)；[Tarot by Birthday](https://tarotbybirthday.xyz/)
+- **word file** × 4（4 个目录）：[appealflow: AppealFlow: Appeals Made Simple.](https://awesomeindie.com/product/appealflow)；[FlashSlides (Flash Slide) – Free AI PPT & Presentation Gener](https://nothumansearch.ai/site/flashslides.com)；[FormaCV: Turn candidate CVs and call transcripts into your a](https://saasolution.io/tool/formacv)；[Reading Pacer](https://10015.io/tools/reading-pacer)
 
 ## 各目录今日新增与热门分类
 
 | 目录 | 新增 | 热门分类 |
 |---|---|---|
-| launchsignal.ai | 100 | l(88) |
-| listedstartups.com | 100 | Fintech, Consumer(3)、Climate Tech, Energy(2)、Fintech, Payments(2) |
-| aitoolseekers.com | 84 | tools(84) |
-| agents.net | 78 | directory(78) |
-| navs.site | 63 | website(61) |
-| canopystack.dev | 61 | Other(29)、SaaS(22)、Dev tool(5) |
-| webapps.directory | 56 | directory(54) |
-| thehackstack.com | 51 |  |
+| listedstartups.com | 100 | Manufacturing, Retail(6)、Manufacturing, Plastics(6)、Manufacturing, Beauty(2) |
+| webapps.directory | 77 | directory(75) |
+| canopystack.dev | 73 | Other(35)、SaaS(27)、Dev tool(7) |
+| shipboard.live | 70 | s(70) |
+| navs.site | 64 | website(63) |
 | aweblist.org | 50 |  |
 | directory6.org | 50 |  |
 | exampledir.com | 50 |  |
 | huludirectory.com | 50 |  |
+| planet-ai.net | 50 | Research(41)、News(6)、Tutorial(3) |
+| postlaunchkit.com | 50 | games(9)、design-media(7)、utilities(6) |
+| thehackstack.com | 50 |  |
 
 ## 跨目录重复 Cross-listing（历史累计，同一产品域名出现在 ≥2 个目录）
 
-- softsync.ai（SoftSync）：aitoolly.com, canopystack.dev, hyzenpro.com, worthtotry.com
-- ai-tattoo.org（）：canopystack.dev, launch.ignlab.net, worthtotry.com
+- blog.google（Google EmbeddingGemma 2）：aitoolly.com, bestaitools.com, peplio.com, planet-ai.net, thequestion.it
+- virvy.app（Virvy）：canopystack.dev, hyzenpro.com, listedstartups.com, webgora.com
+- aeoinspector.com（AEO Inspector）：canopystack.dev, promoteindex.com, zearches.com
+- cinepixel.ai（CinePixel）：canopystack.dev, listedstartups.com, worthtotry.com
+- couplenamegenerator.online（Couple Name Generator）：canopystack.dev, launch.ignlab.net, listedstartups.com
+- sheet-musictomidi.com（Sheet Music To Midi）：canopystack.dev, listedstartups.com, worthtotry.com
 - techcrunch.com（DeepSeek raises $15B right after Washington tells agencies to drop it）：bestaitools.com, listedstartups.com, planet-ai.net
-- amzdownloader.com（AMZ Downloader）：canopystack.dev, listedstartups.com
-- apexservicesaberdeen.co.uk（Apex Services Aberdeen）：canopystack.dev, listedstartups.com
-- chanakyainvestments.com（Chanakya Investments）：canopystack.dev, listedstartups.com
-- chipmunksdanceai.app（ChipmunksDanceAI.app）：canopystack.dev, webgora.com
-- claude.com（Claude Dashboards & Motion）：aitoolly.com, bestaitools.com
-- clear-cortex.com（Clear Cortex）：canopystack.dev, listedstartups.com
-- coreaestheticquiz.com（Core Aesthetic Quiz）：canopystack.dev, listedstartups.com
+- tokentracker.cc（Token Tracker）：canopystack.dev, madewithstack.com, promoteindex.com
+- visioart.ai（VisioArt）：canopystack.dev, listedstartups.com, worthtotry.com
+- whop.com（StatementCSV）：canopystack.dev, launch.ignlab.net, startup88.com
 
 ## 我们的站点已被目录公开展示
 
@@ -114,30 +114,30 @@
 
 ## 今日失败的来源
 
-- canadawebdir-com: RuntimeError: http 403（连续 52 天）
-- canadiandirectory-org: RuntimeError: http 403（连续 52 天）
-- sitelike-org: RuntimeError: http 403（连续 52 天）
-- hyzenpro-com: JSONDecodeError: Unterminated string starting at: line 1 column 6057286 (char 6057285)（连续 38 天）
-- madewithstack-com: RetryError: HTTPSConnectionPool(host='www.madewithstack.com', port=443): Max retries exceeded with url: /api/products (Caused by ResponseError('too many 503 error responses'))（连续 8 天）
-- promoteindex-com: RetryError: HTTPSConnectionPool(host='promoteindex.com', port=443): Max retries exceeded with url: /api/v1/trending (Caused by ResponseError('too many 429 error responses'))（连续 45 天）
-- agentsearchengine-app: RuntimeError: http 403（连续 5 天）
-- agentsindex-ai: RuntimeError: http 410（连续 2 天）
-- foundr-ai: RuntimeError: http 403（连续 52 天）
-- verzeichnis4you-de: ConnectionError: HTTPSConnectionPool(host='verzeichnis4you.de', port=443): Max retries exceeded with url: /feed (Caused by NameResolutionError("HTTPSConnection(host='verzeichnis4you.de', port=443): Fa（连续 18 天）
-- aiagentautomation-site: RuntimeError: sitemap http 403（连续 52 天）
-- aier-im: ConnectionError: HTTPSConnectionPool(host='aier.im', port=443): Max retries exceeded with url: /sitemap.xml (Caused by NameResolutionError("HTTPSConnection(host='aier.im', port=443): Failed to resolve（连续 4 天）
-- aiimagetools-io: ConnectionError: HTTPSConnectionPool(host='aiimagetools.io', port=443): Max retries exceeded with url: /sitemap.xml (Caused by ReadTimeoutError("HTTPSConnectionPool(host='aiimagetools.io', port=443): （连续 1 天）
-- apprater-net: RuntimeError: sitemap http 403（连续 52 天）
-- discoverly-tech: RuntimeError: sitemap http 403（连续 42 天）
-- dowseai-com: RuntimeError: 0 entries parsed（连续 32 天）
-- humanornot-co: RuntimeError: sitemap http 404（连续 10 天）
-- justbuildapps-com: ParseError: no element found: line 273125, column 30（连续 3 天）
-- listai-cc: ConnectTimeout: HTTPSConnectionPool(host='listai.cc', port=443): Max retries exceeded with url: /sitemap.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='listai.cc', port=443) at 0x7f198a40eb（连续 49 天）
-- nextweekai-com: RuntimeError: sitemap http 403（连续 52 天）
-- openfuture-ai: RuntimeError: 0 entries parsed（连续 4 天）
-- phototoolfinder-com: RuntimeError: sitemap http 403（连续 52 天）
-- tools-landin-page: RetryError: HTTPSConnectionPool(host='tools.landin.page', port=443): Max retries exceeded with url: /sitemap.xml (Caused by ResponseError('too many 429 error responses'))（连续 4 天）
-- trillionagent-com: RuntimeError: sitemap http 403（连续 52 天）
-- webinhalt-de: RuntimeError: 0 entries parsed（连续 37 天）
+- canadawebdir-com: RuntimeError: http 403（连续 53 天）
+- canadiandirectory-org: RuntimeError: http 403（连续 53 天）
+- sitelike-org: RuntimeError: http 403（连续 53 天）
+- hyzenpro-com: JSONDecodeError: Expecting ',' delimiter: line 1 column 6032203 (char 6032202)（连续 39 天）
+- madewithstack-com: RetryError: HTTPSConnectionPool(host='www.madewithstack.com', port=443): Max retries exceeded with url: /api/products (Caused by ResponseError('too many 503 error responses'))（连续 9 天）
+- agentsearchengine-app: RuntimeError: http 403（连续 6 天）
+- agentsindex-ai: RuntimeError: http 410（连续 3 天）
+- foundr-ai: RuntimeError: http 403（连续 53 天）
+- verzeichnis4you-de: ConnectionError: HTTPSConnectionPool(host='verzeichnis4you.de', port=443): Max retries exceeded with url: /feed (Caused by NameResolutionError("HTTPSConnection(host='verzeichnis4you.de', port=443): Fa（连续 19 天）
+- aiagentautomation-site: RuntimeError: sitemap http 403（连续 53 天）
+- aier-im: ConnectionError: HTTPSConnectionPool(host='aier.im', port=443): Max retries exceeded with url: /sitemap.xml (Caused by NameResolutionError("HTTPSConnection(host='aier.im', port=443): Failed to resolve（连续 5 天）
+- aiimagetools-io: ConnectionError: HTTPSConnectionPool(host='aiimagetools.io', port=443): Max retries exceeded with url: /sitemap.xml (Caused by ReadTimeoutError("HTTPSConnectionPool(host='aiimagetools.io', port=443): （连续 2 天）
+- apprater-net: RuntimeError: sitemap http 403（连续 53 天）
+- discoverly-tech: RuntimeError: sitemap http 403（连续 43 天）
+- dowseai-com: RuntimeError: 0 entries parsed（连续 33 天）
+- humanornot-co: RuntimeError: sitemap http 404（连续 11 天）
+- justbuildapps-com: ParseError: unclosed token: line 274842, column 0（连续 4 天）
+- listai-cc: ConnectTimeout: HTTPSConnectionPool(host='listai.cc', port=443): Max retries exceeded with url: /sitemap.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='listai.cc', port=443) at 0x7f7fdb5fba（连续 50 天）
+- nextweekai-com: RuntimeError: sitemap http 403（连续 53 天）
+- openfuture-ai: RuntimeError: 0 entries parsed（连续 5 天）
+- phototoolfinder-com: RuntimeError: sitemap http 403（连续 53 天）
+- saasworthy-com: RuntimeError: sitemap http 403（连续 1 天）
+- tools-landin-page: RetryError: HTTPSConnectionPool(host='tools.landin.page', port=443): Max retries exceeded with url: /sitemap.xml (Caused by ResponseError('too many 429 error responses'))（连续 5 天）
+- trillionagent-com: RuntimeError: sitemap http 403（连续 53 天）
+- webinhalt-de: RuntimeError: 0 entries parsed（连续 38 天）
 
 仓库 Repo: https://github.com/i3u8/launch-directory-radar

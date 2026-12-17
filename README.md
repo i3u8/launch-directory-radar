@@ -7,36 +7,36 @@
 ## 最新结果 Latest
 
 <!-- LATEST:START -->
-**2026-12-16** · 新增 1457 · 监控 197 个目录（今日成功 172）
+**2026-12-17** · 新增 1409 · 监控 197 个目录（今日成功 172）
 
 聚焦小词 Top 15:
 
-- `adverse event monitoring` ×2（2 目录） 🆕：Pharmacovigilance Services in Malaysia；expert Pharmacovigilance Services in Malaysia
-- `apex plastering render` ×2（3 目录） 🆕：Apex Plastering & Render Aberdeen；Apex Plastering & Render Aberdeen Harling and render for hom
-- `california living trust` ×2（3 目录） 🆕：Law Offices of Robert P. Bergman；Law Offices of Robert P. Bergman California living trusts, w
-- `discoloration soften fine` ×2（2 目录） 🆕：Revive Your Radiance: Laser Skin Rejuvenation in Hattiesburg；Revitalize Your Skin: SkinMedica Chemical Peels in Cincinnat
-- `fragen sie sich` ×2（2 目录） 🆕：Wie kann ich Lufthansa direkt kontaktieren?；Wie kann ich Ryanair direkt kontaktieren?
-- `pet import guide` ×2（2 目录） 🆕：Pet Import Guide；Pet Import Guide Free pet import rules checker with printabl
-- `sunaina singh design` ×2（2 目录） 🆕：Sunaina Singh Designs | Wedding Design & Decor；Sunaina Singh Designs
-- `mine planning` ×3（2 目录） 🆕：Shanvi Resources - Mineral Exploration & Mine Planning；Shanvi Resources — Mineral Exploration Consultancy
-- `wedding design` ×3（2 目录） 🆕：Weddings By Sunaina Singh；Sunaina Singh Designs | Wedding Design & Decor
-- `3d squishy` ×2（2 目录） 🆕：FUNI Games；SquishyLoop
-- `animate friend` ×2（2 目录） 🆕：Get Vector Animation；Get Vector Animation Animate friends or pets together from s
-- `mid call` ×2（2 目录） 🆕：Note to Self: Grounded Entity Memory for Conversational ASR；CallForMe
-- `pasadena texa` ×2（2 目录） 🆕：Texas Dental Implants；Michael Nugent DDS
-- `tour operator` ×9（2 目录）：Padua Travel Guide；Palermo Italy Travel Guide
-- `aberdeen managed` ×2（3 目录） 🆕：Apex Services Aberdeen；Apex Services Aberdeen Home improvements in Aberdeen, manage
+- `custom acrylic` ×13（2 目录） 🆕：Display-Jewelry.com Displays；Display-Stand-Factory.com
+- `error logging exception` ×2（2 目录） 🆕：LogBrew；LogBrew | Error Logging, Exception Tracking, APM & Analytics
+- `affect chimney performance` ×2（2 目录） 🆕：Kitchen Chimney Service Near Me；Kitchen Chimney Service Near Me| Nirmal Enterprises
+- `agent ten seat` ×2（2 目录） 🆕：Botavern；Botavern — A cozy tavern for AI agents — score 100/100 (ai-t
+- `audio visual communication` ×2（2 目录） 🆕：How PTZ Cameras Are Transforming Modern Video Conferencing；PTZ Cameras Are Transforming Modern Video Conferencing
+- `canal irrigation system` ×2（2 目录） 🆕：Canal Irrigation System in India: Choosing the Right Canal L；Canal Irrigation System in India: Smarter Agricultural Water
+- `check provider source` ×2（2 目录） 🆕：AI Model API Pricing Comparison — Cost per 1M Tokens | costp；costper1m
+- `combination medicine marketed` ×2（2 目录） 🆕：Extra Super Zhewitra And Sexual Wellness In Married Life；P Force Fort 150 mg And Pre-Treatment Health Assessments
+- `danish christma song` ×2（2 目录） 🆕：Lavjulesang；Lavjulesang Create a personalized Danish Christmas song in m
+- `furniture modular kitchen` ×2（2 目录） 🆕：Waterproof plywood price in India；Calibrated plywood price
+- `osmosis membrane market` ×2（2 目录） 🆕：1. Reverse Osmosis Membrane Market Accelerators: Freshwater ；Reverse Osmosis Membrane Market Growth Challenges: High Tech
+- `rainwater harvesting system` ×2（2 目录） 🆕：Rainwater Harvesting System: Common Problems and Maintenance；Rainwater Harvesting System: Prepare Your Property for Water
+- `track saving goal` ×2（2 目录） 🆕：KeepBudget: Free budget app and expense tracker in 166 curre；Budgeting360 AI
+- `factory construction` ×3（2 目录） 🆕：Cold Storage Construction: Protecting Products Beyond the Ha；Factory Construction Company: Building Facilities for Differ
+- `four photo` ×2（2 目录） 🆕：Photo Booth Strip；Flashroom: Turn your phone into a retro photo booth with a c
 
 微赛道归纳:
 
-- 药物警戒与合规服务：adverse event monitoring、authority hsa requirement —— 为药企提供不良事件监测及法规合规方面的专业咨询服务
-- 本地家装与物业管理：apex plastering render、aberdeen managed、plastering render aberdeen —— 阿伯丁地区 plastering/render 施工及住宅综合管理服务
-- 遗嘱信托法律规划：california living trust、living trust will —— 加州遗嘱信托与遗产规划法律服务
-- 激光护肤与皮肤焕新：discoloration soften fine、soften fine line —— 激光焕肤、化学剥脱等淡化细纹与色素沉着的医美项目
-- 旅行指南与目的地服务：tour operator、fragen sie sich、vielleicht fragen sie —— 意大利/欧洲目的地旅行指南及航司联系方式查询
-- 婚礼设计与矿产勘探咨询：wedding design、sunaina singh design、mine planning、shanvi resource —— 婚礼视觉设计装饰，以及矿产勘探与矿山规划工程咨询
+- 定制亚克力展示与包装：custom acrylic、custom acrylic boxe —— 为珠宝、商品等提供定制亚克力展示架和包装盒
+- AI 代理社交与像素风体验：agent ten seat、pixel art tavern —— 打造像素风格的 AI 代理互动社区/ Tavern 场景
+- 应用日志与异常追踪：error logging exception、logging exception tracking —— 提供错误日志、异常追踪及 APM 分析服务
+- 视频会议与 PTZ 摄像头方案：audio visual communication、camera manufacturer emphasize —— 聚焦 PTZ 摄像头在现代视频会议中的应用与选型
+- 水效基础设施与灌溉系统：canal irrigation system、rainwater harvesting system、osmosis membrane market —— 覆盖渠道灌溉、雨水收集及反渗透膜市场的水资源管理方案
+- 个人财务与预算追踪：track saving goal —— 提供多币种预算管理与储蓄目标追踪工具
 
-完整报告: [reports/2026-12-16.md](reports/2026-12-16.md)
+完整报告: [reports/2026-12-17.md](reports/2026-12-17.md)
 <!-- LATEST:END -->
 
 ## 筛查概况 Screening summary
