@@ -7,36 +7,36 @@
 ## 最新结果 Latest
 
 <!-- LATEST:START -->
-**2026-12-17** · 新增 1409 · 监控 197 个目录（今日成功 172）
+**2026-12-18** · 新增 1464 · 监控 197 个目录（今日成功 150）
 
 聚焦小词 Top 15:
 
-- `custom acrylic` ×13（2 目录） 🆕：Display-Jewelry.com Displays；Display-Stand-Factory.com
-- `error logging exception` ×2（2 目录） 🆕：LogBrew；LogBrew | Error Logging, Exception Tracking, APM & Analytics
-- `affect chimney performance` ×2（2 目录） 🆕：Kitchen Chimney Service Near Me；Kitchen Chimney Service Near Me| Nirmal Enterprises
-- `agent ten seat` ×2（2 目录） 🆕：Botavern；Botavern — A cozy tavern for AI agents — score 100/100 (ai-t
-- `audio visual communication` ×2（2 目录） 🆕：How PTZ Cameras Are Transforming Modern Video Conferencing；PTZ Cameras Are Transforming Modern Video Conferencing
-- `canal irrigation system` ×2（2 目录） 🆕：Canal Irrigation System in India: Choosing the Right Canal L；Canal Irrigation System in India: Smarter Agricultural Water
-- `check provider source` ×2（2 目录） 🆕：AI Model API Pricing Comparison — Cost per 1M Tokens | costp；costper1m
-- `combination medicine marketed` ×2（2 目录） 🆕：Extra Super Zhewitra And Sexual Wellness In Married Life；P Force Fort 150 mg And Pre-Treatment Health Assessments
-- `danish christma song` ×2（2 目录） 🆕：Lavjulesang；Lavjulesang Create a personalized Danish Christmas song in m
-- `furniture modular kitchen` ×2（2 目录） 🆕：Waterproof plywood price in India；Calibrated plywood price
-- `osmosis membrane market` ×2（2 目录） 🆕：1. Reverse Osmosis Membrane Market Accelerators: Freshwater ；Reverse Osmosis Membrane Market Growth Challenges: High Tech
-- `rainwater harvesting system` ×2（2 目录） 🆕：Rainwater Harvesting System: Common Problems and Maintenance；Rainwater Harvesting System: Prepare Your Property for Water
-- `track saving goal` ×2（2 目录） 🆕：KeepBudget: Free budget app and expense tracker in 166 curre；Budgeting360 AI
-- `factory construction` ×3（2 目录） 🆕：Cold Storage Construction: Protecting Products Beyond the Ha；Factory Construction Company: Building Facilities for Differ
-- `four photo` ×2（2 目录） 🆕：Photo Booth Strip；Flashroom: Turn your phone into a retro photo booth with a c
+- `mind reading` ×7（2 目录） 🆕：Rajesh Kumar — Professional Magician, Mentalist & Illusionis；Rajesh Kumar - Interactive Magic for Events
+- `bailey makeup artist` ×2（2 目录） 🆕：Taylor Bailey Makeup Artist；Taylor Bailey Makeup Artist - Skin-Focused Makeup
+- `indian celebration wear` ×2（2 目录） 🆕：Manyavar & Mohey – Indian Celebration Wear；Manyavar & Mohey
+- `pixel art grid` ×2（2 目录） 🆕：ImageToBlocks；Pixel Art Grid
+- `board certified surgeon` ×2（2 目录） 🆕：Dr. Srinath Kamineni；Liposuction Hospital | Liposuction Surgeons in Orland Park
+- `official channel` ×3（2 目录） 🆕：TokenCDK；TokenCDK Official-channel AI top-up codes with instant deliv
+- `plumber denver` ×3（3 目录） 🆕：Professional Plumbers Denver Plumbing Services；Denver Plumbing, Drain & Sewer Service
+- `muse video` ×5（4 目录）：Muse Video 2 AI Video Generator: 720p With Sound, Up to 30s ；Muse Video 2 AI Generator: Free Prompts, 30s Clips | TryMuse
+- `animated film` ×2（2 目录） 🆕：StoryHatch；couple.video: Turn the story of how you two met into a short
+- `ai panel` ×2（4 目录） 🆕：AI Panel；AI Panel — Token relay store — score 45/100 (ai-tools)
+- `database rule` ×2（2 目录） 🆕：Caelo；ShipCheck
+- `email transactional` ×2（2 目录） 🆕：SmartMailing；utobo Email Transactional, marketing & cold outreach email i
+- `rank possible` ×2（2 目录） 🆕：StitchDiag: Photo-led sewing machine troubleshooting for hom；IntroLink
+- `specialized trailer` ×2（2 目录） 🆕：Gopiban Logistics - Reliable Trailer and Heavy Cargo Kolkata；Gopiban Logistics - Trusted Trailer and Heavy Goods Best Tra
+- `never expiring` ×2（2 目录） 🆕：StemRift；Rowcode for Google Sheets
 
 微赛道归纳:
 
-- 定制亚克力展示与包装：custom acrylic、custom acrylic boxe —— 为珠宝、商品等提供定制亚克力展示架和包装盒
-- AI 代理社交与像素风体验：agent ten seat、pixel art tavern —— 打造像素风格的 AI 代理互动社区/ Tavern 场景
-- 应用日志与异常追踪：error logging exception、logging exception tracking —— 提供错误日志、异常追踪及 APM 分析服务
-- 视频会议与 PTZ 摄像头方案：audio visual communication、camera manufacturer emphasize —— 聚焦 PTZ 摄像头在现代视频会议中的应用与选型
-- 水效基础设施与灌溉系统：canal irrigation system、rainwater harvesting system、osmosis membrane market —— 覆盖渠道灌溉、雨水收集及反渗透膜市场的水资源管理方案
-- 个人财务与预算追踪：track saving goal —— 提供多币种预算管理与储蓄目标追踪工具
+- AI视频生成与动画短片：muse video、30s 720p、animated film —— 用AI生成带音频的短视频片段或将故事转化为动画短片
+- 本地服务与个人品牌展示：plumber denver、board certified surgeon、bailey makeup artist、taylor bailey makeup、specialized trailer —— 水管工、外科医生、化妆师、物流等专业人士的个人品牌官网
+- 魔术与读心表演：mind reading、magic mind reading、magician mentalist illusionist —— 以读心术和魔术为核心的活动娱乐表演服务
+- 像素艺术与图像转换工具：pixel art grid、art grid —— 将图片转换为像素风格网格的创意小工具
+- 开发者基础设施与邮件服务：ai panel、database rule、email transactional、official channel、never expiring —— 面向开发者的AI令牌中转、数据库规则校验、事务邮件发送及永不过期密钥等基础能力
+- 印度节庆服饰电商：indian celebration wear、celebration wear —— 面向印度市场的节庆礼服品牌线上店铺
 
-完整报告: [reports/2026-12-17.md](reports/2026-12-17.md)
+完整报告: [reports/2026-12-18.md](reports/2026-12-18.md)
 <!-- LATEST:END -->
 
 ## 筛查概况 Screening summary

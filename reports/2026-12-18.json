@@ -1,0 +1,686 @@
+{
+ "date": "2026-12-18",
+ "sources_total": 478,
+ "sources_enabled": 197,
+ "sources_ok": 150,
+ "sources_failed": 47,
+ "failed_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "aimojo-io",
+  "aitoolshunt-com",
+  "gateofai-com",
+  "hyzenpro-com",
+  "madewithstack-com",
+  "a2place-com",
+  "agentsearchengine-app",
+  "agentsindex-ai",
+  "aitoolsup-com",
+  "dealmyapp-com",
+  "directory6-org",
+  "elf08-com",
+  "foundr-ai",
+  "peplio-com",
+  "startupaitools-com",
+  "startups-snapmunk-com",
+  "tagshub-com"
+ ],
+ "flagged_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "hyzenpro-com",
+  "madewithstack-com",
+  "agentsearchengine-app",
+  "agentsindex-ai",
+  "foundr-ai",
+  "verzeichnis4you-de",
+  "aiagentautomation-site",
+  "aier-im",
+  "aiimagetools-io",
+  "apprater-net",
+  "discoverly-tech",
+  "dowseai-com",
+  "humanornot-co",
+  "justbuildapps-com",
+  "listai-cc",
+  "nextweekai-com",
+  "openfuture-ai",
+  "phototoolfinder-com",
+  "tools-landin-page",
+  "trillionagent-com",
+  "webinhalt-de"
+ ],
+ "new_today": 1464,
+ "new_today_unique": 1389,
+ "ai_share_today": 0.25,
+ "ai_share_30d": 0.24,
+ "niche_terms": [
+  {
+   "term": "mind reading",
+   "count": 7,
+   "sources": 2,
+   "ratio": 341.1,
+   "new": true,
+   "examples": [
+    {
+     "name": "Rajesh Kumar — Professional Magician, Mentalist & Illusionis",
+     "url": "https://exampledir.com/listing/rajesh-kumar-—-professional-magician-mentalist-and-illusionist-319664"
+    },
+    {
+     "name": "Rajesh Kumar - Interactive Magic for Events",
+     "url": "https://exampledir.com/listing/rajesh-kumar--interactive-magic-for-events-319647"
+    },
+    {
+     "name": "Rajesh Kumar - Magic and Mind Reading for Events",
+     "url": "https://exampledir.com/listing/rajesh-kumar--magic-and-mind-reading-for-events-319667"
+    }
+   ]
+  },
+  {
+   "term": "bailey makeup artist",
+   "count": 2,
+   "sources": 2,
+   "ratio": 97.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Taylor Bailey Makeup Artist",
+     "url": "https://exampledir.com/listing/taylor-bailey-makeup-artist-319620"
+    },
+    {
+     "name": "Taylor Bailey Makeup Artist - Skin-Focused Makeup",
+     "url": "https://exampledir.com/listing/taylor-bailey-makeup-artist--skin-focused-makeup-319621"
+    }
+   ]
+  },
+  {
+   "term": "indian celebration wear",
+   "count": 2,
+   "sources": 2,
+   "ratio": 97.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Manyavar & Mohey – Indian Celebration Wear",
+     "url": "https://exampledir.com/listing/manyavar-and-mohey-–-indian-celebration-wear-319644"
+    },
+    {
+     "name": "Manyavar & Mohey",
+     "url": "https://exampledir.com/listing/manyavar-and-mohey-319635"
+    }
+   ]
+  },
+  {
+   "term": "pixel art grid",
+   "count": 2,
+   "sources": 2,
+   "ratio": 97.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "ImageToBlocks",
+     "url": "https://postlaunchkit.com/directory/imagetoblocks"
+    },
+    {
+     "name": "Pixel Art Grid",
+     "url": "https://zearches.com/site/software-saas/pixelartgrid-net-8654e33413"
+    }
+   ]
+  },
+  {
+   "term": "board certified surgeon",
+   "count": 2,
+   "sources": 2,
+   "ratio": 97.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Dr. Srinath Kamineni",
+     "url": "https://aweblist.org/listing/dr-srinath-kamineni-986179"
+    },
+    {
+     "name": "Liposuction Hospital | Liposuction Surgeons in Orland Park",
+     "url": "https://huludirectory.com/listing/liposuction-hospital-liposuction-surgeons-in-orland-park-2268232"
+    }
+   ]
+  },
+  {
+   "term": "official channel",
+   "count": 3,
+   "sources": 2,
+   "ratio": 146.2,
+   "new": true,
+   "examples": [
+    {
+     "name": "TokenCDK",
+     "url": "https://tokencdk.com/"
+    },
+    {
+     "name": "TokenCDK Official-channel AI top-up codes with instant deliv",
+     "url": "https://thehackstack.com/s/tokencdk-2"
+    },
+    {
+     "name": "TokenCDK Official-channel AI top-ups: ChatGPT, Claude, Gemin",
+     "url": "https://thehackstack.com/s/tokencdk"
+    }
+   ]
+  },
+  {
+   "term": "plumber denver",
+   "count": 3,
+   "sources": 3,
+   "ratio": 146.2,
+   "new": true,
+   "examples": [
+    {
+     "name": "Professional Plumbers Denver Plumbing Services",
+     "url": "https://exampledir.com/listing/professional-plumbers-denver-plumbing-services-319631"
+    },
+    {
+     "name": "Denver Plumbing, Drain & Sewer Service",
+     "url": "https://exampledir.com/listing/denver-plumbing-drain-and-sewer-service-319632"
+    },
+    {
+     "name": "Professional Plumbers Denver",
+     "url": "https://exampledir.com/listing/professional-plumbers-denver-319626"
+    }
+   ]
+  },
+  {
+   "term": "muse video",
+   "count": 5,
+   "sources": 4,
+   "ratio": 34.8,
+   "new": false,
+   "examples": [
+    {
+     "name": "Muse Video 2 AI Video Generator: 720p With Sound, Up to 30s ",
+     "url": "https://nothumansearch.ai/site/musevideo-2.io"
+    },
+    {
+     "name": "Muse Video 2 AI Generator: Free Prompts, 30s Clips | TryMuse",
+     "url": "https://nothumansearch.ai/site/musevideo2.online"
+    },
+    {
+     "name": "Muse Video",
+     "url": "https://muse-video.ai/"
+    }
+   ]
+  },
+  {
+   "term": "animated film",
+   "count": 2,
+   "sources": 2,
+   "ratio": 97.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "StoryHatch",
+     "url": "https://agentic.ai/t/storyhatch"
+    },
+    {
+     "name": "couple.video: Turn the story of how you two met into a short",
+     "url": "https://saasolution.io/tool/couple-video"
+    }
+   ]
+  },
+  {
+   "term": "ai panel",
+   "count": 2,
+   "sources": 4,
+   "ratio": 97.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "AI Panel",
+     "url": "https://agentic.ai/t/ai-panel"
+    },
+    {
+     "name": "AI Panel — Token relay store — score 45/100 (ai-tools)",
+     "url": "https://nothumansearch.ai/site/ai.dtok.io"
+    }
+   ]
+  },
+  {
+   "term": "database rule",
+   "count": 2,
+   "sources": 2,
+   "ratio": 97.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Caelo",
+     "url": "https://postlaunchkit.com/directory/caelo"
+    },
+    {
+     "name": "ShipCheck",
+     "url": "https://zearches.com/site/software-saas/bailinzhou-cv-566fdde49c"
+    }
+   ]
+  },
+  {
+   "term": "email transactional",
+   "count": 2,
+   "sources": 2,
+   "ratio": 97.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "SmartMailing",
+     "url": "https://auth.pitchwall.co/product/smartmailing"
+    },
+    {
+     "name": "utobo Email Transactional, marketing & cold outreach email i",
+     "url": "https://thehackstack.com/s/utobo"
+    }
+   ]
+  },
+  {
+   "term": "rank possible",
+   "count": 2,
+   "sources": 2,
+   "ratio": 97.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "StitchDiag: Photo-led sewing machine troubleshooting for hom",
+     "url": "https://awesomeindie.com/product/stitchdiag"
+    },
+    {
+     "name": "IntroLink",
+     "url": "https://agentic.ai/t/introlink"
+    }
+   ]
+  },
+  {
+   "term": "specialized trailer",
+   "count": 2,
+   "sources": 2,
+   "ratio": 97.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Gopiban Logistics - Reliable Trailer and Heavy Cargo Kolkata",
+     "url": "https://huludirectory.com/listing/gopiban-logistics--reliable-trailer-and-heavy-cargo-kolkata-to-srinagar-transport-service-2268241"
+    },
+    {
+     "name": "Gopiban Logistics - Trusted Trailer and Heavy Goods Best Tra",
+     "url": "https://aweblist.org/listing/gopiban-logistics--trusted-trailer-and-heavy-goods-best-transport-service-in-delhi-986224"
+    }
+   ]
+  },
+  {
+   "term": "never expiring",
+   "count": 2,
+   "sources": 2,
+   "ratio": 97.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "StemRift",
+     "url": "https://aweblist.org/listing/stemrift-986194"
+    },
+    {
+     "name": "Rowcode for Google Sheets",
+     "url": "https://postlaunchkit.com/directory/rowcode-for-google-sheets"
+    }
+   ]
+  }
+ ],
+ "new_terms": [
+  {
+   "term": "magic mind reading",
+   "count": 2,
+   "sources": 2,
+   "ratio": 97.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Rajesh Kumar | Interactive Magic & Mind Reading for Events",
+     "url": "https://exampledir.com/listing/rajesh-kumar-interactive-magic-and-mind-reading-for-events-319646"
+    },
+    {
+     "name": "Rajesh Kumar, Professional Magician, Mentalist & Illusionist",
+     "url": "https://rajeshmagic.com/"
+    }
+   ]
+  },
+  {
+   "term": "magician mentalist illusionist",
+   "count": 2,
+   "sources": 3,
+   "ratio": 97.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Rajesh Kumar — Professional Magician, Mentalist & Illusionis",
+     "url": "https://exampledir.com/listing/rajesh-kumar-—-professional-magician-mentalist-and-illusionist-319664"
+    },
+    {
+     "name": "Rajesh Kumar | Magician, Mentalist & Illusionist",
+     "url": "https://exampledir.com/listing/rajesh-kumar-magician-mentalist-and-illusionist-319662"
+    }
+   ]
+  },
+  {
+   "term": "taylor bailey makeup",
+   "count": 2,
+   "sources": 2,
+   "ratio": 97.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Taylor Bailey Makeup Artist",
+     "url": "https://exampledir.com/listing/taylor-bailey-makeup-artist-319620"
+    },
+    {
+     "name": "Taylor Bailey Makeup Artist - Skin-Focused Makeup",
+     "url": "https://exampledir.com/listing/taylor-bailey-makeup-artist--skin-focused-makeup-319621"
+    }
+   ]
+  },
+  {
+   "term": "30s 720p",
+   "count": 2,
+   "sources": 2,
+   "ratio": 97.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Muse Video 2 AI Generator: Free Prompts, 30s Clips | TryMuse",
+     "url": "https://nothumansearch.ai/site/musevideo2.online"
+    },
+    {
+     "name": "Muse Video 2 AI video studio: 4-30s 720p clips with native a",
+     "url": "https://thehackstack.com/s/musevideo2"
+    }
+   ]
+  },
+  {
+   "term": "art grid",
+   "count": 2,
+   "sources": 2,
+   "ratio": 97.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "ImageToBlocks",
+     "url": "https://postlaunchkit.com/directory/imagetoblocks"
+    },
+    {
+     "name": "Pixel Art Grid",
+     "url": "https://zearches.com/site/software-saas/pixelartgrid-net-8654e33413"
+    }
+   ]
+  },
+  {
+   "term": "celebration wear",
+   "count": 2,
+   "sources": 2,
+   "ratio": 97.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Manyavar & Mohey – Indian Celebration Wear",
+     "url": "https://exampledir.com/listing/manyavar-and-mohey-–-indian-celebration-wear-319644"
+    },
+    {
+     "name": "Manyavar & Mohey",
+     "url": "https://exampledir.com/listing/manyavar-and-mohey-319635"
+    }
+   ]
+  },
+  {
+   "term": "token relay",
+   "count": 2,
+   "sources": 3,
+   "ratio": 97.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "AI Panel",
+     "url": "https://agentic.ai/t/ai-panel"
+    },
+    {
+     "name": "AI Panel — Token relay store — score 45/100 (ai-tools)",
+     "url": "https://nothumansearch.ai/site/ai.dtok.io"
+    }
+   ]
+  },
+  {
+   "term": "certified surgeon",
+   "count": 2,
+   "sources": 2,
+   "ratio": 97.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Dr. Srinath Kamineni",
+     "url": "https://aweblist.org/listing/dr-srinath-kamineni-986179"
+    },
+    {
+     "name": "Liposuction Hospital | Liposuction Surgeons in Orland Park",
+     "url": "https://huludirectory.com/listing/liposuction-hospital-liposuction-surgeons-in-orland-park-2268232"
+    }
+   ]
+  },
+  {
+   "term": "research driven",
+   "count": 2,
+   "sources": 2,
+   "ratio": 97.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "How RSPN Ventures Differs from Traditional Real Estate Compa",
+     "url": "https://huludirectory.com/listing/how-rspn-ventures-differs-from-traditional-real-estate-companies-2268271"
+    },
+    {
+     "name": "Salary Survey in Bangalore",
+     "url": "https://exampledir.com/listing/salary-survey-in-bangalore-319660"
+    }
+   ]
+  },
+  {
+   "term": "scrapingrabbit",
+   "count": 3,
+   "sources": 3,
+   "ratio": 146.2,
+   "new": true,
+   "examples": [
+    {
+     "name": "ScrapingRabbit",
+     "url": "https://whatareyoubuilding.ai/product/scrapingrabbit"
+    },
+    {
+     "name": "ScrapingRabbit: web scraping API with free data tools — scor",
+     "url": "https://nothumansearch.ai/site/scrapingrabbit.com"
+    },
+    {
+     "name": "ScrapingRabbit Ready-made scraping APIs for social, shopping",
+     "url": "https://thehackstack.com/s/scrapingrabbit"
+    }
+   ]
+  }
+ ],
+ "clusters": [
+  {
+   "term": "mind reading",
+   "size": 7,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Rajesh Kumar - Interactive Event Magician and Mentalist",
+     "url": "https://exampledir.com/listing/rajesh-kumar--interactive-event-magician-and-mentalist-319645"
+    },
+    {
+     "name": "Rajesh Kumar - Interactive Magic for Events",
+     "url": "https://exampledir.com/listing/rajesh-kumar--interactive-magic-for-events-319647"
+    },
+    {
+     "name": "Rajesh Kumar | Interactive Magic, Mentalism & Event Shows",
+     "url": "https://exampledir.com/listing/rajesh-kumar-interactive-magic-mentalism-and-event-shows-319665"
+    },
+    {
+     "name": "Rajesh Kumar | Interactive Magic & Mind Reading for Events",
+     "url": "https://exampledir.com/listing/rajesh-kumar-interactive-magic-and-mind-reading-for-events-319646"
+    }
+   ]
+  },
+  {
+   "term": "official channel",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "TokenCDK",
+     "url": "https://tokencdk.com/"
+    },
+    {
+     "name": "TokenCDK Official-channel AI top-up codes with instant deliv",
+     "url": "https://thehackstack.com/s/tokencdk-2"
+    },
+    {
+     "name": "TokenCDK Official-channel AI top-ups: ChatGPT, Claude, Gemin",
+     "url": "https://thehackstack.com/s/tokencdk"
+    }
+   ]
+  },
+  {
+   "term": "plumber denver",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Denver Plumbing, Drain & Sewer Service",
+     "url": "https://exampledir.com/listing/denver-plumbing-drain-and-sewer-service-319632"
+    },
+    {
+     "name": "Professional Plumbers Denver",
+     "url": "https://azn8.com/listing/professional-plumbers-denver"
+    },
+    {
+     "name": "Professional Plumbers Denver Plumbing Services",
+     "url": "https://exampledir.com/listing/professional-plumbers-denver-plumbing-services-319631"
+    }
+   ]
+  },
+  {
+   "term": "muse video",
+   "size": 5,
+   "sources": 4,
+   "examples": [
+    {
+     "name": "Muse Video",
+     "url": "https://muse-video.ai/"
+    },
+    {
+     "name": "Muse Video 2 AI Generator: Free Prompts, 30s Clips | TryMuse",
+     "url": "https://nothumansearch.ai/site/musevideo2.online"
+    },
+    {
+     "name": "Muse Video 2 AI Video Generator: 720p With Sound, Up to 30s ",
+     "url": "https://nothumansearch.ai/site/musevideo-2.io"
+    },
+    {
+     "name": "Muse Video 2 AI video studio: 4-30s 720p clips with native a",
+     "url": "https://thehackstack.com/s/musevideo2"
+    }
+   ]
+  },
+  {
+   "term": "market news",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Byul",
+     "url": "https://byul.ai/"
+    },
+    {
+     "name": "Listing Updates",
+     "url": "https://aweblist.org/listing/listing-updates-986198"
+    },
+    {
+     "name": "OwlChart",
+     "url": "https://whatareyoubuilding.ai/product/owlchart"
+    }
+   ]
+  },
+  {
+   "term": "wedding festival",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Big Tent Events",
+     "url": "https://huludirectory.com/listing/big-tent-events-2268242"
+    },
+    {
+     "name": "Manyavar & Mohey",
+     "url": "https://manyavar.com/"
+    },
+    {
+     "name": "Manyavar & Mohey – Indian Celebration Wear",
+     "url": "https://exampledir.com/listing/manyavar-and-mohey-–-indian-celebration-wear-319644"
+    }
+   ]
+  },
+  {
+   "term": "prompt library",
+   "size": 4,
+   "sources": 4,
+   "examples": [
+    {
+     "name": "AhaPrompt: Turn a reference image or video into a ready AI p",
+     "url": "https://saasolution.io/tool/ahaprompt"
+    },
+    {
+     "name": "Amo.ng: Search and copy practical AI prompts for coding.",
+     "url": "https://awesomeindie.com/product/amo-ng"
+    },
+    {
+     "name": "copy.mom: save your AI prompts once, fill in the blanks, cop",
+     "url": "https://nothumansearch.ai/site/copy.mom"
+    },
+    {
+     "name": "Picshik",
+     "url": "https://picshik.com/"
+    }
+   ]
+  },
+  {
+   "term": "convert bank",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Bank Statement, Invoice & PDF to Excel Converter | Radar — s",
+     "url": "https://nothumansearch.ai/site/radarbg.com"
+    },
+    {
+     "name": "BankFeedTools Convert bank feeds to QuickBooks QBO & IIF loc",
+     "url": "https://thehackstack.com/s/bankfeedtools"
+    },
+    {
+     "name": "CSV to QBO Converter",
+     "url": "https://csvtoqbo.cc/"
+    }
+   ]
+  }
+ ],
+ "signals": [
+  "小词「mind reading」今日 7 个产品/2 个目录：Rajesh Kumar — Professional Magician, Mentalist & Illusionis、Rajesh Kumar - Interactive Magic for Events",
+  "小词「bailey makeup artist」今日 2 个产品/2 个目录：Taylor Bailey Makeup Artist、Taylor Bailey Makeup Artist - Skin-Focused Makeup",
+  "小词「indian celebration wear」今日 2 个产品/2 个目录：Manyavar & Mohey – Indian Celebration Wear、Manyavar & Mohey",
+  "同日小簇「mind reading」7 个相似产品：Rajesh Kumar - Interactive Event Magician and Mentalist、Rajesh Kumar - Interactive Magic for Events、Rajesh Kumar | Interactive Magic, Mentalism & Event Shows",
+  "同日小簇「official channel」3 个相似产品：TokenCDK、TokenCDK Official-channel AI top-up codes with instant deliv、TokenCDK Official-channel AI top-ups: ChatGPT, Claude, Gemin",
+  "跨目录同时出现：perplexity.ai（5 个目录）",
+  "跨目录同时出现：animot.app（3 个目录）"
+ ],
+ "repo": "https://github.com/i3u8/launch-directory-radar",
+ "report_url": "https://github.com/i3u8/launch-directory-radar/blob/main/reports/2026-12-18.md",
+ "niche_groups": "- AI视频生成与动画短片：muse video、30s 720p、animated film —— 用AI生成带音频的短视频片段或将故事转化为动画短片\n- 本地服务与个人品牌展示：plumber denver、board certified surgeon、bailey makeup artist、taylor bailey makeup、specialized trailer —— 水管工、外科医生、化妆师、物流等专业人士的个人品牌官网\n- 魔术与读心表演：mind reading、magic mind reading、magician mentalist illusionist —— 以读心术和魔术为核心的活动娱乐表演服务\n- 像素艺术与图像转换工具：pixel art grid、art grid —— 将图片转换为像素风格网格的创意小工具\n- 开发者基础设施与邮件服务：ai panel、database rule、email transactional、official channel、never expiring —— 面向开发者的AI令牌中转、数据库规则校验、事务邮件发送及永不过期密钥等基础能力\n- 印度节庆服饰电商：indian celebration wear、celebration wear —— 面向印度市场的节庆礼服品牌线上店铺"
+}
