@@ -7,36 +7,36 @@
 ## 最新结果 Latest
 
 <!-- LATEST:START -->
-**2026-12-18** · 新增 1464 · 监控 197 个目录（今日成功 150）
+**2026-12-19** · 新增 1389 · 监控 197 个目录（今日成功 171）
 
 聚焦小词 Top 15:
 
-- `mind reading` ×7（2 目录） 🆕：Rajesh Kumar — Professional Magician, Mentalist & Illusionis；Rajesh Kumar - Interactive Magic for Events
-- `bailey makeup artist` ×2（2 目录） 🆕：Taylor Bailey Makeup Artist；Taylor Bailey Makeup Artist - Skin-Focused Makeup
-- `indian celebration wear` ×2（2 目录） 🆕：Manyavar & Mohey – Indian Celebration Wear；Manyavar & Mohey
-- `pixel art grid` ×2（2 目录） 🆕：ImageToBlocks；Pixel Art Grid
-- `board certified surgeon` ×2（2 目录） 🆕：Dr. Srinath Kamineni；Liposuction Hospital | Liposuction Surgeons in Orland Park
-- `official channel` ×3（2 目录） 🆕：TokenCDK；TokenCDK Official-channel AI top-up codes with instant deliv
-- `plumber denver` ×3（3 目录） 🆕：Professional Plumbers Denver Plumbing Services；Denver Plumbing, Drain & Sewer Service
-- `muse video` ×5（4 目录）：Muse Video 2 AI Video Generator: 720p With Sound, Up to 30s ；Muse Video 2 AI Generator: Free Prompts, 30s Clips | TryMuse
-- `animated film` ×2（2 目录） 🆕：StoryHatch；couple.video: Turn the story of how you two met into a short
-- `ai panel` ×2（4 目录） 🆕：AI Panel；AI Panel — Token relay store — score 45/100 (ai-tools)
-- `database rule` ×2（2 目录） 🆕：Caelo；ShipCheck
-- `email transactional` ×2（2 目录） 🆕：SmartMailing；utobo Email Transactional, marketing & cold outreach email i
-- `rank possible` ×2（2 目录） 🆕：StitchDiag: Photo-led sewing machine troubleshooting for hom；IntroLink
-- `specialized trailer` ×2（2 目录） 🆕：Gopiban Logistics - Reliable Trailer and Heavy Cargo Kolkata；Gopiban Logistics - Trusted Trailer and Heavy Goods Best Tra
-- `never expiring` ×2（2 目录） 🆕：StemRift；Rowcode for Google Sheets
+- `centre near mumbai` ×6（2 目录） 🆕：Cannabis Addiction Treatment Rehab Centre Near Mumbai；Prescription Drug Rehab & De-Addiction Centre Near Mumbai
+- `hotel jageer palace` ×4（3 目录） 🆕：Hotel Jageer Palace；Hotel Jageer Palace - Delhi Hotel & Banquets
+- `analitika compound testing` ×3（4 目录） 🆕：Analitika Compound Testing；Analitika Compound Testing - HPLC Analysis
+- `septic tank cleaning` ×3（3 目录） 🆕：Septic Tank Cleaning & Pumping in Los Angeles；Septic Tank Cleaning & Septic Pumping
+- `certification practice exam` ×2（2 目录） 🆕：CloudAICert；Passumi
+- `constant tab switching` ×2（2 目录） 🆕：Mervadon；Mervadon: NotebookLM Workspace
+- `affordable comfortable hostel` ×2（2 目录） 🆕：Best hostels in delhi for travellers；Hostels in delhi for traverlers
+- `balance bike kids` ×2（3 目录） 🆕：KidsTravelLab；Best Kids Bikes, Strollers & Scooters | KidsTravelLab — scor
+- `custom soundboard instantly` ×2（2 目录） 🆕：Soundbuttons；Soundbuttons | 8,649 Free Sound Buttons, No Signup — score 5
+- `dealer distributor partner` ×2（2 目录） 🆕：IT Security Appliances Dealer, Distributor & Partner in Indi；KVM Switches & PDU Dealer, Distributor & Partner in India
+- `game engaging activity` ×2（2 目录） 🆕：Kids Birthday Places in Khajaguda | The Kidz Land；Kids Birthday Places in Hyderabad | The Kidz Land
+- `mac markup note` ×2（2 目录） 🆕：MagicSpeak — Offline Speech to Text for Mac, Markup & Notes ；MagicSpeak
+- `mtg truck shop` ×2（3 目录） 🆕：MTG Truck Shops - Mobile Transportation Group Inc；MTG Truck Shops Mobile Diesel Repair
+- `chess game` ×3（3 目录） 🆕：ChessGlint；NerdChess: Find the move that lost your chess game, then tra
+- `markdown report` ×3（4 目录） 🆕：Clipy: AI Agent-Native Screen recorder；Report Publisher for VS Code by Interoperia
 
 微赛道归纳:
 
-- AI视频生成与动画短片：muse video、30s 720p、animated film —— 用AI生成带音频的短视频片段或将故事转化为动画短片
-- 本地服务与个人品牌展示：plumber denver、board certified surgeon、bailey makeup artist、taylor bailey makeup、specialized trailer —— 水管工、外科医生、化妆师、物流等专业人士的个人品牌官网
-- 魔术与读心表演：mind reading、magic mind reading、magician mentalist illusionist —— 以读心术和魔术为核心的活动娱乐表演服务
-- 像素艺术与图像转换工具：pixel art grid、art grid —— 将图片转换为像素风格网格的创意小工具
-- 开发者基础设施与邮件服务：ai panel、database rule、email transactional、official channel、never expiring —— 面向开发者的AI令牌中转、数据库规则校验、事务邮件发送及永不过期密钥等基础能力
-- 印度节庆服饰电商：indian celebration wear、celebration wear —— 面向印度市场的节庆礼服品牌线上店铺
+- 成瘾康复与戒毒治疗中心：centre near mumbai、rehab centre near —— 面向印度市场的药物/成瘾康复医疗机构信息聚合与导流
+- 本地家庭服务与设施维修：septic tank cleaning、septic tank pumping、mtg truck shop —— 化粪池清掏泵吸及移动柴油卡车维修等线下服务撮合
+- 亲子出行装备与活动：balance bike kids、bike jogging stroller、game engaging activity —— 儿童骑行/慢跑推车等出行装备导购及生日派对场地推荐
+- AI生产力与开发者工具：constant tab switching、mac markup note、markdown report、custom soundboard instantly、funny audio clip —— 浏览器标签管理、Mac端语音转写标注、AI录屏报告、即时音效板等效率与创意工具
+- 认证考试备考与B2B渠道分销：certification practice exam、dealer distributor partner —— IT认证模拟考试练习平台及印度市场IT硬件经销商/合作伙伴目录
+- 德里住宿与酒店信息聚合：hotel jageer palace、hotel jageer、affordable comfortable hostel、connaught place ideal、chess game —— 德里经济型旅舍与宴会酒店推荐，辅以棋类休闲内容
 
-完整报告: [reports/2026-12-18.md](reports/2026-12-18.md)
+完整报告: [reports/2026-12-19.md](reports/2026-12-19.md)
 <!-- LATEST:END -->
 
 ## 筛查概况 Screening summary

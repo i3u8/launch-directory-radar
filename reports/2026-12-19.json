@@ -1,0 +1,707 @@
+{
+ "date": "2026-12-19",
+ "sources_total": 478,
+ "sources_enabled": 197,
+ "sources_ok": 171,
+ "sources_failed": 26,
+ "failed_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "hyzenpro-com",
+  "madewithstack-com",
+  "agentsearchengine-app",
+  "agentsindex-ai",
+  "foundr-ai",
+  "land-book-com",
+  "verzeichnis4you-de",
+  "aiagentautomation-site",
+  "aier-im",
+  "aiimagetools-io",
+  "apprater-net",
+  "discoverly-tech",
+  "dowseai-com",
+  "humanornot-co",
+  "justbuildapps-com",
+  "listai-cc",
+  "nextweekai-com"
+ ],
+ "flagged_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "hyzenpro-com",
+  "madewithstack-com",
+  "agentsearchengine-app",
+  "agentsindex-ai",
+  "foundr-ai",
+  "verzeichnis4you-de",
+  "aiagentautomation-site",
+  "aier-im",
+  "aiimagetools-io",
+  "apprater-net",
+  "discoverly-tech",
+  "dowseai-com",
+  "humanornot-co",
+  "justbuildapps-com",
+  "listai-cc",
+  "nextweekai-com",
+  "openfuture-ai",
+  "phototoolfinder-com",
+  "saasworthy-com",
+  "tools-landin-page",
+  "trillionagent-com",
+  "webinhalt-de"
+ ],
+ "new_today": 1389,
+ "new_today_unique": 1323,
+ "ai_share_today": 0.31,
+ "ai_share_30d": 0.24,
+ "niche_terms": [
+  {
+   "term": "centre near mumbai",
+   "count": 6,
+   "sources": 2,
+   "ratio": 306.3,
+   "new": true,
+   "examples": [
+    {
+     "name": "Cannabis Addiction Treatment Rehab Centre Near Mumbai",
+     "url": "https://aweblist.org/listing/cannabis-addiction-treatment-rehab-centre-near-mumbai-986494"
+    },
+    {
+     "name": "Prescription Drug Rehab & De-Addiction Centre Near Mumbai",
+     "url": "https://aweblist.org/listing/prescription-drug-rehab-and-de-addiction-centre-near-mumbai-986498"
+    },
+    {
+     "name": "Psychiatric Disorders Treatment & Rehab Centre Near Mumbai",
+     "url": "https://aweblist.org/listing/psychiatric-disorders-treatment-and-rehab-centre-near-mumbai-986500"
+    }
+   ]
+  },
+  {
+   "term": "hotel jageer palace",
+   "count": 4,
+   "sources": 3,
+   "ratio": 204.2,
+   "new": true,
+   "examples": [
+    {
+     "name": "Hotel Jageer Palace",
+     "url": "https://exampledir.com/listing/hotel-jageer-palace-319863"
+    },
+    {
+     "name": "Hotel Jageer Palace - Delhi Hotel & Banquets",
+     "url": "https://exampledir.com/listing/hotel-jageer-palace--delhi-hotel-and-banquets-319868"
+    },
+    {
+     "name": "Hotel Jageer Palace - Rajouri Garden Delhi",
+     "url": "https://exampledir.com/listing/hotel-jageer-palace--rajouri-garden-delhi-319866"
+    }
+   ]
+  },
+  {
+   "term": "analitika compound testing",
+   "count": 3,
+   "sources": 4,
+   "ratio": 153.2,
+   "new": true,
+   "examples": [
+    {
+     "name": "Analitika Compound Testing",
+     "url": "https://exampledir.com/listing/analitika-compound-testing-319875"
+    },
+    {
+     "name": "Analitika Compound Testing - HPLC Analysis",
+     "url": "https://exampledir.com/listing/analitika-compound-testing--hplc-analysis-319876"
+    },
+    {
+     "name": "HPLC Compound Testing for Research Samples",
+     "url": "https://exampledir.com/listing/hplc-compound-testing-for-research-samples-319877"
+    }
+   ]
+  },
+  {
+   "term": "septic tank cleaning",
+   "count": 3,
+   "sources": 3,
+   "ratio": 153.2,
+   "new": true,
+   "examples": [
+    {
+     "name": "Septic Tank Cleaning & Pumping in Los Angeles",
+     "url": "https://exampledir.com/listing/septic-tank-cleaning-and-pumping-in-los-angeles-319873"
+    },
+    {
+     "name": "Septic Tank Cleaning & Septic Pumping",
+     "url": "https://exampledir.com/listing/septic-tank-cleaning-and-septic-pumping-319874"
+    },
+    {
+     "name": "Septic Services Los Angeles",
+     "url": "https://septicserviceslosangeles.com/"
+    }
+   ]
+  },
+  {
+   "term": "certification practice exam",
+   "count": 2,
+   "sources": 2,
+   "ratio": 102.1,
+   "new": true,
+   "examples": [
+    {
+     "name": "CloudAICert",
+     "url": "https://cloudaicert.com/"
+    },
+    {
+     "name": "Passumi",
+     "url": "https://postlaunchkit.com/directory/passumi"
+    }
+   ]
+  },
+  {
+   "term": "constant tab switching",
+   "count": 2,
+   "sources": 2,
+   "ratio": 102.1,
+   "new": true,
+   "examples": [
+    {
+     "name": "Mervadon",
+     "url": "https://mervadon.com/"
+    },
+    {
+     "name": "Mervadon: NotebookLM Workspace",
+     "url": "https://mervadon.com/"
+    }
+   ]
+  },
+  {
+   "term": "affordable comfortable hostel",
+   "count": 2,
+   "sources": 2,
+   "ratio": 102.1,
+   "new": true,
+   "examples": [
+    {
+     "name": "Best hostels in delhi for travellers",
+     "url": "https://huludirectory.com/listing/best-hostels-in-delhi-for-travellers-2268476"
+    },
+    {
+     "name": "Hostels in delhi for traverlers",
+     "url": "https://exampledir.com/listing/hostels-in-delhi-for-traverlers-319885"
+    }
+   ]
+  },
+  {
+   "term": "balance bike kids",
+   "count": 2,
+   "sources": 3,
+   "ratio": 102.1,
+   "new": true,
+   "examples": [
+    {
+     "name": "KidsTravelLab",
+     "url": "https://a2place.com/listing/kidstravellab-720003"
+    },
+    {
+     "name": "Best Kids Bikes, Strollers & Scooters | KidsTravelLab — scor",
+     "url": "https://nothumansearch.ai/site/kidstravellab.com"
+    }
+   ]
+  },
+  {
+   "term": "custom soundboard instantly",
+   "count": 2,
+   "sources": 2,
+   "ratio": 102.1,
+   "new": true,
+   "examples": [
+    {
+     "name": "Soundbuttons",
+     "url": "https://a2place.com/listing/soundbuttons-719995"
+    },
+    {
+     "name": "Soundbuttons | 8,649 Free Sound Buttons, No Signup — score 5",
+     "url": "https://nothumansearch.ai/site/soundbuttons.cc"
+    }
+   ]
+  },
+  {
+   "term": "dealer distributor partner",
+   "count": 2,
+   "sources": 2,
+   "ratio": 102.1,
+   "new": true,
+   "examples": [
+    {
+     "name": "IT Security Appliances Dealer, Distributor & Partner in Indi",
+     "url": "https://directory6.org/listing/it-security-appliances-dealer-distributor-and-partner-in-india-733192"
+    },
+    {
+     "name": "KVM Switches & PDU Dealer, Distributor & Partner in India",
+     "url": "https://aweblist.org/listing/kvm-switches-and-pdu-dealer-distributor-and-partner-in-india-986492"
+    }
+   ]
+  },
+  {
+   "term": "game engaging activity",
+   "count": 2,
+   "sources": 2,
+   "ratio": 102.1,
+   "new": true,
+   "examples": [
+    {
+     "name": "Kids Birthday Places in Khajaguda | The Kidz Land",
+     "url": "https://directory6.org/listing/kids-birthday-places-in-khajaguda-the-kidz-land-733196"
+    },
+    {
+     "name": "Kids Birthday Places in Hyderabad | The Kidz Land",
+     "url": "https://directory6.org/listing/kids-birthday-places-in-hyderabad-the-kidz-land-733214"
+    }
+   ]
+  },
+  {
+   "term": "mac markup note",
+   "count": 2,
+   "sources": 2,
+   "ratio": 102.1,
+   "new": true,
+   "examples": [
+    {
+     "name": "MagicSpeak — Offline Speech to Text for Mac, Markup & Notes ",
+     "url": "https://nothumansearch.ai/site/magicspeak.app"
+    },
+    {
+     "name": "MagicSpeak",
+     "url": "https://azn8.com/listing/magicspeak"
+    }
+   ]
+  },
+  {
+   "term": "mtg truck shop",
+   "count": 2,
+   "sources": 3,
+   "ratio": 102.1,
+   "new": true,
+   "examples": [
+    {
+     "name": "MTG Truck Shops - Mobile Transportation Group Inc",
+     "url": "https://exampledir.com/listing/mtg-truck-shops--mobile-transportation-group-inc-319879"
+    },
+    {
+     "name": "MTG Truck Shops Mobile Diesel Repair",
+     "url": "https://exampledir.com/listing/mtg-truck-shops-mobile-diesel-repair-319880"
+    }
+   ]
+  },
+  {
+   "term": "chess game",
+   "count": 3,
+   "sources": 3,
+   "ratio": 153.2,
+   "new": true,
+   "examples": [
+    {
+     "name": "ChessGlint",
+     "url": "https://postlaunchkit.com/directory/chessglint"
+    },
+    {
+     "name": "NerdChess: Find the move that lost your chess game, then tra",
+     "url": "https://saasolution.io/tool/nerdchess"
+    },
+    {
+     "name": "Check it out 👉",
+     "url": "https://thehackstack.com/s/chessanalysis"
+    }
+   ]
+  },
+  {
+   "term": "markdown report",
+   "count": 3,
+   "sources": 4,
+   "ratio": 153.2,
+   "new": true,
+   "examples": [
+    {
+     "name": "Clipy: AI Agent-Native Screen recorder",
+     "url": "https://awesomeindie.com/product/clipy"
+    },
+    {
+     "name": "Report Publisher for VS Code by Interoperia",
+     "url": "https://postlaunchkit.com/directory/report-publisher-for-vs-code-by-interoperia"
+    },
+    {
+     "name": "LightPage",
+     "url": "https://postlaunchkit.com/directory/lightpage"
+    }
+   ]
+  }
+ ],
+ "new_terms": [
+  {
+   "term": "rehab centre near",
+   "count": 3,
+   "sources": 2,
+   "ratio": 153.2,
+   "new": true,
+   "examples": [
+    {
+     "name": "Cannabis Addiction Treatment Rehab Centre Near Mumbai",
+     "url": "https://aweblist.org/listing/cannabis-addiction-treatment-rehab-centre-near-mumbai-986494"
+    },
+    {
+     "name": "Psychiatric Disorders Treatment & Rehab Centre Near Mumbai",
+     "url": "https://aweblist.org/listing/psychiatric-disorders-treatment-and-rehab-centre-near-mumbai-986500"
+    },
+    {
+     "name": "Life at Verity Residential Recovery Centre Near Mumbai",
+     "url": "https://aweblist.org/listing/life-at-verity-residential-recovery-centre-near-mumbai-986506"
+    }
+   ]
+  },
+  {
+   "term": "septic tank pumping",
+   "count": 3,
+   "sources": 2,
+   "ratio": 153.2,
+   "new": true,
+   "examples": [
+    {
+     "name": "Septic Services Los Angeles",
+     "url": "https://exampledir.com/listing/septic-services-los-angeles-319872"
+    },
+    {
+     "name": "Septic Tank Cleaning & Pumping in Los Angeles",
+     "url": "https://exampledir.com/listing/septic-tank-cleaning-and-pumping-in-los-angeles-319873"
+    },
+    {
+     "name": "Septic Tank Cleaning & Septic Pumping",
+     "url": "https://exampledir.com/listing/septic-tank-cleaning-and-septic-pumping-319874"
+    }
+   ]
+  },
+  {
+   "term": "hotel jageer",
+   "count": 4,
+   "sources": 3,
+   "ratio": 204.2,
+   "new": true,
+   "examples": [
+    {
+     "name": "Hotel Jageer Palace",
+     "url": "https://exampledir.com/listing/hotel-jageer-palace-319863"
+    },
+    {
+     "name": "Hotel Jageer Palace - Delhi Hotel & Banquets",
+     "url": "https://exampledir.com/listing/hotel-jageer-palace--delhi-hotel-and-banquets-319868"
+    },
+    {
+     "name": "Hotel Jageer Palace - Rajouri Garden Delhi",
+     "url": "https://exampledir.com/listing/hotel-jageer-palace--rajouri-garden-delhi-319866"
+    }
+   ]
+  },
+  {
+   "term": "bike jogging stroller",
+   "count": 2,
+   "sources": 3,
+   "ratio": 102.1,
+   "new": true,
+   "examples": [
+    {
+     "name": "KidsTravelLab",
+     "url": "https://a2place.com/listing/kidstravellab-720003"
+    },
+    {
+     "name": "Best Kids Bikes, Strollers & Scooters | KidsTravelLab — scor",
+     "url": "https://nothumansearch.ai/site/kidstravellab.com"
+    }
+   ]
+  },
+  {
+   "term": "connaught place ideal",
+   "count": 2,
+   "sources": 2,
+   "ratio": 102.1,
+   "new": true,
+   "examples": [
+    {
+     "name": "Best hostels in delhi for travellers",
+     "url": "https://huludirectory.com/listing/best-hostels-in-delhi-for-travellers-2268476"
+    },
+    {
+     "name": "Hostels in delhi for traverlers",
+     "url": "https://exampledir.com/listing/hostels-in-delhi-for-traverlers-319885"
+    }
+   ]
+  },
+  {
+   "term": "funny audio clip",
+   "count": 2,
+   "sources": 2,
+   "ratio": 102.1,
+   "new": true,
+   "examples": [
+    {
+     "name": "Soundbuttons",
+     "url": "https://a2place.com/listing/soundbuttons-719995"
+    },
+    {
+     "name": "Soundbuttons | 8,649 Free Sound Buttons, No Signup — score 5",
+     "url": "https://nothumansearch.ai/site/soundbuttons.cc"
+    }
+   ]
+  },
+  {
+   "term": "indoor game engaging",
+   "count": 2,
+   "sources": 2,
+   "ratio": 102.1,
+   "new": true,
+   "examples": [
+    {
+     "name": "Kids Birthday Places in Khajaguda | The Kidz Land",
+     "url": "https://directory6.org/listing/kids-birthday-places-in-khajaguda-the-kidz-land-733196"
+    },
+    {
+     "name": "Kids Birthday Places in Hyderabad | The Kidz Land",
+     "url": "https://directory6.org/listing/kids-birthday-places-in-hyderabad-the-kidz-land-733214"
+    }
+   ]
+  },
+  {
+   "term": "recovery centre near",
+   "count": 2,
+   "sources": 2,
+   "ratio": 102.1,
+   "new": true,
+   "examples": [
+    {
+     "name": "Life at Verity Residential Recovery Centre Near Mumbai",
+     "url": "https://aweblist.org/listing/life-at-verity-residential-recovery-centre-near-mumbai-986506"
+    },
+    {
+     "name": "Rehab & Addiction Treatment Recovery Centre near Mumbai",
+     "url": "https://aweblist.org/listing/rehab-and-addiction-treatment-recovery-centre-near-mumbai-986487"
+    }
+   ]
+  },
+  {
+   "term": "truck shop mobile",
+   "count": 2,
+   "sources": 3,
+   "ratio": 102.1,
+   "new": true,
+   "examples": [
+    {
+     "name": "MTG Truck Shops - Mobile Transportation Group Inc",
+     "url": "https://exampledir.com/listing/mtg-truck-shops--mobile-transportation-group-inc-319879"
+    },
+    {
+     "name": "MTG Truck Shops Mobile Diesel Repair",
+     "url": "https://exampledir.com/listing/mtg-truck-shops-mobile-diesel-repair-319880"
+    }
+   ]
+  },
+  {
+   "term": "analitika compound",
+   "count": 3,
+   "sources": 4,
+   "ratio": 153.2,
+   "new": true,
+   "examples": [
+    {
+     "name": "Analitika Compound Testing",
+     "url": "https://exampledir.com/listing/analitika-compound-testing-319875"
+    },
+    {
+     "name": "Analitika Compound Testing - HPLC Analysis",
+     "url": "https://exampledir.com/listing/analitika-compound-testing--hplc-analysis-319876"
+    },
+    {
+     "name": "HPLC Compound Testing for Research Samples",
+     "url": "https://exampledir.com/listing/hplc-compound-testing-for-research-samples-319877"
+    }
+   ]
+  }
+ ],
+ "clusters": [
+  {
+   "term": "centre near mumbai",
+   "size": 6,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Cannabis Addiction Treatment Rehab Centre Near Mumbai",
+     "url": "https://aweblist.org/listing/cannabis-addiction-treatment-rehab-centre-near-mumbai-986494"
+    },
+    {
+     "name": "Life at Verity Residential Recovery Centre Near Mumbai",
+     "url": "https://aweblist.org/listing/life-at-verity-residential-recovery-centre-near-mumbai-986506"
+    },
+    {
+     "name": "Premium Drug Addiction Rehabilitation Centre Near Mumbai",
+     "url": "https://aweblist.org/listing/premium-drug-addiction-rehabilitation-centre-near-mumbai-986495"
+    },
+    {
+     "name": "Prescription Drug Rehab & De-Addiction Centre Near Mumbai",
+     "url": "https://aweblist.org/listing/prescription-drug-rehab-and-de-addiction-centre-near-mumbai-986498"
+    }
+   ]
+  },
+  {
+   "term": "hotel jageer palace",
+   "size": 4,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Hotel Jageer Palace",
+     "url": "https://hoteljageerpalace.com/"
+    },
+    {
+     "name": "Hotel Jageer Palace - Delhi Hotel & Banquets",
+     "url": "https://exampledir.com/listing/hotel-jageer-palace--delhi-hotel-and-banquets-319868"
+    },
+    {
+     "name": "Hotel Jageer Palace - Rajouri Garden Delhi",
+     "url": "https://exampledir.com/listing/hotel-jageer-palace--rajouri-garden-delhi-319866"
+    },
+    {
+     "name": "Hotel Jageer Palace - Rajouri Garden Delhi Hotel",
+     "url": "https://exampledir.com/listing/hotel-jageer-palace--rajouri-garden-delhi-hotel-319867"
+    }
+   ]
+  },
+  {
+   "term": "analitika compound testing",
+   "size": 3,
+   "sources": 4,
+   "examples": [
+    {
+     "name": "Analitika Compound Testing",
+     "url": "https://analitikatesting.ca/"
+    },
+    {
+     "name": "Analitika Compound Testing - HPLC Analysis",
+     "url": "https://exampledir.com/listing/analitika-compound-testing--hplc-analysis-319876"
+    },
+    {
+     "name": "HPLC Compound Testing for Research Samples",
+     "url": "https://exampledir.com/listing/hplc-compound-testing-for-research-samples-319877"
+    }
+   ]
+  },
+  {
+   "term": "septic tank cleaning",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Septic Services Los Angeles",
+     "url": "https://septicserviceslosangeles.com/"
+    },
+    {
+     "name": "Septic Tank Cleaning & Pumping in Los Angeles",
+     "url": "https://exampledir.com/listing/septic-tank-cleaning-and-pumping-in-los-angeles-319873"
+    },
+    {
+     "name": "Septic Tank Cleaning & Septic Pumping",
+     "url": "https://exampledir.com/listing/septic-tank-cleaning-and-septic-pumping-319874"
+    }
+   ]
+  },
+  {
+   "term": "chess game",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Check it out 👉",
+     "url": "https://thehackstack.com/s/chessanalysis"
+    },
+    {
+     "name": "ChessGlint",
+     "url": "https://postlaunchkit.com/directory/chessglint"
+    },
+    {
+     "name": "NerdChess: Find the move that lost your chess game, then tra",
+     "url": "https://saasolution.io/tool/nerdchess"
+    }
+   ]
+  },
+  {
+   "term": "markdown report",
+   "size": 3,
+   "sources": 4,
+   "examples": [
+    {
+     "name": "Clipy: AI Agent-Native Screen recorder",
+     "url": "https://awesomeindie.com/product/clipy"
+    },
+    {
+     "name": "LightPage",
+     "url": "https://lightpage.hqdx.store/"
+    },
+    {
+     "name": "Report Publisher for VS Code by Interoperia",
+     "url": "https://postlaunchkit.com/directory/report-publisher-for-vs-code-by-interoperia"
+    }
+   ]
+  },
+  {
+   "term": "medical education",
+   "size": 6,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "MBBS in Bangladesh – Fees, Admission & Top Medical Colleges",
+     "url": "https://aweblist.org/listing/mbbs-in-bangladesh-–-fees-admission-and-top-medical-colleges-986529"
+    },
+    {
+     "name": "MBBS in Russia – Affordable Medical Education for Indian Stu",
+     "url": "https://aweblist.org/listing/mbbs-in-russia-–-affordable-medical-education-for-indian-students-986485"
+    },
+    {
+     "name": "MedGurukul",
+     "url": "https://medgurukul.com/"
+    },
+    {
+     "name": "Medical Universities in Russia – Top Colleges for Indian Stu",
+     "url": "https://aweblist.org/listing/medical-universities-in-russia-–-top-colleges-for-indian-students-986491"
+    }
+   ]
+  },
+  {
+   "term": "assisted coding",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Avante.nvim",
+     "url": "https://github.com/avante-corp/avante.nvim"
+    },
+    {
+     "name": "Introducing GLM 5.4 on Amazon Bedrock",
+     "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock"
+    },
+    {
+     "name": "Zed",
+     "url": "https://zed.dev/"
+    }
+   ]
+  }
+ ],
+ "signals": [
+  "小词「centre near mumbai」今日 6 个产品/2 个目录：Cannabis Addiction Treatment Rehab Centre Near Mumbai、Prescription Drug Rehab & De-Addiction Centre Near Mumbai",
+  "小词「hotel jageer palace」今日 4 个产品/3 个目录：Hotel Jageer Palace、Hotel Jageer Palace - Delhi Hotel & Banquets",
+  "小词「analitika compound testing」今日 3 个产品/4 个目录：Analitika Compound Testing、Analitika Compound Testing - HPLC Analysis",
+  "同日小簇「centre near mumbai」6 个相似产品：Cannabis Addiction Treatment Rehab Centre Near Mumbai、Life at Verity Residential Recovery Centre Near Mumbai、Premium Drug Addiction Rehabilitation Centre Near Mumbai",
+  "同日小簇「hotel jageer palace」4 个相似产品：Hotel Jageer Palace、Hotel Jageer Palace - Delhi Hotel & Banquets、Hotel Jageer Palace - Rajouri Garden Delhi",
+  "跨目录同时出现：blog.google（5 个目录）",
+  "跨目录同时出现：huggingface.co（4 个目录）"
+ ],
+ "repo": "https://github.com/i3u8/launch-directory-radar",
+ "report_url": "https://github.com/i3u8/launch-directory-radar/blob/main/reports/2026-12-19.md",
+ "niche_groups": "- 成瘾康复与戒毒治疗中心：centre near mumbai、rehab centre near —— 面向印度市场的药物/成瘾康复医疗机构信息聚合与导流\n- 本地家庭服务与设施维修：septic tank cleaning、septic tank pumping、mtg truck shop —— 化粪池清掏泵吸及移动柴油卡车维修等线下服务撮合\n- 亲子出行装备与活动：balance bike kids、bike jogging stroller、game engaging activity —— 儿童骑行/慢跑推车等出行装备导购及生日派对场地推荐\n- AI生产力与开发者工具：constant tab switching、mac markup note、markdown report、custom soundboard instantly、funny audio clip —— 浏览器标签管理、Mac端语音转写标注、AI录屏报告、即时音效板等效率与创意工具\n- 认证考试备考与B2B渠道分销：certification practice exam、dealer distributor partner —— IT认证模拟考试练习平台及印度市场IT硬件经销商/合作伙伴目录\n- 德里住宿与酒店信息聚合：hotel jageer palace、hotel jageer、affordable comfortable hostel、connaught place ideal、chess game —— 德里经济型旅舍与宴会酒店推荐，辅以棋类休闲内容"
+}
