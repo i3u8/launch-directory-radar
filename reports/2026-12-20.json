@@ -1,0 +1,711 @@
+{
+ "date": "2026-12-20",
+ "sources_total": 478,
+ "sources_enabled": 197,
+ "sources_ok": 171,
+ "sources_failed": 26,
+ "failed_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "hyzenpro-com",
+  "madewithstack-com",
+  "promoteindex-com",
+  "agentsearchengine-app",
+  "agentsindex-ai",
+  "foundr-ai",
+  "verzeichnis4you-de",
+  "aiagentautomation-site",
+  "aier-im",
+  "aiimagetools-io",
+  "apprater-net",
+  "discoverly-tech",
+  "dowseai-com",
+  "humanornot-co",
+  "justbuildapps-com",
+  "listai-cc",
+  "nextweekai-com"
+ ],
+ "flagged_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "hyzenpro-com",
+  "madewithstack-com",
+  "agentsearchengine-app",
+  "agentsindex-ai",
+  "foundr-ai",
+  "verzeichnis4you-de",
+  "aiagentautomation-site",
+  "aier-im",
+  "aiimagetools-io",
+  "apprater-net",
+  "discoverly-tech",
+  "dowseai-com",
+  "humanornot-co",
+  "justbuildapps-com",
+  "listai-cc",
+  "nextweekai-com",
+  "openfuture-ai",
+  "phototoolfinder-com",
+  "saasworthy-com",
+  "tools-landin-page",
+  "trillionagent-com",
+  "webinhalt-de"
+ ],
+ "new_today": 1521,
+ "new_today_unique": 1439,
+ "ai_share_today": 0.26,
+ "ai_share_30d": 0.25,
+ "niche_terms": [
+  {
+   "term": "qr code printing",
+   "count": 7,
+   "sources": 2,
+   "ratio": 327.4,
+   "new": true,
+   "examples": [
+    {
+     "name": "Payedly",
+     "url": "https://exampledir.com/listing/payedly-320087"
+    },
+    {
+     "name": "Payedly - QR Code Printing and Automation Software",
+     "url": "https://exampledir.com/listing/payedly--qr-code-printing-and-automation-software-320088"
+    },
+    {
+     "name": "Payedly - QR Code Printing and Automation for Cyber Cafes",
+     "url": "https://exampledir.com/listing/payedly--qr-code-printing-and-automation-for-cyber-cafes-320102"
+    }
+   ]
+  },
+  {
+   "term": "finishe 64+ shade",
+   "count": 3,
+   "sources": 3,
+   "ratio": 140.3,
+   "new": true,
+   "examples": [
+    {
+     "name": "NailDesigning",
+     "url": "https://directory6.org/listing/naildesigning-733345"
+    },
+    {
+     "name": "French tip nails",
+     "url": "https://aweblist.org/listing/french-tip-nails-986665"
+    },
+    {
+     "name": "Nail Designing",
+     "url": "https://postlaunchkit.com/directory/nail-designing"
+    }
+   ]
+  },
+  {
+   "term": "jenny white",
+   "count": 4,
+   "sources": 2,
+   "ratio": 187.1,
+   "new": true,
+   "examples": [
+    {
+     "name": "Jenny White Medical Thrillers, Keynote speaking, Art therapy",
+     "url": "https://exampledir.com/listing/jenny-white-medical-thrillers-keynote-speaking-art-therapy-books-self-help-320095"
+    },
+    {
+     "name": "Jenny White's Abbey Roberts RN Medical Thriller Books",
+     "url": "https://exampledir.com/listing/jenny-whites-abbey-roberts-rn-medical-thriller-books-320104"
+    },
+    {
+     "name": "Medical Thrillers by Canadian Author Jenny White",
+     "url": "https://exampledir.com/listing/medical-thrillers-by-canadian-author-jenny-white-320103"
+    }
+   ]
+  },
+  {
+   "term": "loom craft",
+   "count": 4,
+   "sources": 2,
+   "ratio": 187.1,
+   "new": true,
+   "examples": [
+    {
+     "name": "Loom Crafts",
+     "url": "https://exampledir.com/listing/loom-crafts-320118"
+    },
+    {
+     "name": "Outdoor furniture made in India since 2005",
+     "url": "https://exampledir.com/listing/outdoor-furniture-made-in-india-since-2005-320121"
+    },
+    {
+     "name": "Loom Crafts Outdoor Furniture",
+     "url": "https://exampledir.com/listing/loom-crafts-outdoor-furniture-320120"
+    }
+   ]
+  },
+  {
+   "term": "vhs photo filter",
+   "count": 2,
+   "sources": 2,
+   "ratio": 93.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "sameply (VHS Filter)",
+     "url": "https://postlaunchkit.com/directory/sameply-vhs-filter"
+    },
+    {
+     "name": "sameply - Free VHS Photo Filter",
+     "url": "https://directory6.org/listing/sameply--free-vhs-photo-filter-733353"
+    }
+   ]
+  },
+  {
+   "term": "adult body proportion",
+   "count": 2,
+   "sources": 2,
+   "ratio": 93.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "ShapePeek",
+     "url": "https://shapepeek.com/"
+    },
+    {
+     "name": "ShapePeek Compare adult body proportions in 2D and 3D. 💬 0 C",
+     "url": "https://thehackstack.com/s/shapepeek"
+    }
+   ]
+  },
+  {
+   "term": "china sourcing agency",
+   "count": 2,
+   "sources": 2,
+   "ratio": 93.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Yinhan Sourcing - Best China Sourcing Agent in China",
+     "url": "https://huludirectory.com/listing/yinhan-sourcing--best-china-sourcing-agent-in-china-2268669"
+    },
+    {
+     "name": "Yinhan Sourcing - China Sourcing Agent in Shenzhen",
+     "url": "https://aweblist.org/listing/yinhan-sourcing--china-sourcing-agent-in-shenzhen-986659"
+    }
+   ]
+  },
+  {
+   "term": "google calendar apple",
+   "count": 2,
+   "sources": 2,
+   "ratio": 93.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Image to Calendar: Turn photos, screenshots, and PDFs into e",
+     "url": "https://awesomeindie.com/product/image-to-calendar"
+    },
+    {
+     "name": "Notion to Calendar: See the dates from your Notion databases",
+     "url": "https://saasolution.io/tool/notion-to-calendar"
+    }
+   ]
+  },
+  {
+   "term": "hindi punjabi tamil",
+   "count": 2,
+   "sources": 2,
+   "ratio": 93.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Indian IPTV Channels - IPTV Indian Channels in USA",
+     "url": "https://directory6.org/listing/indian-iptv-channels--iptv-indian-channels-in-usa-733329"
+    },
+    {
+     "name": "Glo IPTV and Mom IPTV - Indian IPTV Channels USA",
+     "url": "https://aweblist.org/listing/glo-iptv-and-mom-iptv--indian-iptv-channels-usa-986641"
+    }
+   ]
+  },
+  {
+   "term": "memevibe meme maker",
+   "count": 2,
+   "sources": 2,
+   "ratio": 93.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Memevibe: Meme Maker",
+     "url": "https://postlaunchkit.com/directory/memevibe-meme-maker"
+    },
+    {
+     "name": "Memevibe: Meme Maker Memes from templates, your photos and G",
+     "url": "https://thehackstack.com/s/zhiqiaostech-4"
+    }
+   ]
+  },
+  {
+   "term": "public building permit",
+   "count": 2,
+   "sources": 2,
+   "ratio": 93.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "ParcelPermit",
+     "url": "https://postlaunchkit.com/directory/parcelpermit"
+    },
+    {
+     "name": "SubBidBoard",
+     "url": "https://subbidboard.fragrantdepot32.chatgpt.site/"
+    }
+   ]
+  },
+  {
+   "term": "single purpose file",
+   "count": 2,
+   "sources": 2,
+   "ratio": 93.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Great Basics",
+     "url": "https://postlaunchkit.com/directory/great-basics"
+    },
+    {
+     "name": "Great Basics Twelve single-purpose file tools, one sign-in, ",
+     "url": "https://thehackstack.com/s/greatwork"
+    }
+   ]
+  },
+  {
+   "term": "summr ai recreate",
+   "count": 2,
+   "sources": 2,
+   "ratio": 93.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Summrs AI",
+     "url": "https://directory6.org/listing/summrs-ai-733344"
+    },
+    {
+     "name": "Summrs AI - AI video template generator",
+     "url": "https://exampledir.com/listing/summrs-ai--ai-video-template-generator-320096"
+    }
+   ]
+  },
+  {
+   "term": "three editable reply",
+   "count": 2,
+   "sources": 2,
+   "ratio": 93.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "ReplyPick",
+     "url": "https://replypick.com/"
+    },
+    {
+     "name": "ReplyPick Three editable replies to a message or chat screen",
+     "url": "https://thehackstack.com/s/replypick"
+    }
+   ]
+  },
+  {
+   "term": "excel google sheet",
+   "count": 3,
+   "sources": 2,
+   "ratio": 46.8,
+   "new": false,
+   "examples": [
+    {
+     "name": "Household Employer Payroll Log 2026-2027: Nanny Tax, W-2 Box",
+     "url": "https://cedarandledger.gumroad.com/l/household-employer-payroll-log"
+    },
+    {
+     "name": "LedgerCraft",
+     "url": "https://salimnote-calc.pages.dev/en"
+    },
+    {
+     "name": "Pickleball Round Robin Scheduler: Rotating Partners, Courts,",
+     "url": "https://cedarandledger.gumroad.com/l/bcuyiy"
+    }
+   ]
+  }
+ ],
+ "new_terms": [
+  {
+   "term": "upload document",
+   "count": 8,
+   "sources": 2,
+   "ratio": 374.1,
+   "new": true,
+   "examples": [
+    {
+     "name": "CalculatorAI: One AI workspace that knows your numbers and f",
+     "url": "https://awesomeindie.com/product/calculator-ai"
+    },
+    {
+     "name": "Payedly",
+     "url": "https://exampledir.com/listing/payedly-320087"
+    },
+    {
+     "name": "Payedly - QR Code Printing and Automation Software",
+     "url": "https://exampledir.com/listing/payedly--qr-code-printing-and-automation-software-320088"
+    }
+   ]
+  },
+  {
+   "term": "nail design studio",
+   "count": 3,
+   "sources": 3,
+   "ratio": 140.3,
+   "new": true,
+   "examples": [
+    {
+     "name": "NailDesigning",
+     "url": "https://directory6.org/listing/naildesigning-733345"
+    },
+    {
+     "name": "French tip nails",
+     "url": "https://aweblist.org/listing/french-tip-nails-986665"
+    },
+    {
+     "name": "Nail Designing",
+     "url": "https://postlaunchkit.com/directory/nail-designing"
+    }
+   ]
+  },
+  {
+   "term": "medical thriller",
+   "count": 4,
+   "sources": 2,
+   "ratio": 187.1,
+   "new": true,
+   "examples": [
+    {
+     "name": "Jenny White Medical Thrillers, Keynote speaking, Art therapy",
+     "url": "https://exampledir.com/listing/jenny-white-medical-thrillers-keynote-speaking-art-therapy-books-self-help-320095"
+    },
+    {
+     "name": "Jenny White's Abbey Roberts RN Medical Thriller Books",
+     "url": "https://exampledir.com/listing/jenny-whites-abbey-roberts-rn-medical-thriller-books-320104"
+    },
+    {
+     "name": "Medical Thrillers by Canadian Author Jenny White",
+     "url": "https://exampledir.com/listing/medical-thrillers-by-canadian-author-jenny-white-320103"
+    }
+   ]
+  },
+  {
+   "term": "compare adult body",
+   "count": 2,
+   "sources": 2,
+   "ratio": 93.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "ShapePeek",
+     "url": "https://shapepeek.com/"
+    },
+    {
+     "name": "ShapePeek Compare adult body proportions in 2D and 3D. 💬 0 C",
+     "url": "https://thehackstack.com/s/shapepeek"
+    }
+   ]
+  },
+  {
+   "term": "factory price manage",
+   "count": 2,
+   "sources": 2,
+   "ratio": 93.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Yinhan Sourcing - Best China Sourcing Agent in China",
+     "url": "https://huludirectory.com/listing/yinhan-sourcing--best-china-sourcing-agent-in-china-2268669"
+    },
+    {
+     "name": "Yinhan Sourcing - China Sourcing Agent in Shenzhen",
+     "url": "https://aweblist.org/listing/yinhan-sourcing--china-sourcing-agent-in-shenzhen-986659"
+    }
+   ]
+  },
+  {
+   "term": "indian iptv channel",
+   "count": 2,
+   "sources": 2,
+   "ratio": 93.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Indian IPTV Channels - IPTV Indian Channels in USA",
+     "url": "https://directory6.org/listing/indian-iptv-channels--iptv-indian-channels-in-usa-733329"
+    },
+    {
+     "name": "Glo IPTV and Mom IPTV - Indian IPTV Channels USA",
+     "url": "https://aweblist.org/listing/glo-iptv-and-mom-iptv--indian-iptv-channels-usa-986641"
+    }
+   ]
+  },
+  {
+   "term": "twelve single purpose",
+   "count": 2,
+   "sources": 2,
+   "ratio": 93.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Great Basics",
+     "url": "https://postlaunchkit.com/directory/great-basics"
+    },
+    {
+     "name": "Great Basics Twelve single-purpose file tools, one sign-in, ",
+     "url": "https://thehackstack.com/s/greatwork"
+    }
+   ]
+  },
+  {
+   "term": "automatically publish",
+   "count": 2,
+   "sources": 2,
+   "ratio": 93.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Shuffle",
+     "url": "https://zearches.com/site/seo-marketing/textshuffle-com-0a195a1eff"
+    },
+    {
+     "name": "Slizo",
+     "url": "https://slizo.io/"
+    }
+   ]
+  },
+  {
+   "term": "cocktail recipe",
+   "count": 2,
+   "sources": 2,
+   "ratio": 93.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "BonZumo",
+     "url": "https://bonzumo.com/en"
+    },
+    {
+     "name": "Elixiary Ai Cocktail Recipe Generator",
+     "url": "https://dang.ai/tool/elixiary-ai-cocktail-recipe-generator"
+    }
+   ]
+  },
+  {
+   "term": "install live",
+   "count": 2,
+   "sources": 2,
+   "ratio": 93.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "ai-panel",
+     "url": "https://gateofai.com/community-tools/ai-panel"
+    },
+    {
+     "name": "SpeedrunTimer.org",
+     "url": "https://postlaunchkit.com/directory/speedruntimerorg"
+    }
+   ]
+  }
+ ],
+ "clusters": [
+  {
+   "term": "qr code printing",
+   "size": 7,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Payedly",
+     "url": "https://payedly.com/"
+    },
+    {
+     "name": "Payedly - QR Code Printing and Automation for Cyber Cafes",
+     "url": "https://exampledir.com/listing/payedly--qr-code-printing-and-automation-for-cyber-cafes-320102"
+    },
+    {
+     "name": "Payedly – QR Code Printing and Automation for Print Shops",
+     "url": "https://exampledir.com/listing/payedly-–-qr-code-printing-and-automation-for-print-shops-320100"
+    },
+    {
+     "name": "Payedly QR Code Printing and Automation Software",
+     "url": "https://exampledir.com/listing/payedly-qr-code-printing-and-automation-software-320099"
+    }
+   ]
+  },
+  {
+   "term": "finishe 64+ shade",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "French tip nails",
+     "url": "https://aweblist.org/listing/french-tip-nails-986665"
+    },
+    {
+     "name": "Nail Designing",
+     "url": "https://postlaunchkit.com/directory/nail-designing"
+    },
+    {
+     "name": "NailDesigning",
+     "url": "https://directory6.org/listing/naildesigning-733345"
+    }
+   ]
+  },
+  {
+   "term": "jenny white",
+   "size": 4,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Jenny White Medical Thrillers",
+     "url": "https://jennywhite.ca/"
+    },
+    {
+     "name": "Jenny White Medical Thrillers, Keynote speaking, Art therapy",
+     "url": "https://exampledir.com/listing/jenny-white-medical-thrillers-keynote-speaking-art-therapy-books-self-help-320095"
+    },
+    {
+     "name": "Jenny White's Abbey Roberts RN Medical Thriller Books",
+     "url": "https://exampledir.com/listing/jenny-whites-abbey-roberts-rn-medical-thriller-books-320104"
+    },
+    {
+     "name": "Medical Thrillers by Canadian Author Jenny White",
+     "url": "https://exampledir.com/listing/medical-thrillers-by-canadian-author-jenny-white-320103"
+    }
+   ]
+  },
+  {
+   "term": "loom craft",
+   "size": 4,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Loom Crafts",
+     "url": "https://exampledir.com/listing/loom-crafts-320118"
+    },
+    {
+     "name": "Loom Crafts Outdoor Furniture",
+     "url": "https://exampledir.com/listing/loom-crafts-outdoor-furniture-320120"
+    },
+    {
+     "name": "Loom Crafts Outdoor Furniture India",
+     "url": "https://exampledir.com/listing/loom-crafts-outdoor-furniture-india-320122"
+    },
+    {
+     "name": "Outdoor furniture made in India since 2005",
+     "url": "https://exampledir.com/listing/outdoor-furniture-made-in-india-since-2005-320121"
+    }
+   ]
+  },
+  {
+   "term": "excel google sheet",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Household Employer Payroll Log 2026-2027: Nanny Tax, W-2 Box",
+     "url": "https://cedarandledger.gumroad.com/l/household-employer-payroll-log"
+    },
+    {
+     "name": "LedgerCraft",
+     "url": "https://salimnote-calc.pages.dev/en"
+    },
+    {
+     "name": "Pickleball Round Robin Scheduler: Rotating Partners, Courts,",
+     "url": "https://cedarandledger.gumroad.com/l/bcuyiy"
+    }
+   ]
+  },
+  {
+   "term": "gemini helium",
+   "size": 4,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "AI 早报 12月19日",
+     "url": "https://aoyii.com/zh/ai-daily-20261219"
+    },
+    {
+     "name": "Gemini Helium Goes Free, Matching Opus 5.5—Meanwhile, Korea ",
+     "url": "https://aien.kyorenka.com/2026/12/gemini-helium-everyones-ai.html"
+    },
+    {
+     "name": "Gemini Helium is Google’s bet that the mid-tier model is whe",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium"
+    },
+    {
+     "name": "Google Launches Gemini Helium: Faster High-Volume Model Pric",
+     "url": "https://intelligencebeat.com/news/google-launches-gemini-helium-vs-hydrogen-neon-pricing"
+    }
+   ]
+  },
+  {
+   "term": "interactive ai",
+   "size": 6,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "BetterTutor",
+     "url": "https://bettertutor.ai/"
+    },
+    {
+     "name": "BetterTutor: Live AI Homework Help with Claire",
+     "url": "https://exampledir.com/listing/bettertutor-live-ai-homework-help-with-claire-320077"
+    },
+    {
+     "name": "BetterTutor — Live AI Homework Tutoring",
+     "url": "https://exampledir.com/listing/bettertutor-—-live-ai-homework-tutoring-320076"
+    },
+    {
+     "name": "BetterTutor - Live AI Tutoring",
+     "url": "https://exampledir.com/listing/bettertutor--live-ai-tutoring-320079"
+    }
+   ]
+  },
+  {
+   "term": "individual family",
+   "size": 4,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "FurHouz",
+     "url": "https://aweblist.org/listing/furhouz-986685"
+    },
+    {
+     "name": "OWLFI",
+     "url": "https://owlfi.com/"
+    },
+    {
+     "name": "OWLFI Fiduciary Retirement Planning",
+     "url": "https://exampledir.com/listing/owlfi-fiduciary-retirement-planning-320092"
+    },
+    {
+     "name": "OWLFI Tax-Aware Retirement Planning",
+     "url": "https://exampledir.com/listing/owlfi-tax-aware-retirement-planning-320091"
+    }
+   ]
+  }
+ ],
+ "signals": [
+  "小词「qr code printing」今日 7 个产品/2 个目录：Payedly、Payedly - QR Code Printing and Automation Software",
+  "小词「finishe 64+ shade」今日 3 个产品/3 个目录：NailDesigning、French tip nails",
+  "小词「jenny white」今日 4 个产品/2 个目录：Jenny White Medical Thrillers, Keynote speaking, Art therapy、Jenny White's Abbey Roberts RN Medical Thriller Books",
+  "同日小簇「qr code printing」7 个相似产品：Payedly、Payedly - QR Code Printing and Automation for Cyber Cafes、Payedly – QR Code Printing and Automation for Print Shops",
+  "同日小簇「finishe 64+ shade」3 个相似产品：French tip nails、Nail Designing、NailDesigning",
+  "跨目录同时出现：blog.google（5 个目录）",
+  "跨目录同时出现：perplexity.ai（5 个目录）"
+ ],
+ "repo": "https://github.com/i3u8/launch-directory-radar",
+ "report_url": "https://github.com/i3u8/launch-directory-radar/blob/main/reports/2026-12-20.md",
+ "niche_groups": "- AI内容创作与图片视频工具：vhs photo filter、summr ai recreate、memevibe meme maker —— 用AI或滤镜快速生成复古照片、视频模板和表情包等视觉内容\n- 美甲与身体美学设计：finishe 64+ shade、nail design studio、adult body proportion、compare adult body —— 提供美甲配色方案、法式甲设计以及成人身体比例2D/3D对比工具\n- 跨境采购与外贸服务：china sourcing agency、factory price manage、loom craft —— 连接中国工厂与海外买家，提供采购代理、工厂价格管理及印度户外家具出口\n- 文档处理与效率办公：upload document、single purpose file、excel google sheet、google calendar apple、three editable reply —— 围绕文件上传解析、轻量单用途工具、表格记账和日历同步提升日常办公效率\n- 垂直内容付费与流媒体：medical thriller、indian iptv channel、hindi punjabi tamil —— 面向细分人群（医护读者、印度裔海外用户）提供小说连载和印地语/旁遮普语/泰米尔语IPTV频道\n- 支付与政务数字化工具：qr code printing、public building permit —— 将二维码支付打印自动化与建筑许可公共数据查询做成垂直SaaS"
+}

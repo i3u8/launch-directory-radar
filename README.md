@@ -7,36 +7,36 @@
 ## 最新结果 Latest
 
 <!-- LATEST:START -->
-**2026-12-19** · 新增 1389 · 监控 197 个目录（今日成功 171）
+**2026-12-20** · 新增 1521 · 监控 197 个目录（今日成功 171）
 
 聚焦小词 Top 15:
 
-- `centre near mumbai` ×6（2 目录） 🆕：Cannabis Addiction Treatment Rehab Centre Near Mumbai；Prescription Drug Rehab & De-Addiction Centre Near Mumbai
-- `hotel jageer palace` ×4（3 目录） 🆕：Hotel Jageer Palace；Hotel Jageer Palace - Delhi Hotel & Banquets
-- `analitika compound testing` ×3（4 目录） 🆕：Analitika Compound Testing；Analitika Compound Testing - HPLC Analysis
-- `septic tank cleaning` ×3（3 目录） 🆕：Septic Tank Cleaning & Pumping in Los Angeles；Septic Tank Cleaning & Septic Pumping
-- `certification practice exam` ×2（2 目录） 🆕：CloudAICert；Passumi
-- `constant tab switching` ×2（2 目录） 🆕：Mervadon；Mervadon: NotebookLM Workspace
-- `affordable comfortable hostel` ×2（2 目录） 🆕：Best hostels in delhi for travellers；Hostels in delhi for traverlers
-- `balance bike kids` ×2（3 目录） 🆕：KidsTravelLab；Best Kids Bikes, Strollers & Scooters | KidsTravelLab — scor
-- `custom soundboard instantly` ×2（2 目录） 🆕：Soundbuttons；Soundbuttons | 8,649 Free Sound Buttons, No Signup — score 5
-- `dealer distributor partner` ×2（2 目录） 🆕：IT Security Appliances Dealer, Distributor & Partner in Indi；KVM Switches & PDU Dealer, Distributor & Partner in India
-- `game engaging activity` ×2（2 目录） 🆕：Kids Birthday Places in Khajaguda | The Kidz Land；Kids Birthday Places in Hyderabad | The Kidz Land
-- `mac markup note` ×2（2 目录） 🆕：MagicSpeak — Offline Speech to Text for Mac, Markup & Notes ；MagicSpeak
-- `mtg truck shop` ×2（3 目录） 🆕：MTG Truck Shops - Mobile Transportation Group Inc；MTG Truck Shops Mobile Diesel Repair
-- `chess game` ×3（3 目录） 🆕：ChessGlint；NerdChess: Find the move that lost your chess game, then tra
-- `markdown report` ×3（4 目录） 🆕：Clipy: AI Agent-Native Screen recorder；Report Publisher for VS Code by Interoperia
+- `qr code printing` ×7（2 目录） 🆕：Payedly；Payedly - QR Code Printing and Automation Software
+- `finishe 64+ shade` ×3（3 目录） 🆕：NailDesigning；French tip nails
+- `jenny white` ×4（2 目录） 🆕：Jenny White Medical Thrillers, Keynote speaking, Art therapy；Jenny White's Abbey Roberts RN Medical Thriller Books
+- `loom craft` ×4（2 目录） 🆕：Loom Crafts；Outdoor furniture made in India since 2005
+- `vhs photo filter` ×2（2 目录） 🆕：sameply (VHS Filter)；sameply - Free VHS Photo Filter
+- `adult body proportion` ×2（2 目录） 🆕：ShapePeek；ShapePeek Compare adult body proportions in 2D and 3D. 💬 0 C
+- `china sourcing agency` ×2（2 目录） 🆕：Yinhan Sourcing - Best China Sourcing Agent in China；Yinhan Sourcing - China Sourcing Agent in Shenzhen
+- `google calendar apple` ×2（2 目录） 🆕：Image to Calendar: Turn photos, screenshots, and PDFs into e；Notion to Calendar: See the dates from your Notion databases
+- `hindi punjabi tamil` ×2（2 目录） 🆕：Indian IPTV Channels - IPTV Indian Channels in USA；Glo IPTV and Mom IPTV - Indian IPTV Channels USA
+- `memevibe meme maker` ×2（2 目录） 🆕：Memevibe: Meme Maker；Memevibe: Meme Maker Memes from templates, your photos and G
+- `public building permit` ×2（2 目录） 🆕：ParcelPermit；SubBidBoard
+- `single purpose file` ×2（2 目录） 🆕：Great Basics；Great Basics Twelve single-purpose file tools, one sign-in, 
+- `summr ai recreate` ×2（2 目录） 🆕：Summrs AI；Summrs AI - AI video template generator
+- `three editable reply` ×2（2 目录） 🆕：ReplyPick；ReplyPick Three editable replies to a message or chat screen
+- `excel google sheet` ×3（2 目录）：Household Employer Payroll Log 2026-2027: Nanny Tax, W-2 Box；LedgerCraft
 
 微赛道归纳:
 
-- 成瘾康复与戒毒治疗中心：centre near mumbai、rehab centre near —— 面向印度市场的药物/成瘾康复医疗机构信息聚合与导流
-- 本地家庭服务与设施维修：septic tank cleaning、septic tank pumping、mtg truck shop —— 化粪池清掏泵吸及移动柴油卡车维修等线下服务撮合
-- 亲子出行装备与活动：balance bike kids、bike jogging stroller、game engaging activity —— 儿童骑行/慢跑推车等出行装备导购及生日派对场地推荐
-- AI生产力与开发者工具：constant tab switching、mac markup note、markdown report、custom soundboard instantly、funny audio clip —— 浏览器标签管理、Mac端语音转写标注、AI录屏报告、即时音效板等效率与创意工具
-- 认证考试备考与B2B渠道分销：certification practice exam、dealer distributor partner —— IT认证模拟考试练习平台及印度市场IT硬件经销商/合作伙伴目录
-- 德里住宿与酒店信息聚合：hotel jageer palace、hotel jageer、affordable comfortable hostel、connaught place ideal、chess game —— 德里经济型旅舍与宴会酒店推荐，辅以棋类休闲内容
+- AI内容创作与图片视频工具：vhs photo filter、summr ai recreate、memevibe meme maker —— 用AI或滤镜快速生成复古照片、视频模板和表情包等视觉内容
+- 美甲与身体美学设计：finishe 64+ shade、nail design studio、adult body proportion、compare adult body —— 提供美甲配色方案、法式甲设计以及成人身体比例2D/3D对比工具
+- 跨境采购与外贸服务：china sourcing agency、factory price manage、loom craft —— 连接中国工厂与海外买家，提供采购代理、工厂价格管理及印度户外家具出口
+- 文档处理与效率办公：upload document、single purpose file、excel google sheet、google calendar apple、three editable reply —— 围绕文件上传解析、轻量单用途工具、表格记账和日历同步提升日常办公效率
+- 垂直内容付费与流媒体：medical thriller、indian iptv channel、hindi punjabi tamil —— 面向细分人群（医护读者、印度裔海外用户）提供小说连载和印地语/旁遮普语/泰米尔语IPTV频道
+- 支付与政务数字化工具：qr code printing、public building permit —— 将二维码支付打印自动化与建筑许可公共数据查询做成垂直SaaS
 
-完整报告: [reports/2026-12-19.md](reports/2026-12-19.md)
+完整报告: [reports/2026-12-20.md](reports/2026-12-20.md)
 <!-- LATEST:END -->
 
 ## 筛查概况 Screening summary
