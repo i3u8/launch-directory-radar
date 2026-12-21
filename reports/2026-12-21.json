@@ -1,0 +1,691 @@
+{
+ "date": "2026-12-21",
+ "sources_total": 478,
+ "sources_enabled": 197,
+ "sources_ok": 149,
+ "sources_failed": 48,
+ "failed_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "aimojo-io",
+  "aitoolshunt-com",
+  "gateofai-com",
+  "hyzenpro-com",
+  "madewithstack-com",
+  "a2place-com",
+  "agentsearchengine-app",
+  "agentsindex-ai",
+  "aitoolsup-com",
+  "directory6-org",
+  "directoryfire-com",
+  "elf08-com",
+  "foundr-ai",
+  "peplio-com",
+  "startupaitools-com",
+  "startups-snapmunk-com",
+  "tagshub-com"
+ ],
+ "flagged_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "hyzenpro-com",
+  "madewithstack-com",
+  "agentsearchengine-app",
+  "agentsindex-ai",
+  "foundr-ai",
+  "verzeichnis4you-de",
+  "aiagentautomation-site",
+  "aier-im",
+  "aiimagetools-io",
+  "apprater-net",
+  "discoverly-tech",
+  "dowseai-com",
+  "humanornot-co",
+  "justbuildapps-com",
+  "listai-cc",
+  "nextweekai-com",
+  "openfuture-ai",
+  "phototoolfinder-com",
+  "saasworthy-com",
+  "tools-landin-page",
+  "trillionagent-com",
+  "webinhalt-de"
+ ],
+ "new_today": 1484,
+ "new_today_unique": 1413,
+ "ai_share_today": 0.23,
+ "ai_share_30d": 0.25,
+ "niche_terms": [
+  {
+   "term": "bed size",
+   "count": 5,
+   "sources": 2,
+   "ratio": 237.6,
+   "new": true,
+   "examples": [
+    {
+     "name": "Mattress Size Chart",
+     "url": "https://10015.io/tools/mattress-size-chart"
+    },
+    {
+     "name": "Bed Sizes",
+     "url": "https://10015.io/tools/bed-sizes"
+    },
+    {
+     "name": "Bed Size Comparison",
+     "url": "https://10015.io/tools/bed-size-comparison"
+    }
+   ]
+  },
+  {
+   "term": "exact file size",
+   "count": 2,
+   "sources": 2,
+   "ratio": 95.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "PDF to WebP",
+     "url": "https://10015.io/tools/pdf-to-webp"
+    },
+    {
+     "name": "File Compressor",
+     "url": "https://webrankdirectory.org/listing/file-compressor"
+    }
+   ]
+  },
+  {
+   "term": "nose blackhead removal",
+   "count": 2,
+   "sources": 2,
+   "ratio": 95.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Nose Blackhead Removal",
+     "url": "https://noseblackheadremoval.net/"
+    },
+    {
+     "name": "Blackhead Removal Game",
+     "url": "https://postlaunchkit.com/directory/blackhead-removal-game"
+    }
+   ]
+  },
+  {
+   "term": "automation video scheduler",
+   "count": 2,
+   "sources": 2,
+   "ratio": 95.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Postisy — Social Media Automation & Video Scheduler — score ",
+     "url": "https://nothumansearch.ai/site/postisy.com"
+    },
+    {
+     "name": "Postisy",
+     "url": "https://postisy.com/"
+    }
+   ]
+  },
+  {
+   "term": "background check identity",
+   "count": 2,
+   "sources": 2,
+   "ratio": 95.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Background Verification Companies",
+     "url": "https://aweblist.org/listing/background-verification-companies-986900"
+    },
+    {
+     "name": "Background Verification Companies in Bangalore | Vibrant Scr",
+     "url": "https://huludirectory.com/listing/background-verification-companies-in-bangalore-vibrant-screen-2268944"
+    }
+   ]
+  },
+  {
+   "term": "clothe swap ai",
+   "count": 2,
+   "sources": 2,
+   "ratio": 95.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Clothes Swap AI AI outfit changer: redress a photo, keep fac",
+     "url": "https://thehackstack.com/s/clothesswapai"
+    },
+    {
+     "name": "Clothes Swap Ai",
+     "url": "https://navs.site/website/clothes-swap-ai"
+    }
+   ]
+  },
+  {
+   "term": "micro moment photography",
+   "count": 2,
+   "sources": 3,
+   "ratio": 95.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Micro Moments Photography Services in India",
+     "url": "https://exampledir.com/listing/micro-moments-photography-services-in-india-320386"
+    },
+    {
+     "name": "Micro Moments Photographer in India",
+     "url": "https://aweblist.org/listing/micro-moments-photographer-in-india-986882"
+    }
+   ]
+  },
+  {
+   "term": "size limit",
+   "count": 9,
+   "sources": 2,
+   "ratio": 22.5,
+   "new": false,
+   "examples": [
+    {
+     "name": "Crop Video",
+     "url": "https://10015.io/tools/crop-video"
+    },
+    {
+     "name": "MKV to MP4",
+     "url": "https://10015.io/tools/mkv-to-mp4"
+    },
+    {
+     "name": "AVI to MP4",
+     "url": "https://10015.io/tools/avi-to-mp4"
+    }
+   ]
+  },
+  {
+   "term": "mile education",
+   "count": 3,
+   "sources": 3,
+   "ratio": 142.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Miles Education - Accounting and AI Readiness Programs",
+     "url": "https://exampledir.com/listing/miles-education--accounting-and-ai-readiness-programs-320363"
+    },
+    {
+     "name": "Miles Education | CPA, CMA, EA & ACCA Learning",
+     "url": "https://exampledir.com/listing/miles-education-cpa-cma-ea-and-acca-learning-320362"
+    },
+    {
+     "name": "Miles Education",
+     "url": "https://azn8.com/listing/miles-education"
+    }
+   ]
+  },
+  {
+   "term": "agent fishing",
+   "count": 2,
+   "sources": 2,
+   "ratio": 95.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Bits & Bobbers · AI fishing game by Starshade — score 60/100",
+     "url": "https://nothumansearch.ai/site/bitsandbobbers.com"
+    },
+    {
+     "name": "Bits & Bobbers",
+     "url": "https://postlaunchkit.com/directory/bits-bobbers"
+    }
+   ]
+  },
+  {
+   "term": "api router",
+   "count": 2,
+   "sources": 2,
+   "ratio": 95.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Private AI API Router & Uncensored LLM API | SealedIn — scor",
+     "url": "https://nothumansearch.ai/site/sealedin.ai"
+    },
+    {
+     "name": "EastRouter",
+     "url": "https://eastrouter.com/"
+    }
+   ]
+  },
+  {
+   "term": "payment interest",
+   "count": 2,
+   "sources": 2,
+   "ratio": 95.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "SmartDailyCalc Mortgage Calculator",
+     "url": "https://exampledir.com/listing/smartdailycalc-mortgage-calculator-320396"
+    },
+    {
+     "name": "Amortization Schedule Calculator",
+     "url": "https://10015.io/tools/amortization-schedule-calculator"
+    }
+   ]
+  },
+  {
+   "term": "shop customer",
+   "count": 2,
+   "sources": 2,
+   "ratio": 95.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "MIMO Cards",
+     "url": "https://zearches.com/site/software-saas/mimocards-site-4e468f3859"
+    },
+    {
+     "name": "PrintHart",
+     "url": "https://postlaunchkit.com/directory/printhart"
+    }
+   ]
+  },
+  {
+   "term": "public account",
+   "count": 4,
+   "sources": 4,
+   "ratio": 38.0,
+   "new": false,
+   "examples": [
+    {
+     "name": "IG Follower Export Tool: The IG Follower Export Tool helps t",
+     "url": "https://awesomeindie.com/product/ig-follower-export-tool-3"
+    },
+    {
+     "name": "Recently Followed",
+     "url": "https://dealmyapp.com/listings/recently-followed"
+    },
+    {
+     "name": "Secret Followers",
+     "url": "https://azn8.com/listing/secret-followers"
+    }
+   ]
+  },
+  {
+   "term": "original sound",
+   "count": 4,
+   "sources": 2,
+   "ratio": 27.1,
+   "new": false,
+   "examples": [
+    {
+     "name": "MyPetClip",
+     "url": "https://whatareyoubuilding.ai/product/mypetclip"
+    },
+    {
+     "name": "Extract Audio from Video",
+     "url": "https://10015.io/tools/extract-audio-from-video"
+    },
+    {
+     "name": "Add Music to Video",
+     "url": "https://10015.io/tools/add-music-to-video"
+    }
+   ]
+  }
+ ],
+ "new_terms": [
+  {
+   "term": "bangalore vibrant screen",
+   "count": 2,
+   "sources": 2,
+   "ratio": 95.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Background Verification Companies",
+     "url": "https://aweblist.org/listing/background-verification-companies-986900"
+    },
+    {
+     "name": "Background Verification Companies in Bangalore | Vibrant Scr",
+     "url": "https://huludirectory.com/listing/background-verification-companies-in-bangalore-vibrant-screen-2268944"
+    }
+   ]
+  },
+  {
+   "term": "ai architecture",
+   "count": 2,
+   "sources": 2,
+   "ratio": 95.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "VamiThreat",
+     "url": "https://vamithreat.com/"
+    },
+    {
+     "name": "Nova Flex",
+     "url": "https://novaflex.tech/"
+    }
+   ]
+  },
+  {
+   "term": "amateur model",
+   "count": 2,
+   "sources": 3,
+   "ratio": 95.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "All Amateur Models on BentBox",
+     "url": "https://exampledir.com/listing/all-amateur-models-on-bentbox-320398"
+    },
+    {
+     "name": "All Amateur Models",
+     "url": "https://exampledir.com/listing/all-amateur-models-320397"
+    }
+   ]
+  },
+  {
+   "term": "bavs wellness",
+   "count": 2,
+   "sources": 2,
+   "ratio": 95.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "What Are the Benefits of Elakizhi Ayurvedic Treatment in Ban",
+     "url": "https://exampledir.com/listing/what-are-the-benefits-of-elakizhi-ayurvedic-treatment-in-bangalore-320406"
+    },
+    {
+     "name": "What Are the Benefits of Udvartana Powder Massage?",
+     "url": "https://huludirectory.com/listing/what-are-the-benefits-of-udvartana-powder-massage-2268947"
+    }
+   ]
+  },
+  {
+   "term": "bench press",
+   "count": 2,
+   "sources": 2,
+   "ratio": 95.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "AIFormChecker",
+     "url": "https://dealmyapp.com/listings/aiformchecker"
+    },
+    {
+     "name": "One Rep Max Calculator",
+     "url": "https://10015.io/tools/one-rep-max-calculator"
+    }
+   ]
+  },
+  {
+   "term": "bits bobber",
+   "count": 2,
+   "sources": 4,
+   "ratio": 95.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Bits & Bobbers · AI fishing game by Starshade — score 60/100",
+     "url": "https://nothumansearch.ai/site/bitsandbobbers.com"
+    },
+    {
+     "name": "Bits & Bobbers",
+     "url": "https://postlaunchkit.com/directory/bits-bobbers"
+    }
+   ]
+  },
+  {
+   "term": "browser even",
+   "count": 2,
+   "sources": 2,
+   "ratio": 95.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Optanik: Control and update every company computer from a br",
+     "url": "https://saasolution.io/tool/optanik"
+    },
+    {
+     "name": "ByteScope Large File Viewer",
+     "url": "https://indieindex.xyz/p/bytescope-large-file-viewer"
+    }
+   ]
+  },
+  {
+   "term": "cpa cma",
+   "count": 2,
+   "sources": 2,
+   "ratio": 95.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Miles Education | CPA, CMA, EA & ACCA Learning",
+     "url": "https://exampledir.com/listing/miles-education-cpa-cma-ea-and-acca-learning-320362"
+    },
+    {
+     "name": "Miles Education",
+     "url": "https://azn8.com/listing/miles-education"
+    }
+   ]
+  },
+  {
+   "term": "exact file",
+   "count": 2,
+   "sources": 2,
+   "ratio": 95.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "PDF to WebP",
+     "url": "https://10015.io/tools/pdf-to-webp"
+    },
+    {
+     "name": "File Compressor",
+     "url": "https://webrankdirectory.org/listing/file-compressor"
+    }
+   ]
+  },
+  {
+   "term": "micro moment",
+   "count": 2,
+   "sources": 3,
+   "ratio": 95.0,
+   "new": true,
+   "examples": [
+    {
+     "name": "Micro Moments Photography Services in India",
+     "url": "https://exampledir.com/listing/micro-moments-photography-services-in-india-320386"
+    },
+    {
+     "name": "Micro Moments Photographer in India",
+     "url": "https://aweblist.org/listing/micro-moments-photographer-in-india-986882"
+    }
+   ]
+  }
+ ],
+ "clusters": [
+  {
+   "term": "bed size",
+   "size": 5,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Bed Size Comparison",
+     "url": "https://10015.io/tools/bed-size-comparison"
+    },
+    {
+     "name": "Bed Sizes",
+     "url": "https://10015.io/tools/bed-sizes"
+    },
+    {
+     "name": "Mattress Size Chart",
+     "url": "https://10015.io/tools/mattress-size-chart"
+    },
+    {
+     "name": "Mulch Calculator",
+     "url": "https://mulchcalculator.site/"
+    }
+   ]
+  },
+  {
+   "term": "size limit",
+   "size": 9,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "AVI to MP4",
+     "url": "https://10015.io/tools/avi-to-mp4"
+    },
+    {
+     "name": "Crop Video",
+     "url": "https://10015.io/tools/crop-video"
+    },
+    {
+     "name": "FLAC to MP3",
+     "url": "https://10015.io/tools/flac-to-mp3"
+    },
+    {
+     "name": "ImageOptimization.net",
+     "url": "https://webrankdirectory.org/listing/imageoptimizationnet"
+    }
+   ]
+  },
+  {
+   "term": "mile education",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Miles Education",
+     "url": "https://azn8.com/listing/miles-education"
+    },
+    {
+     "name": "Miles Education - Accounting and AI Readiness Programs",
+     "url": "https://exampledir.com/listing/miles-education--accounting-and-ai-readiness-programs-320363"
+    },
+    {
+     "name": "Miles Education | CPA, CMA, EA & ACCA Learning",
+     "url": "https://exampledir.com/listing/miles-education-cpa-cma-ea-and-acca-learning-320362"
+    }
+   ]
+  },
+  {
+   "term": "public account",
+   "size": 4,
+   "sources": 4,
+   "examples": [
+    {
+     "name": "IG Follower Export Tool: The IG Follower Export Tool helps t",
+     "url": "https://awesomeindie.com/product/ig-follower-export-tool-3"
+    },
+    {
+     "name": "Recently Followed",
+     "url": "https://dealmyapp.com/listings/recently-followed"
+    },
+    {
+     "name": "Secret Followers",
+     "url": "https://azn8.com/listing/secret-followers"
+    },
+    {
+     "name": "Secret Followers Instagram follower and unfollow tracker for",
+     "url": "https://thehackstack.com/s/secretfollowers"
+    }
+   ]
+  },
+  {
+   "term": "original sound",
+   "size": 4,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Add Audio to Video",
+     "url": "https://10015.io/tools/add-audio-to-video"
+    },
+    {
+     "name": "Add Music to Video",
+     "url": "https://10015.io/tools/add-music-to-video"
+    },
+    {
+     "name": "Extract Audio from Video",
+     "url": "https://10015.io/tools/extract-audio-from-video"
+    },
+    {
+     "name": "MyPetClip",
+     "url": "https://whatareyoubuilding.ai/product/mypetclip"
+    }
+   ]
+  },
+  {
+   "term": "nose blackhead",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Blackhead Removal Game",
+     "url": "https://postlaunchkit.com/directory/blackhead-removal-game"
+    },
+    {
+     "name": "free 3D blackhead game",
+     "url": "https://noseblackhead3dgame.com/"
+    },
+    {
+     "name": "Nose Blackhead Removal",
+     "url": "https://noseblackheadremoval.net/"
+    }
+   ]
+  },
+  {
+   "term": "restaurant bars",
+   "size": 3,
+   "sources": 4,
+   "examples": [
+    {
+     "name": "Privaspot",
+     "url": "https://privaspot.com/"
+    },
+    {
+     "name": "Privaspot Free directory to find restaurants, bars, and café",
+     "url": "https://thehackstack.com/s/privaspot"
+    },
+    {
+     "name": "Privaspot — Group Restaurant & Bar Directory in France",
+     "url": "https://exampledir.com/listing/privaspot-—-group-restaurant-and-bar-directory-in-france-320399"
+    }
+   ]
+  },
+  {
+   "term": "commercial kitchen",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Alpha Grill",
+     "url": "https://aniai.ai/alphagrill-double-sided-grill"
+    },
+    {
+     "name": "Aniai",
+     "url": "https://aniai.ai/"
+    },
+    {
+     "name": "Hygienic SS Prep Tables & Racks from Delhi Kitchen Manufactu",
+     "url": "https://aweblist.org/listing/hygienic-ss-prep-tables-and-racks-from-delhi-kitchen-manufacturers-986914"
+    }
+   ]
+  }
+ ],
+ "signals": [
+  "小词「bed size」今日 5 个产品/2 个目录：Mattress Size Chart、Bed Sizes",
+  "小词「exact file size」今日 2 个产品/2 个目录：PDF to WebP、File Compressor",
+  "小词「nose blackhead removal」今日 2 个产品/2 个目录：Nose Blackhead Removal、Blackhead Removal Game",
+  "同日小簇「bed size」5 个相似产品：Bed Size Comparison、Bed Sizes、Mattress Size Chart",
+  "同日小簇「size limit」9 个相似产品：AVI to MP4、Crop Video、FLAC to MP3",
+  "跨目录同时出现：payhip.com（5 个目录）",
+  "跨目录同时出现：ransomware-tracker.com（4 个目录）"
+ ],
+ "repo": "https://github.com/i3u8/launch-directory-radar",
+ "report_url": "https://github.com/i3u8/launch-directory-radar/blob/main/reports/2026-12-21.md",
+ "niche_groups": "- 智能文件与媒体处理工具：exact file size、size limit、original sound —— 围绕文件大小限制、格式转换、视频裁剪与音频提取的轻量在线工具集群\n- AI 图像生成与视觉体验：clothe swap ai、ai architecture、amateur model —— 用 AI 做换装、建筑视觉渲染及模特图像生成\n- 短视频与社交媒体自动化：automation video scheduler、public account —— 社媒内容自动排期发布与账号粉丝数据管理\n- 健康健身与个人护理：nose blackhead removal、bench press、bavs wellness —— 涵盖去黑头护肤、AI 健身动作纠正及阿育吠陀理疗养生\n- 专业服务与金融计算：background check identity、bangalore vibrant screen、payment interest、mile education、shop customer —— 背景调查、贷款利息计算、会计培训及商户客户管理\n- 休闲小游戏：agent fishing、bits bobber —— AI 驱动的钓鱼休闲小游戏"
+}

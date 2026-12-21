@@ -7,36 +7,36 @@
 ## 最新结果 Latest
 
 <!-- LATEST:START -->
-**2026-12-20** · 新增 1521 · 监控 197 个目录（今日成功 171）
+**2026-12-21** · 新增 1484 · 监控 197 个目录（今日成功 149）
 
 聚焦小词 Top 15:
 
-- `qr code printing` ×7（2 目录） 🆕：Payedly；Payedly - QR Code Printing and Automation Software
-- `finishe 64+ shade` ×3（3 目录） 🆕：NailDesigning；French tip nails
-- `jenny white` ×4（2 目录） 🆕：Jenny White Medical Thrillers, Keynote speaking, Art therapy；Jenny White's Abbey Roberts RN Medical Thriller Books
-- `loom craft` ×4（2 目录） 🆕：Loom Crafts；Outdoor furniture made in India since 2005
-- `vhs photo filter` ×2（2 目录） 🆕：sameply (VHS Filter)；sameply - Free VHS Photo Filter
-- `adult body proportion` ×2（2 目录） 🆕：ShapePeek；ShapePeek Compare adult body proportions in 2D and 3D. 💬 0 C
-- `china sourcing agency` ×2（2 目录） 🆕：Yinhan Sourcing - Best China Sourcing Agent in China；Yinhan Sourcing - China Sourcing Agent in Shenzhen
-- `google calendar apple` ×2（2 目录） 🆕：Image to Calendar: Turn photos, screenshots, and PDFs into e；Notion to Calendar: See the dates from your Notion databases
-- `hindi punjabi tamil` ×2（2 目录） 🆕：Indian IPTV Channels - IPTV Indian Channels in USA；Glo IPTV and Mom IPTV - Indian IPTV Channels USA
-- `memevibe meme maker` ×2（2 目录） 🆕：Memevibe: Meme Maker；Memevibe: Meme Maker Memes from templates, your photos and G
-- `public building permit` ×2（2 目录） 🆕：ParcelPermit；SubBidBoard
-- `single purpose file` ×2（2 目录） 🆕：Great Basics；Great Basics Twelve single-purpose file tools, one sign-in, 
-- `summr ai recreate` ×2（2 目录） 🆕：Summrs AI；Summrs AI - AI video template generator
-- `three editable reply` ×2（2 目录） 🆕：ReplyPick；ReplyPick Three editable replies to a message or chat screen
-- `excel google sheet` ×3（2 目录）：Household Employer Payroll Log 2026-2027: Nanny Tax, W-2 Box；LedgerCraft
+- `bed size` ×5（2 目录） 🆕：Mattress Size Chart；Bed Sizes
+- `exact file size` ×2（2 目录） 🆕：PDF to WebP；File Compressor
+- `nose blackhead removal` ×2（2 目录） 🆕：Nose Blackhead Removal；Blackhead Removal Game
+- `automation video scheduler` ×2（2 目录） 🆕：Postisy — Social Media Automation & Video Scheduler — score ；Postisy
+- `background check identity` ×2（2 目录） 🆕：Background Verification Companies；Background Verification Companies in Bangalore | Vibrant Scr
+- `clothe swap ai` ×2（2 目录） 🆕：Clothes Swap AI AI outfit changer: redress a photo, keep fac；Clothes Swap Ai
+- `micro moment photography` ×2（3 目录） 🆕：Micro Moments Photography Services in India；Micro Moments Photographer in India
+- `size limit` ×9（2 目录）：Crop Video；MKV to MP4
+- `mile education` ×3（3 目录） 🆕：Miles Education - Accounting and AI Readiness Programs；Miles Education | CPA, CMA, EA & ACCA Learning
+- `agent fishing` ×2（2 目录） 🆕：Bits & Bobbers · AI fishing game by Starshade — score 60/100；Bits & Bobbers
+- `api router` ×2（2 目录） 🆕：Private AI API Router & Uncensored LLM API | SealedIn — scor；EastRouter
+- `payment interest` ×2（2 目录） 🆕：SmartDailyCalc Mortgage Calculator；Amortization Schedule Calculator
+- `shop customer` ×2（2 目录） 🆕：MIMO Cards；PrintHart
+- `public account` ×4（4 目录）：IG Follower Export Tool: The IG Follower Export Tool helps t；Recently Followed
+- `original sound` ×4（2 目录）：MyPetClip；Extract Audio from Video
 
 微赛道归纳:
 
-- AI内容创作与图片视频工具：vhs photo filter、summr ai recreate、memevibe meme maker —— 用AI或滤镜快速生成复古照片、视频模板和表情包等视觉内容
-- 美甲与身体美学设计：finishe 64+ shade、nail design studio、adult body proportion、compare adult body —— 提供美甲配色方案、法式甲设计以及成人身体比例2D/3D对比工具
-- 跨境采购与外贸服务：china sourcing agency、factory price manage、loom craft —— 连接中国工厂与海外买家，提供采购代理、工厂价格管理及印度户外家具出口
-- 文档处理与效率办公：upload document、single purpose file、excel google sheet、google calendar apple、three editable reply —— 围绕文件上传解析、轻量单用途工具、表格记账和日历同步提升日常办公效率
-- 垂直内容付费与流媒体：medical thriller、indian iptv channel、hindi punjabi tamil —— 面向细分人群（医护读者、印度裔海外用户）提供小说连载和印地语/旁遮普语/泰米尔语IPTV频道
-- 支付与政务数字化工具：qr code printing、public building permit —— 将二维码支付打印自动化与建筑许可公共数据查询做成垂直SaaS
+- 智能文件与媒体处理工具：exact file size、size limit、original sound —— 围绕文件大小限制、格式转换、视频裁剪与音频提取的轻量在线工具集群
+- AI 图像生成与视觉体验：clothe swap ai、ai architecture、amateur model —— 用 AI 做换装、建筑视觉渲染及模特图像生成
+- 短视频与社交媒体自动化：automation video scheduler、public account —— 社媒内容自动排期发布与账号粉丝数据管理
+- 健康健身与个人护理：nose blackhead removal、bench press、bavs wellness —— 涵盖去黑头护肤、AI 健身动作纠正及阿育吠陀理疗养生
+- 专业服务与金融计算：background check identity、bangalore vibrant screen、payment interest、mile education、shop customer —— 背景调查、贷款利息计算、会计培训及商户客户管理
+- 休闲小游戏：agent fishing、bits bobber —— AI 驱动的钓鱼休闲小游戏
 
-完整报告: [reports/2026-12-20.md](reports/2026-12-20.md)
+完整报告: [reports/2026-12-21.md](reports/2026-12-21.md)
 <!-- LATEST:END -->
 
 ## 筛查概况 Screening summary

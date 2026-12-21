@@ -1,27 +1,27 @@
-# 每日目录雷达 2026-12-20
+# 每日目录雷达 2026-12-21
 
-- 监控目录 197 / 筛查目录 478；今日成功 171，失败 26；连续失败预警：canadawebdir-com, canadiandirectory-org, sitelike-org, hyzenpro-com, madewithstack-com, agentsearchengine-app, agentsindex-ai, foundr-ai, verzeichnis4you-de, aiagentautomation-site, aier-im, aiimagetools-io, apprater-net, discoverly-tech, dowseai-com, humanornot-co, justbuildapps-com, listai-cc, nextweekai-com, openfuture-ai, phototoolfinder-com, saasworthy-com, tools-landin-page, trillionagent-com, webinhalt-de
-- 今日新增条目 **1521**（去重后 1439）；7 天基线 8989，30 天基线 33646
-- 语料 72074 个产品；出现率超过阈值的泛词与 `generic_terms.txt` 中的大词已被抑制。AI 相关占比：今日 0.26，30天 0.25
+- 监控目录 197 / 筛查目录 478；今日成功 149，失败 48；连续失败预警：canadawebdir-com, canadiandirectory-org, sitelike-org, hyzenpro-com, madewithstack-com, agentsearchengine-app, agentsindex-ai, foundr-ai, verzeichnis4you-de, aiagentautomation-site, aier-im, aiimagetools-io, apprater-net, discoverly-tech, dowseai-com, humanornot-co, justbuildapps-com, listai-cc, nextweekai-com, openfuture-ai, phototoolfinder-com, saasworthy-com, tools-landin-page, trillionagent-com, webinhalt-de
+- 今日新增条目 **1484**（去重后 1413）；7 天基线 9162，30 天基线 33566
+- 语料 73174 个产品；出现率超过阈值的泛词与 `generic_terms.txt` 中的大词已被抑制。AI 相关占比：今日 0.23，30天 0.25
 
 ## 微赛道归纳（LLM）
 
-- AI内容创作与图片视频工具：vhs photo filter、summr ai recreate、memevibe meme maker —— 用AI或滤镜快速生成复古照片、视频模板和表情包等视觉内容
-- 美甲与身体美学设计：finishe 64+ shade、nail design studio、adult body proportion、compare adult body —— 提供美甲配色方案、法式甲设计以及成人身体比例2D/3D对比工具
-- 跨境采购与外贸服务：china sourcing agency、factory price manage、loom craft —— 连接中国工厂与海外买家，提供采购代理、工厂价格管理及印度户外家具出口
-- 文档处理与效率办公：upload document、single purpose file、excel google sheet、google calendar apple、three editable reply —— 围绕文件上传解析、轻量单用途工具、表格记账和日历同步提升日常办公效率
-- 垂直内容付费与流媒体：medical thriller、indian iptv channel、hindi punjabi tamil —— 面向细分人群（医护读者、印度裔海外用户）提供小说连载和印地语/旁遮普语/泰米尔语IPTV频道
-- 支付与政务数字化工具：qr code printing、public building permit —— 将二维码支付打印自动化与建筑许可公共数据查询做成垂直SaaS
+- 智能文件与媒体处理工具：exact file size、size limit、original sound —— 围绕文件大小限制、格式转换、视频裁剪与音频提取的轻量在线工具集群
+- AI 图像生成与视觉体验：clothe swap ai、ai architecture、amateur model —— 用 AI 做换装、建筑视觉渲染及模特图像生成
+- 短视频与社交媒体自动化：automation video scheduler、public account —— 社媒内容自动排期发布与账号粉丝数据管理
+- 健康健身与个人护理：nose blackhead removal、bench press、bavs wellness —— 涵盖去黑头护肤、AI 健身动作纠正及阿育吠陀理疗养生
+- 专业服务与金融计算：background check identity、bangalore vibrant screen、payment interest、mile education、shop customer —— 背景调查、贷款利息计算、会计培训及商户客户管理
+- 休闲小游戏：agent fishing、bits bobber —— AI 驱动的钓鱼休闲小游戏
 
 ## 信号 Signals
 
-- 小词「qr code printing」今日 7 个产品/2 个目录：Payedly、Payedly - QR Code Printing and Automation Software
-- 小词「finishe 64+ shade」今日 3 个产品/3 个目录：NailDesigning、French tip nails
-- 小词「jenny white」今日 4 个产品/2 个目录：Jenny White Medical Thrillers, Keynote speaking, Art therapy、Jenny White's Abbey Roberts RN Medical Thriller Books
-- 同日小簇「qr code printing」7 个相似产品：Payedly、Payedly - QR Code Printing and Automation for Cyber Cafes、Payedly – QR Code Printing and Automation for Print Shops
-- 同日小簇「finishe 64+ shade」3 个相似产品：French tip nails、Nail Designing、NailDesigning
-- 跨目录同时出现：blog.google（5 个目录）
-- 跨目录同时出现：perplexity.ai（5 个目录）
+- 小词「bed size」今日 5 个产品/2 个目录：Mattress Size Chart、Bed Sizes
+- 小词「exact file size」今日 2 个产品/2 个目录：PDF to WebP、File Compressor
+- 小词「nose blackhead removal」今日 2 个产品/2 个目录：Nose Blackhead Removal、Blackhead Removal Game
+- 同日小簇「bed size」5 个相似产品：Bed Size Comparison、Bed Sizes、Mattress Size Chart
+- 同日小簇「size limit」9 个相似产品：AVI to MP4、Crop Video、FLAC to MP3
+- 跨目录同时出现：payhip.com（5 个目录）
+- 跨目录同时出现：ransomware-tracker.com（4 个目录）
 
 ## 聚焦小词 Top 15
 
@@ -29,75 +29,75 @@
 
 | # | 词 | 今日 | 目录数 | vs30d | 示例产品 |
 |---|---|---|---|---|---|
-| 1 | **qr code printing** | 7 | 2 | 🆕 | [Payedly](https://exampledir.com/listing/payedly-320087)；[Payedly - QR Code Printing and Automation Software](https://exampledir.com/listing/payedly--qr-code-printing-and-automation-software-320088)；[Payedly - QR Code Printing and Automation for Cyber Cafes](https://exampledir.com/listing/payedly--qr-code-printing-and-automation-for-cyber-cafes-320102) |
-| 2 | **finishe 64+ shade** | 3 | 3 | 🆕 | [NailDesigning](https://directory6.org/listing/naildesigning-733345)；[French tip nails](https://aweblist.org/listing/french-tip-nails-986665)；[Nail Designing](https://postlaunchkit.com/directory/nail-designing) |
-| 3 | **jenny white** | 4 | 2 | 🆕 | [Jenny White Medical Thrillers, Keynote speaking, Art therapy](https://exampledir.com/listing/jenny-white-medical-thrillers-keynote-speaking-art-therapy-books-self-help-320095)；[Jenny White's Abbey Roberts RN Medical Thriller Books](https://exampledir.com/listing/jenny-whites-abbey-roberts-rn-medical-thriller-books-320104)；[Medical Thrillers by Canadian Author Jenny White](https://exampledir.com/listing/medical-thrillers-by-canadian-author-jenny-white-320103) |
-| 4 | **loom craft** | 4 | 2 | 🆕 | [Loom Crafts](https://exampledir.com/listing/loom-crafts-320118)；[Outdoor furniture made in India since 2005](https://exampledir.com/listing/outdoor-furniture-made-in-india-since-2005-320121)；[Loom Crafts Outdoor Furniture](https://exampledir.com/listing/loom-crafts-outdoor-furniture-320120) |
-| 5 | **vhs photo filter** | 2 | 2 | 🆕 | [sameply (VHS Filter)](https://postlaunchkit.com/directory/sameply-vhs-filter)；[sameply - Free VHS Photo Filter](https://directory6.org/listing/sameply--free-vhs-photo-filter-733353) |
-| 6 | **adult body proportion** | 2 | 2 | 🆕 | [ShapePeek](https://shapepeek.com/)；[ShapePeek Compare adult body proportions in 2D and 3D. 💬 0 C](https://thehackstack.com/s/shapepeek) |
-| 7 | **china sourcing agency** | 2 | 2 | 🆕 | [Yinhan Sourcing - Best China Sourcing Agent in China](https://huludirectory.com/listing/yinhan-sourcing--best-china-sourcing-agent-in-china-2268669)；[Yinhan Sourcing - China Sourcing Agent in Shenzhen](https://aweblist.org/listing/yinhan-sourcing--china-sourcing-agent-in-shenzhen-986659) |
-| 8 | **google calendar apple** | 2 | 2 | 🆕 | [Image to Calendar: Turn photos, screenshots, and PDFs into e](https://awesomeindie.com/product/image-to-calendar)；[Notion to Calendar: See the dates from your Notion databases](https://saasolution.io/tool/notion-to-calendar) |
-| 9 | **hindi punjabi tamil** | 2 | 2 | 🆕 | [Indian IPTV Channels - IPTV Indian Channels in USA](https://directory6.org/listing/indian-iptv-channels--iptv-indian-channels-in-usa-733329)；[Glo IPTV and Mom IPTV - Indian IPTV Channels USA](https://aweblist.org/listing/glo-iptv-and-mom-iptv--indian-iptv-channels-usa-986641) |
-| 10 | **memevibe meme maker** | 2 | 2 | 🆕 | [Memevibe: Meme Maker](https://postlaunchkit.com/directory/memevibe-meme-maker)；[Memevibe: Meme Maker Memes from templates, your photos and G](https://thehackstack.com/s/zhiqiaostech-4) |
-| 11 | **public building permit** | 2 | 2 | 🆕 | [ParcelPermit](https://postlaunchkit.com/directory/parcelpermit)；[SubBidBoard](https://subbidboard.fragrantdepot32.chatgpt.site/) |
-| 12 | **single purpose file** | 2 | 2 | 🆕 | [Great Basics](https://postlaunchkit.com/directory/great-basics)；[Great Basics Twelve single-purpose file tools, one sign-in, ](https://thehackstack.com/s/greatwork) |
-| 13 | **summr ai recreate** | 2 | 2 | 🆕 | [Summrs AI](https://directory6.org/listing/summrs-ai-733344)；[Summrs AI - AI video template generator](https://exampledir.com/listing/summrs-ai--ai-video-template-generator-320096) |
-| 14 | **three editable reply** | 2 | 2 | 🆕 | [ReplyPick](https://replypick.com/)；[ReplyPick Three editable replies to a message or chat screen](https://thehackstack.com/s/replypick) |
-| 15 | **excel google sheet** | 3 | 2 | 46.8x | [Household Employer Payroll Log 2026-2027: Nanny Tax, W-2 Box](https://cedarandledger.gumroad.com/l/household-employer-payroll-log)；[LedgerCraft](https://salimnote-calc.pages.dev/en)；[Pickleball Round Robin Scheduler: Rotating Partners, Courts,](https://cedarandledger.gumroad.com/l/bcuyiy) |
+| 1 | **bed size** | 5 | 2 | 🆕 | [Mattress Size Chart](https://10015.io/tools/mattress-size-chart)；[Bed Sizes](https://10015.io/tools/bed-sizes)；[Bed Size Comparison](https://10015.io/tools/bed-size-comparison) |
+| 2 | **exact file size** | 2 | 2 | 🆕 | [PDF to WebP](https://10015.io/tools/pdf-to-webp)；[File Compressor](https://webrankdirectory.org/listing/file-compressor) |
+| 3 | **nose blackhead removal** | 2 | 2 | 🆕 | [Nose Blackhead Removal](https://noseblackheadremoval.net/)；[Blackhead Removal Game](https://postlaunchkit.com/directory/blackhead-removal-game) |
+| 4 | **automation video scheduler** | 2 | 2 | 🆕 | [Postisy — Social Media Automation & Video Scheduler — score ](https://nothumansearch.ai/site/postisy.com)；[Postisy](https://postisy.com/) |
+| 5 | **background check identity** | 2 | 2 | 🆕 | [Background Verification Companies](https://aweblist.org/listing/background-verification-companies-986900)；[Background Verification Companies in Bangalore | Vibrant Scr](https://huludirectory.com/listing/background-verification-companies-in-bangalore-vibrant-screen-2268944) |
+| 6 | **clothe swap ai** | 2 | 2 | 🆕 | [Clothes Swap AI AI outfit changer: redress a photo, keep fac](https://thehackstack.com/s/clothesswapai)；[Clothes Swap Ai](https://navs.site/website/clothes-swap-ai) |
+| 7 | **micro moment photography** | 2 | 3 | 🆕 | [Micro Moments Photography Services in India](https://exampledir.com/listing/micro-moments-photography-services-in-india-320386)；[Micro Moments Photographer in India](https://aweblist.org/listing/micro-moments-photographer-in-india-986882) |
+| 8 | **size limit** | 9 | 2 | 22.5x | [Crop Video](https://10015.io/tools/crop-video)；[MKV to MP4](https://10015.io/tools/mkv-to-mp4)；[AVI to MP4](https://10015.io/tools/avi-to-mp4) |
+| 9 | **mile education** | 3 | 3 | 🆕 | [Miles Education - Accounting and AI Readiness Programs](https://exampledir.com/listing/miles-education--accounting-and-ai-readiness-programs-320363)；[Miles Education | CPA, CMA, EA & ACCA Learning](https://exampledir.com/listing/miles-education-cpa-cma-ea-and-acca-learning-320362)；[Miles Education](https://azn8.com/listing/miles-education) |
+| 10 | **agent fishing** | 2 | 2 | 🆕 | [Bits & Bobbers · AI fishing game by Starshade — score 60/100](https://nothumansearch.ai/site/bitsandbobbers.com)；[Bits & Bobbers](https://postlaunchkit.com/directory/bits-bobbers) |
+| 11 | **api router** | 2 | 2 | 🆕 | [Private AI API Router & Uncensored LLM API | SealedIn — scor](https://nothumansearch.ai/site/sealedin.ai)；[EastRouter](https://eastrouter.com/) |
+| 12 | **payment interest** | 2 | 2 | 🆕 | [SmartDailyCalc Mortgage Calculator](https://exampledir.com/listing/smartdailycalc-mortgage-calculator-320396)；[Amortization Schedule Calculator](https://10015.io/tools/amortization-schedule-calculator) |
+| 13 | **shop customer** | 2 | 2 | 🆕 | [MIMO Cards](https://zearches.com/site/software-saas/mimocards-site-4e468f3859)；[PrintHart](https://postlaunchkit.com/directory/printhart) |
+| 14 | **public account** | 4 | 4 | 38.0x | [IG Follower Export Tool: The IG Follower Export Tool helps t](https://awesomeindie.com/product/ig-follower-export-tool-3)；[Recently Followed](https://dealmyapp.com/listings/recently-followed)；[Secret Followers](https://azn8.com/listing/secret-followers) |
+| 15 | **original sound** | 4 | 2 | 27.1x | [MyPetClip](https://whatareyoubuilding.ai/product/mypetclip)；[Extract Audio from Video](https://10015.io/tools/extract-audio-from-video)；[Add Music to Video](https://10015.io/tools/add-music-to-video) |
 
 ## 新出现的词 New terms（30 天基线中从未出现）
 
-- **upload document** × 8（2 个目录）：[CalculatorAI: One AI workspace that knows your numbers and f](https://awesomeindie.com/product/calculator-ai)；[Payedly](https://exampledir.com/listing/payedly-320087)；[Payedly - QR Code Printing and Automation Software](https://exampledir.com/listing/payedly--qr-code-printing-and-automation-software-320088)
-- **nail design studio** × 3（3 个目录）：[NailDesigning](https://directory6.org/listing/naildesigning-733345)；[French tip nails](https://aweblist.org/listing/french-tip-nails-986665)；[Nail Designing](https://postlaunchkit.com/directory/nail-designing)
-- **medical thriller** × 4（2 个目录）：[Jenny White Medical Thrillers, Keynote speaking, Art therapy](https://exampledir.com/listing/jenny-white-medical-thrillers-keynote-speaking-art-therapy-books-self-help-320095)；[Jenny White's Abbey Roberts RN Medical Thriller Books](https://exampledir.com/listing/jenny-whites-abbey-roberts-rn-medical-thriller-books-320104)；[Medical Thrillers by Canadian Author Jenny White](https://exampledir.com/listing/medical-thrillers-by-canadian-author-jenny-white-320103)
-- **compare adult body** × 2（2 个目录）：[ShapePeek](https://shapepeek.com/)；[ShapePeek Compare adult body proportions in 2D and 3D. 💬 0 C](https://thehackstack.com/s/shapepeek)
-- **factory price manage** × 2（2 个目录）：[Yinhan Sourcing - Best China Sourcing Agent in China](https://huludirectory.com/listing/yinhan-sourcing--best-china-sourcing-agent-in-china-2268669)；[Yinhan Sourcing - China Sourcing Agent in Shenzhen](https://aweblist.org/listing/yinhan-sourcing--china-sourcing-agent-in-shenzhen-986659)
-- **indian iptv channel** × 2（2 个目录）：[Indian IPTV Channels - IPTV Indian Channels in USA](https://directory6.org/listing/indian-iptv-channels--iptv-indian-channels-in-usa-733329)；[Glo IPTV and Mom IPTV - Indian IPTV Channels USA](https://aweblist.org/listing/glo-iptv-and-mom-iptv--indian-iptv-channels-usa-986641)
-- **twelve single purpose** × 2（2 个目录）：[Great Basics](https://postlaunchkit.com/directory/great-basics)；[Great Basics Twelve single-purpose file tools, one sign-in, ](https://thehackstack.com/s/greatwork)
-- **automatically publish** × 2（2 个目录）：[Shuffle](https://zearches.com/site/seo-marketing/textshuffle-com-0a195a1eff)；[Slizo](https://slizo.io/)
-- **cocktail recipe** × 2（2 个目录）：[BonZumo](https://bonzumo.com/en)；[Elixiary Ai Cocktail Recipe Generator](https://dang.ai/tool/elixiary-ai-cocktail-recipe-generator)
-- **install live** × 2（2 个目录）：[ai-panel](https://gateofai.com/community-tools/ai-panel)；[SpeedrunTimer.org](https://postlaunchkit.com/directory/speedruntimerorg)
+- **bangalore vibrant screen** × 2（2 个目录）：[Background Verification Companies](https://aweblist.org/listing/background-verification-companies-986900)；[Background Verification Companies in Bangalore | Vibrant Scr](https://huludirectory.com/listing/background-verification-companies-in-bangalore-vibrant-screen-2268944)
+- **ai architecture** × 2（2 个目录）：[VamiThreat](https://vamithreat.com/)；[Nova Flex](https://novaflex.tech/)
+- **amateur model** × 2（3 个目录）：[All Amateur Models on BentBox](https://exampledir.com/listing/all-amateur-models-on-bentbox-320398)；[All Amateur Models](https://exampledir.com/listing/all-amateur-models-320397)
+- **bavs wellness** × 2（2 个目录）：[What Are the Benefits of Elakizhi Ayurvedic Treatment in Ban](https://exampledir.com/listing/what-are-the-benefits-of-elakizhi-ayurvedic-treatment-in-bangalore-320406)；[What Are the Benefits of Udvartana Powder Massage?](https://huludirectory.com/listing/what-are-the-benefits-of-udvartana-powder-massage-2268947)
+- **bench press** × 2（2 个目录）：[AIFormChecker](https://dealmyapp.com/listings/aiformchecker)；[One Rep Max Calculator](https://10015.io/tools/one-rep-max-calculator)
+- **bits bobber** × 2（4 个目录）：[Bits & Bobbers · AI fishing game by Starshade — score 60/100](https://nothumansearch.ai/site/bitsandbobbers.com)；[Bits & Bobbers](https://postlaunchkit.com/directory/bits-bobbers)
+- **browser even** × 2（2 个目录）：[Optanik: Control and update every company computer from a br](https://saasolution.io/tool/optanik)；[ByteScope Large File Viewer](https://indieindex.xyz/p/bytescope-large-file-viewer)
+- **cpa cma** × 2（2 个目录）：[Miles Education | CPA, CMA, EA & ACCA Learning](https://exampledir.com/listing/miles-education-cpa-cma-ea-and-acca-learning-320362)；[Miles Education](https://azn8.com/listing/miles-education)
+- **exact file** × 2（2 个目录）：[PDF to WebP](https://10015.io/tools/pdf-to-webp)；[File Compressor](https://webrankdirectory.org/listing/file-compressor)
+- **micro moment** × 2（3 个目录）：[Micro Moments Photography Services in India](https://exampledir.com/listing/micro-moments-photography-services-in-india-320386)；[Micro Moments Photographer in India](https://aweblist.org/listing/micro-moments-photographer-in-india-986882)
 
 ## 同日小簇（3-10 个相似产品）
 
-- **qr code printing** × 7（2 个目录）：[Payedly](https://payedly.com/)；[Payedly - QR Code Printing and Automation for Cyber Cafes](https://exampledir.com/listing/payedly--qr-code-printing-and-automation-for-cyber-cafes-320102)；[Payedly – QR Code Printing and Automation for Print Shops](https://exampledir.com/listing/payedly-–-qr-code-printing-and-automation-for-print-shops-320100)；[Payedly QR Code Printing and Automation Software](https://exampledir.com/listing/payedly-qr-code-printing-and-automation-software-320099)
-- **finishe 64+ shade** × 3（3 个目录）：[French tip nails](https://aweblist.org/listing/french-tip-nails-986665)；[Nail Designing](https://postlaunchkit.com/directory/nail-designing)；[NailDesigning](https://directory6.org/listing/naildesigning-733345)
-- **jenny white** × 4（2 个目录）：[Jenny White Medical Thrillers](https://jennywhite.ca/)；[Jenny White Medical Thrillers, Keynote speaking, Art therapy](https://exampledir.com/listing/jenny-white-medical-thrillers-keynote-speaking-art-therapy-books-self-help-320095)；[Jenny White's Abbey Roberts RN Medical Thriller Books](https://exampledir.com/listing/jenny-whites-abbey-roberts-rn-medical-thriller-books-320104)；[Medical Thrillers by Canadian Author Jenny White](https://exampledir.com/listing/medical-thrillers-by-canadian-author-jenny-white-320103)
-- **loom craft** × 4（2 个目录）：[Loom Crafts](https://exampledir.com/listing/loom-crafts-320118)；[Loom Crafts Outdoor Furniture](https://exampledir.com/listing/loom-crafts-outdoor-furniture-320120)；[Loom Crafts Outdoor Furniture India](https://exampledir.com/listing/loom-crafts-outdoor-furniture-india-320122)；[Outdoor furniture made in India since 2005](https://exampledir.com/listing/outdoor-furniture-made-in-india-since-2005-320121)
-- **excel google sheet** × 3（2 个目录）：[Household Employer Payroll Log 2026-2027: Nanny Tax, W-2 Box](https://cedarandledger.gumroad.com/l/household-employer-payroll-log)；[LedgerCraft](https://salimnote-calc.pages.dev/en)；[Pickleball Round Robin Scheduler: Rotating Partners, Courts,](https://cedarandledger.gumroad.com/l/bcuyiy)
-- **gemini helium** × 4（3 个目录）：[AI 早报 12月19日](https://aoyii.com/zh/ai-daily-20261219)；[Gemini Helium Goes Free, Matching Opus 5.5—Meanwhile, Korea ](https://aien.kyorenka.com/2026/12/gemini-helium-everyones-ai.html)；[Gemini Helium is Google’s bet that the mid-tier model is whe](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium)；[Google Launches Gemini Helium: Faster High-Volume Model Pric](https://intelligencebeat.com/news/google-launches-gemini-helium-vs-hydrogen-neon-pricing)
-- **interactive ai** × 6（2 个目录）：[BetterTutor](https://bettertutor.ai/)；[BetterTutor: Live AI Homework Help with Claire](https://exampledir.com/listing/bettertutor-live-ai-homework-help-with-claire-320077)；[BetterTutor — Live AI Homework Tutoring](https://exampledir.com/listing/bettertutor-—-live-ai-homework-tutoring-320076)；[BetterTutor - Live AI Tutoring](https://exampledir.com/listing/bettertutor--live-ai-tutoring-320079)
-- **individual family** × 4（2 个目录）：[FurHouz](https://aweblist.org/listing/furhouz-986685)；[OWLFI](https://owlfi.com/)；[OWLFI Fiduciary Retirement Planning](https://exampledir.com/listing/owlfi-fiduciary-retirement-planning-320092)；[OWLFI Tax-Aware Retirement Planning](https://exampledir.com/listing/owlfi-tax-aware-retirement-planning-320091)
+- **bed size** × 5（2 个目录）：[Bed Size Comparison](https://10015.io/tools/bed-size-comparison)；[Bed Sizes](https://10015.io/tools/bed-sizes)；[Mattress Size Chart](https://10015.io/tools/mattress-size-chart)；[Mulch Calculator](https://mulchcalculator.site/)
+- **size limit** × 9（2 个目录）：[AVI to MP4](https://10015.io/tools/avi-to-mp4)；[Crop Video](https://10015.io/tools/crop-video)；[FLAC to MP3](https://10015.io/tools/flac-to-mp3)；[ImageOptimization.net](https://webrankdirectory.org/listing/imageoptimizationnet)
+- **mile education** × 3（3 个目录）：[Miles Education](https://azn8.com/listing/miles-education)；[Miles Education - Accounting and AI Readiness Programs](https://exampledir.com/listing/miles-education--accounting-and-ai-readiness-programs-320363)；[Miles Education | CPA, CMA, EA & ACCA Learning](https://exampledir.com/listing/miles-education-cpa-cma-ea-and-acca-learning-320362)
+- **public account** × 4（4 个目录）：[IG Follower Export Tool: The IG Follower Export Tool helps t](https://awesomeindie.com/product/ig-follower-export-tool-3)；[Recently Followed](https://dealmyapp.com/listings/recently-followed)；[Secret Followers](https://azn8.com/listing/secret-followers)；[Secret Followers Instagram follower and unfollow tracker for](https://thehackstack.com/s/secretfollowers)
+- **original sound** × 4（2 个目录）：[Add Audio to Video](https://10015.io/tools/add-audio-to-video)；[Add Music to Video](https://10015.io/tools/add-music-to-video)；[Extract Audio from Video](https://10015.io/tools/extract-audio-from-video)；[MyPetClip](https://whatareyoubuilding.ai/product/mypetclip)
+- **nose blackhead** × 3（2 个目录）：[Blackhead Removal Game](https://postlaunchkit.com/directory/blackhead-removal-game)；[free 3D blackhead game](https://noseblackhead3dgame.com/)；[Nose Blackhead Removal](https://noseblackheadremoval.net/)
+- **restaurant bars** × 3（4 个目录）：[Privaspot](https://privaspot.com/)；[Privaspot Free directory to find restaurants, bars, and café](https://thehackstack.com/s/privaspot)；[Privaspot — Group Restaurant & Bar Directory in France](https://exampledir.com/listing/privaspot-—-group-restaurant-and-bar-directory-in-france-320399)
+- **commercial kitchen** × 3（2 个目录）：[Alpha Grill](https://aniai.ai/alphagrill-double-sided-grill)；[Aniai](https://aniai.ai/)；[Hygienic SS Prep Tables & Racks from Delhi Kitchen Manufactu](https://aweblist.org/listing/hygienic-ss-prep-tables-and-racks-from-delhi-kitchen-manufacturers-986914)
 
 ## 各目录今日新增与热门分类
 
 | 目录 | 新增 | 热门分类 |
 |---|---|---|
-| listedstartups.com | 100 | Holidays, Printables(17)、Record Keeping, Spreadsheets(8)、Budgeting, Spreadsheets(7) |
-| navs.site | 92 | website(83) |
-| webapps.directory | 86 | directory(86) |
-| canopystack.dev | 85 | SaaS(34)、Other(32)、Dev tool(10) |
-| uneed.best | 54 | tool(54) |
+| listedstartups.com | 100 | Video Chat, Social(8)、Gaming(4)、robotics, food-tech, hardware(4) |
+| webapps.directory | 98 | directory(98) |
+| 10015.io | 88 |  |
+| canopystack.dev | 86 | Other(44)、SaaS(29)、Dev tool(7) |
+| navs.site | 83 | website(76) |
+| startupbenchmarks.com | 79 | product(78) |
+| shipboard.live | 59 | s(59) |
 | thehackstack.com | 51 |  |
 | aweblist.org | 50 |  |
-| directory6.org | 50 |  |
 | exampledir.com | 50 |  |
 | huludirectory.com | 50 |  |
-| nothumansearch.ai | 50 | other(13)、ai-tools(13)、developer(9) |
-| postlaunchkit.com | 50 | design-media(11)、business(9)、productivity(6) |
+| nothumansearch.ai | 50 | ai-tools(25)、other(8)、developer(7) |
 
 ## 跨目录重复 Cross-listing（历史累计，同一产品域名出现在 ≥2 个目录）
 
-- blog.google（Google EmbeddingGemma 2）：aitoolly.com, bestaitools.com, peplio.com, planet-ai.net, thequestion.it
-- perplexity.ai（Automations in Perplexity Computer）：aitoolly.com, bestaitools.com, listedstartups.com, planet-ai.net, zoipi.com
-- ai-tinydesk.com（AI Tiny Desk）：canopystack.dev, listedstartups.com, worthtotry.com, zearches.com
-- afterlead.ai（AfterLead）：canopystack.dev, listedstartups.com, worthtotry.com
-- langchain.com（Context Engineering for AI Agents Starts with Retrieval）：nocodelib.com, planet-ai.net, zoipi.com
-- slowed-and-reverb-maker.com（Slowed And Reverb Maker）：canopystack.dev, launch.ignlab.net, listedstartups.com
+- payhip.com（）：canopystack.dev, hyzenpro.com, launch.ignlab.net, listedstartups.com, zearches.com
+- ransomware-tracker.com（Dragons Eye）：canopystack.dev, promoteindex.com, worthtotry.com, zearches.com
+- etsnap.com（EtSnap）：canopystack.dev, listedstartups.com, worthtotry.com
+- mailsecuritytools.com（Mail Security Tools）：canopystack.dev, promoteindex.com, zearches.com
+- muse.ai（Origination Check）：bestaitools.com, launch.ignlab.net, zearches.com
+- orioncmd.com（Orion CMD）：canopystack.dev, promoteindex.com, zearches.com
+- paidpilot.io（PaidPilot）：canopystack.dev, promoteindex.com, zearches.com
 - techcrunch.com（DeepSeek raises $15B right after Washington tells agencies to drop it）：bestaitools.com, listedstartups.com, planet-ai.net
-- ai4meme.com（AI4MEME）：canopystack.dev, listedstartups.com
-- blogs.nvidia.com（Things That Go Beep in the Night: Agentic AI Joins the Search for Extraterrestrial Signals）：aitoolsarena.com, planet-ai.net
-- bonzumo.com（BonZumo）：canopystack.dev, launch.ignlab.net
+- 60secmonitor.com（60secmonitor）：canopystack.dev, promoteindex.com
+- aiartgenerator.ai（AI Art Generator）：canopystack.dev, launch.ignlab.net
 
 ## 我们的站点已被目录公开展示
 
@@ -114,31 +114,35 @@
 
 ## 今日失败的来源
 
-- canadawebdir-com: RuntimeError: http 403（连续 56 天）
-- canadiandirectory-org: RuntimeError: http 403（连续 56 天）
-- sitelike-org: RuntimeError: http 403（连续 56 天）
-- hyzenpro-com: JSONDecodeError: Unterminated string starting at: line 1 column 6007831 (char 6007830)（连续 42 天）
-- madewithstack-com: RetryError: HTTPSConnectionPool(host='www.madewithstack.com', port=443): Max retries exceeded with url: /api/products (Caused by ResponseError('too many 503 error responses'))（连续 12 天）
-- promoteindex-com: RetryError: HTTPSConnectionPool(host='promoteindex.com', port=443): Max retries exceeded with url: /api/v1/trending (Caused by ResponseError('too many 503 error responses'))（连续 1 天）
-- agentsearchengine-app: RuntimeError: http 403（连续 9 天）
-- agentsindex-ai: RuntimeError: http 410（连续 6 天）
-- foundr-ai: RuntimeError: http 403（连续 56 天）
-- verzeichnis4you-de: ConnectionError: HTTPSConnectionPool(host='verzeichnis4you.de', port=443): Max retries exceeded with url: /feed (Caused by NameResolutionError("HTTPSConnection(host='verzeichnis4you.de', port=443): Fa（连续 22 天）
-- aiagentautomation-site: RuntimeError: sitemap http 403（连续 56 天）
-- aier-im: ConnectionError: HTTPSConnectionPool(host='aier.im', port=443): Max retries exceeded with url: /sitemap.xml (Caused by NameResolutionError("HTTPSConnection(host='aier.im', port=443): Failed to resolve（连续 8 天）
-- aiimagetools-io: ConnectionError: HTTPSConnectionPool(host='aiimagetools.io', port=443): Max retries exceeded with url: /sitemap.xml (Caused by ReadTimeoutError("HTTPSConnectionPool(host='aiimagetools.io', port=443): （连续 5 天）
-- apprater-net: RuntimeError: sitemap http 403（连续 56 天）
-- discoverly-tech: RuntimeError: sitemap http 403（连续 46 天）
-- dowseai-com: ConnectionError: HTTPSConnectionPool(host='dowseai.com', port=443): Max retries exceeded with url: /sitemap.xml (Caused by NameResolutionError("HTTPSConnection(host='dowseai.com', port=443): Failed to（连续 36 天）
-- humanornot-co: RuntimeError: sitemap http 404（连续 14 天）
-- justbuildapps-com: ParseError: no element found: line 274327, column 18（连续 7 天）
-- listai-cc: ConnectTimeout: HTTPSConnectionPool(host='listai.cc', port=443): Max retries exceeded with url: /sitemap.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='listai.cc', port=443) at 0x7fe3a15465（连续 53 天）
-- nextweekai-com: RuntimeError: sitemap http 403（连续 56 天）
-- openfuture-ai: RuntimeError: 0 entries parsed（连续 8 天）
-- phototoolfinder-com: RuntimeError: sitemap http 403（连续 56 天）
-- saasworthy-com: RuntimeError: sitemap http 403（连续 4 天）
-- tools-landin-page: RetryError: HTTPSConnectionPool(host='tools.landin.page', port=443): Max retries exceeded with url: /sitemap.xml (Caused by ResponseError('too many 429 error responses'))（连续 8 天）
-- trillionagent-com: RuntimeError: sitemap http 403（连续 56 天）
-- webinhalt-de: RuntimeError: 0 entries parsed（连续 41 天）
+- canadawebdir-com: RuntimeError: http 403（连续 57 天）
+- canadiandirectory-org: RuntimeError: http 403（连续 57 天）
+- sitelike-org: RuntimeError: http 403（连续 57 天）
+- aimojo-io: JSONDecodeError: Expecting value: line 1 column 1 (char 0)（连续 1 天）
+- aitoolshunt-com: ConnectionError: HTTPSConnectionPool(host='aitoolshunt.com', port=443): Max retries exceeded with url: /wp-json/wp/v2/ai-tool?per_page=40&orderby=date&order=desc (Caused by NewConnectionError("HTTPSCo（连续 1 天）
+- gateofai-com: ConnectionError: HTTPSConnectionPool(host='gateofai.com', port=443): Max retries exceeded with url: /wp-json/wp/v2/community_tool?per_page=40&orderby=date&order=desc (Caused by NewConnectionError("HTT（连续 1 天）
+- hyzenpro-com: ConnectionError: HTTPSConnectionPool(host='hyzenpro.com', port=443): Max retries exceeded with url: /api/tools (Caused by NewConnectionError("HTTPSConnection(host='hyzenpro.com', port=443): Failed to （连续 43 天）
+- madewithstack-com: RetryError: HTTPSConnectionPool(host='www.madewithstack.com', port=443): Max retries exceeded with url: /api/products (Caused by ResponseError('too many 503 error responses'))（连续 13 天）
+- a2place-com: RuntimeError: 0 entries parsed（连续 1 天）
+- agentsearchengine-app: RuntimeError: http 403（连续 10 天）
+- agentsindex-ai: RuntimeError: http 410（连续 7 天）
+- aitoolsup-com: ConnectionError: HTTPSConnectionPool(host='aitoolsup.com', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError("HTTPSConnection(host='aitoolsup.com', port=443): Failed to es（连续 1 天）
+- directory6-org: RuntimeError: 0 entries parsed（连续 1 天）
+- directoryfire-com: RuntimeError: 0 entries parsed（连续 1 天）
+- elf08-com: ConnectTimeout: HTTPSConnectionPool(host='elf08.com', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='elf08.com', port=443) at 0x7f188cdf7080>, 'Co（连续 1 天）
+- foundr-ai: RuntimeError: http 403（连续 57 天）
+- peplio-com: ConnectionError: HTTPSConnectionPool(host='peplio.com', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError("HTTPSConnection(host='peplio.com', port=443): Failed to establis（连续 1 天）
+- startupaitools-com: ConnectionError: HTTPSConnectionPool(host='www.startupaitools.com', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError("HTTPSConnection(host='www.startupaitools.com', port=（连续 1 天）
+- startups-snapmunk-com: RuntimeError: http 403（连续 1 天）
+- tagshub-com: RuntimeError: 0 entries parsed（连续 1 天）
+- thequestion-it: ConnectTimeout: HTTPSConnectionPool(host='www.thequestion.it', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.thequestion.it', port=443) at （连续 1 天）
+- verzeichnis4you-de: ConnectionError: HTTPSConnectionPool(host='verzeichnis4you.de', port=443): Max retries exceeded with url: /feed (Caused by NameResolutionError("HTTPSConnection(host='verzeichnis4you.de', port=443): Fa（连续 23 天）
+- aiagentautomation-site: RuntimeError: sitemap http 403（连续 57 天）
+- aier-im: ConnectionError: HTTPSConnectionPool(host='aier.im', port=443): Max retries exceeded with url: /sitemap.xml (Caused by NameResolutionError("HTTPSConnection(host='aier.im', port=443): Failed to resolve（连续 9 天）
+- aiimagegenerator-io: RuntimeError: not a sitemap (HTML interstitial / bot challenge?)（连续 1 天）
+- aiimagetools-io: ConnectionError: HTTPSConnectionPool(host='aiimagetools.io', port=443): Max retries exceeded with url: /sitemap.xml (Caused by ReadTimeoutError("HTTPSConnectionPool(host='aiimagetools.io', port=443): （连续 6 天）
+- aitoolseekers-com: ConnectTimeout: HTTPSConnectionPool(host='aitoolseekers.com', port=443): Max retries exceeded with url: /sitemap.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='aitoolseekers.com', port=443)（连续 1 天）
+- apprater-net: RuntimeError: sitemap http 403（连续 57 天）
+- blogs-collection-com: RuntimeError: not a sitemap (HTML interstitial / bot challenge?)（连续 1 天）
+- businessfreedirectory-biz: RuntimeError: not a sitemap (HTML interstitial / bot challenge?)（连续 1 天）
 
 仓库 Repo: https://github.com/i3u8/launch-directory-radar
