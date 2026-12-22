@@ -1,0 +1,693 @@
+{
+ "date": "2026-12-22",
+ "sources_total": 478,
+ "sources_enabled": 197,
+ "sources_ok": 174,
+ "sources_failed": 23,
+ "failed_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "hyzenpro-com",
+  "madewithstack-com",
+  "agentsearchengine-app",
+  "agentsindex-ai",
+  "foundr-ai",
+  "verzeichnis4you-de",
+  "aiagentautomation-site",
+  "aier-im",
+  "apprater-net",
+  "discoverly-tech",
+  "dowseai-com",
+  "humanornot-co",
+  "listai-cc",
+  "nextweekai-com",
+  "openfuture-ai",
+  "phototoolfinder-com",
+  "saasworthy-com"
+ ],
+ "flagged_ids": [
+  "canadawebdir-com",
+  "canadiandirectory-org",
+  "sitelike-org",
+  "hyzenpro-com",
+  "madewithstack-com",
+  "agentsearchengine-app",
+  "agentsindex-ai",
+  "foundr-ai",
+  "verzeichnis4you-de",
+  "aiagentautomation-site",
+  "aier-im",
+  "apprater-net",
+  "discoverly-tech",
+  "dowseai-com",
+  "humanornot-co",
+  "listai-cc",
+  "nextweekai-com",
+  "openfuture-ai",
+  "phototoolfinder-com",
+  "saasworthy-com",
+  "tools-landin-page",
+  "trillionagent-com",
+  "webinhalt-de"
+ ],
+ "new_today": 1866,
+ "new_today_unique": 1787,
+ "ai_share_today": 0.24,
+ "ai_share_30d": 0.25,
+ "niche_terms": [
+  {
+   "term": "counted cross stitch",
+   "count": 3,
+   "sources": 2,
+   "ratio": 113.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "FlossPlot: Chart a photo for cross stitch and tidy the stray",
+     "url": "https://saasolution.io/tool/flossplot"
+    },
+    {
+     "name": "Cross Stitch Grid: Turn a photo or a name into a cross stitc",
+     "url": "https://saasolution.io/tool/cross-stitch-grid"
+    },
+    {
+     "name": "ChartMint",
+     "url": "https://postlaunchkit.com/directory/chartmint"
+    }
+   ]
+  },
+  {
+   "term": "women men",
+   "count": 5,
+   "sources": 2,
+   "ratio": 189.1,
+   "new": true,
+   "examples": [
+    {
+     "name": "Feel Fully You – Touch and Intimacy Coaching",
+     "url": "https://exampledir.com/listing/feel-fully-you-–-touch-and-intimacy-coaching-320639"
+    },
+    {
+     "name": "NineE AI: NineE AI is an AI-powered shopping discovery platf",
+     "url": "https://awesomeindie.com/product/nine-e-ai"
+    },
+    {
+     "name": "Feel Fully You | Intimacy Coaching and Touch Practices",
+     "url": "https://exampledir.com/listing/feel-fully-you-intimacy-coaching-and-touch-practices-320647"
+    }
+   ]
+  },
+  {
+   "term": "canadian travel experience",
+   "count": 2,
+   "sources": 2,
+   "ratio": 75.7,
+   "new": true,
+   "examples": [
+    {
+     "name": "What Is New Brunswick Famous For? | Explore Canada with Ande",
+     "url": "https://directory6.org/listing/what-is-new-brunswick-famous-for-explore-canada-with-anderson-vacations-733951"
+    },
+    {
+     "name": "Prince Edward Island Vacations | Explore Canada – Anderson V",
+     "url": "https://aweblist.org/listing/prince-edward-island-vacations-explore-canada-–-anderson-vacations-987281"
+    }
+   ]
+  },
+  {
+   "term": "choudhary public senior",
+   "count": 2,
+   "sources": 2,
+   "ratio": 75.7,
+   "new": true,
+   "examples": [
+    {
+     "name": "RBSE Arts English Medium School In Sanganer Jaipur",
+     "url": "https://huludirectory.com/listing/rbse-arts-english-medium-school-in-sanganer-jaipur-2269221"
+    },
+    {
+     "name": "No 1 School In Jaipur",
+     "url": "https://exampledir.com/listing/no-1-school-in-jaipur-320651"
+    }
+   ]
+  },
+  {
+   "term": "distribution network transformer",
+   "count": 2,
+   "sources": 4,
+   "ratio": 75.7,
+   "new": true,
+   "examples": [
+    {
+     "name": "Transformer components for solar and renewable projects in I",
+     "url": "https://exampledir.com/listing/transformer-components-for-solar-and-renewable-projects-in-india-320669"
+    },
+    {
+     "name": "Transformer component supply shortage in India",
+     "url": "https://aweblist.org/listing/transformer-component-supply-shortage-in-india-987289"
+    }
+   ]
+  },
+  {
+   "term": "india sku register",
+   "count": 2,
+   "sources": 2,
+   "ratio": 75.7,
+   "new": true,
+   "examples": [
+    {
+     "name": "India SKU Register: Find Suppliers in India | ISR — score 80",
+     "url": "https://nothumansearch.ai/site/indiaskuregister.com"
+    },
+    {
+     "name": "India Sku Register",
+     "url": "https://agents-launch.lovable.app/agents/india-sku-register"
+    }
+   ]
+  },
+  {
+   "term": "india tender register",
+   "count": 2,
+   "sources": 3,
+   "ratio": 75.7,
+   "new": true,
+   "examples": [
+    {
+     "name": "India Tenders Register",
+     "url": "https://agents-launch.lovable.app/agents/india-tenders-register"
+    },
+    {
+     "name": "India Tenders Register Every public tender in India, in one ",
+     "url": "https://thehackstack.com/s/indiatendersregister"
+    }
+   ]
+  },
+  {
+   "term": "strada passo sera",
+   "count": 2,
+   "sources": 2,
+   "ratio": 75.7,
+   "new": true,
+   "examples": [
+    {
+     "name": "Strada Passo Sera Play Guide",
+     "url": "https://stradapassoseragame.com/"
+    },
+    {
+     "name": "Strada Passo Sera",
+     "url": "https://azn8.com/listing/strada-passo-sera"
+    }
+   ]
+  },
+  {
+   "term": "voice pitch detector",
+   "count": 2,
+   "sources": 2,
+   "ratio": 75.7,
+   "new": true,
+   "examples": [
+    {
+     "name": "Voice Pitch Detector",
+     "url": "https://whatareyoubuilding.ai/product/voice-pitch-detector"
+    },
+    {
+     "name": "Voice Pitch Detector Sing or play a note and see its pitch i",
+     "url": "https://thehackstack.com/s/whatsmypitch"
+    }
+   ]
+  },
+  {
+   "term": "light blinking issue",
+   "count": 2,
+   "sources": 2,
+   "ratio": 75.7,
+   "new": true,
+   "examples": [
+    {
+     "name": "Midea Air con Light Blinking | Midea Aircon Light Blinking",
+     "url": "https://directory6.org/listing/midea-air-con-light-blinking--midea-aircon-light-blinking-733940"
+    },
+    {
+     "name": "Mitsubishi Aircon Light Blinking | Mitsubishi Air con Light ",
+     "url": "https://aweblist.org/listing/mitsubishi-aircon-light-blinking-mitsubishi-air-con-light-blinking-987268"
+    }
+   ]
+  },
+  {
+   "term": "china founded",
+   "count": 3,
+   "sources": 2,
+   "ratio": 113.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "Zukida Motorcycle | Motorcycle Manufacturer & OEM Exporter i",
+     "url": "https://huludirectory.com/listing/zukida-motorcycle-motorcycle-manufacturer-and-oem-exporter-in-guangzhou-2269260"
+    },
+    {
+     "name": "TrueLiSort | Parcel Sortation Systems Manufacturer",
+     "url": "https://a2place.com/listing/truelisort-parcel-sortation-systems-manufacturer-720066"
+    },
+    {
+     "name": "Yiwu Jiteng Toys Co., Ltd. | Sensory & Educational Toy Manuf",
+     "url": "https://a2place.com/listing/yiwu-jiteng-toys-co-ltd-sensory-and-educational-toy-manufacturer-720065"
+    }
+   ]
+  },
+  {
+   "term": "small medium",
+   "count": 6,
+   "sources": 2,
+   "ratio": 45.4,
+   "new": false,
+   "examples": [
+    {
+     "name": "Best Technology Services for Nordic SMB",
+     "url": "https://aweblist.org/listing/best-technology-services-for-nordic-smb-987279"
+    },
+    {
+     "name": "Technology Services for Nordic SMB",
+     "url": "https://aweblist.org/listing/technology-services-for-nordic-smb-987276"
+    },
+    {
+     "name": "Technology Services for Nordic SMBs",
+     "url": "https://aweblist.org/listing/technology-services-for-nordic-smbs-987275"
+    }
+   ]
+  },
+  {
+   "term": "hip measurement",
+   "count": 2,
+   "sources": 3,
+   "ratio": 75.7,
+   "new": true,
+   "examples": [
+    {
+     "name": "Body Type Calculator",
+     "url": "https://a2place.com/listing/body-type-calculator-720060"
+    },
+    {
+     "name": "Visualize Body - 3D Body Visualizer and BMI",
+     "url": "https://a2place.com/listing/visualize-body--3d-body-visualizer-and-bmi-720082"
+    }
+   ]
+  },
+  {
+   "term": "still worth",
+   "count": 2,
+   "sources": 2,
+   "ratio": 75.7,
+   "new": true,
+   "examples": [
+    {
+     "name": "ViralMeme.ai",
+     "url": "https://a2place.com/listing/viralmemeai-720052"
+    },
+    {
+     "name": "Is It Still Worth Learning to Code in the Age of AI?",
+     "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42"
+    }
+   ]
+  },
+  {
+   "term": "claude opus",
+   "count": 10,
+   "sources": 3,
+   "ratio": 15.1,
+   "new": false,
+   "examples": [
+    {
+     "name": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them",
+     "url": "https://simonwillison.net/2026/Dec/21/claude-5-6"
+    },
+    {
+     "name": "Quoting Artificial Analysis",
+     "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis"
+    },
+    {
+     "name": "Anthropic debuts new models with controversial restrictions ",
+     "url": "https://theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+    }
+   ]
+  }
+ ],
+ "new_terms": [
+  {
+   "term": "public senior secondary",
+   "count": 2,
+   "sources": 2,
+   "ratio": 75.7,
+   "new": true,
+   "examples": [
+    {
+     "name": "RBSE Arts English Medium School In Sanganer Jaipur",
+     "url": "https://huludirectory.com/listing/rbse-arts-english-medium-school-in-sanganer-jaipur-2269221"
+    },
+    {
+     "name": "No 1 School In Jaipur",
+     "url": "https://exampledir.com/listing/no-1-school-in-jaipur-320651"
+    }
+   ]
+  },
+  {
+   "term": "counted cross",
+   "count": 3,
+   "sources": 2,
+   "ratio": 113.5,
+   "new": true,
+   "examples": [
+    {
+     "name": "FlossPlot: Chart a photo for cross stitch and tidy the stray",
+     "url": "https://saasolution.io/tool/flossplot"
+    },
+    {
+     "name": "Cross Stitch Grid: Turn a photo or a name into a cross stitc",
+     "url": "https://saasolution.io/tool/cross-stitch-grid"
+    },
+    {
+     "name": "ChartMint",
+     "url": "https://postlaunchkit.com/directory/chartmint"
+    }
+   ]
+  },
+  {
+   "term": "ai talent",
+   "count": 2,
+   "sources": 2,
+   "ratio": 75.7,
+   "new": true,
+   "examples": [
+    {
+     "name": "Change Begins AI, Talent Assessment, HR Tech, Recruitment, E",
+     "url": "https://thehackstack.com/s/changebegins"
+    },
+    {
+     "name": "Yena Ai Talent Sourcer",
+     "url": "https://agents-launch.lovable.app/agents/yena-ai-talent-sourcer"
+    }
+   ]
+  },
+  {
+   "term": "anxiety trauma",
+   "count": 2,
+   "sources": 2,
+   "ratio": 75.7,
+   "new": true,
+   "examples": [
+    {
+     "name": "Askdr.app: AI-powered mental health guidance, anytime.",
+     "url": "https://awesomeindie.com/product/askdr-app"
+    },
+    {
+     "name": "ICBC Counselling in Vancouver BC",
+     "url": "https://directory6.org/listing/icbc-counselling-in-vancouver-bc-733978"
+    }
+   ]
+  },
+  {
+   "term": "canadian travel",
+   "count": 2,
+   "sources": 2,
+   "ratio": 75.7,
+   "new": true,
+   "examples": [
+    {
+     "name": "What Is New Brunswick Famous For? | Explore Canada with Ande",
+     "url": "https://directory6.org/listing/what-is-new-brunswick-famous-for-explore-canada-with-anderson-vacations-733951"
+    },
+    {
+     "name": "Prince Edward Island Vacations | Explore Canada – Anderson V",
+     "url": "https://aweblist.org/listing/prince-edward-island-vacations-explore-canada-–-anderson-vacations-987281"
+    }
+   ]
+  },
+  {
+   "term": "cannoon game",
+   "count": 2,
+   "sources": 2,
+   "ratio": 75.7,
+   "new": true,
+   "examples": [
+    {
+     "name": "Cannoon Game",
+     "url": "https://cannoongame.games/"
+    },
+    {
+     "name": "Cannoon Game Score Calculator",
+     "url": "https://launchsignal.ai/l/cannoon-game-score-calculator"
+    }
+   ]
+  },
+  {
+   "term": "capture entire",
+   "count": 2,
+   "sources": 2,
+   "ratio": 75.7,
+   "new": true,
+   "examples": [
+    {
+     "name": "Full Page Screenshot",
+     "url": "https://fullpagescreenshot.top/"
+    },
+    {
+     "name": "Full Page Screenshot Capture entire web pages in one click 💬",
+     "url": "https://thehackstack.com/s/fullpagescreenshot"
+    }
+   ]
+  },
+  {
+   "term": "code database",
+   "count": 2,
+   "sources": 2,
+   "ratio": 75.7,
+   "new": true,
+   "examples": [
+    {
+     "name": "No-code database for teams: tables, relations and API | 4dat",
+     "url": "https://nothumansearch.ai/site/4database.net"
+    },
+    {
+     "name": "4database",
+     "url": "https://4database.net/"
+    }
+   ]
+  },
+  {
+   "term": "concrete pumping",
+   "count": 2,
+   "sources": 2,
+   "ratio": 75.7,
+   "new": true,
+   "examples": [
+    {
+     "name": "GS Concrete",
+     "url": "https://gsconcretepumping.ie/"
+    },
+    {
+     "name": "GS Concrete Pumping",
+     "url": "https://gsconcretepumping.ie/"
+    }
+   ]
+  },
+  {
+   "term": "digital studio",
+   "count": 2,
+   "sources": 2,
+   "ratio": 75.7,
+   "new": true,
+   "examples": [
+    {
+     "name": "MiraWorks AI",
+     "url": "https://zearches.com/site/business-company/miraworks-ai-sunemrmr6-chatgpt-site-4305513068"
+    },
+    {
+     "name": "Internet Monkeez",
+     "url": "https://internetmonkeez.com/"
+    }
+   ]
+  }
+ ],
+ "clusters": [
+  {
+   "term": "counted cross stitch",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "ChartMint",
+     "url": "https://postlaunchkit.com/directory/chartmint"
+    },
+    {
+     "name": "Cross Stitch Grid: Turn a photo or a name into a cross stitc",
+     "url": "https://saasolution.io/tool/cross-stitch-grid"
+    },
+    {
+     "name": "FlossPlot: Chart a photo for cross stitch and tidy the stray",
+     "url": "https://saasolution.io/tool/flossplot"
+    }
+   ]
+  },
+  {
+   "term": "women men",
+   "size": 5,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "A practical path to safer, more present touch",
+     "url": "https://exampledir.com/listing/a-practical-path-to-safer-more-present-touch-320645"
+    },
+    {
+     "name": "Feel Fully You | Intimacy Coaching and Touch Practices",
+     "url": "https://exampledir.com/listing/feel-fully-you-intimacy-coaching-and-touch-practices-320647"
+    },
+    {
+     "name": "Feel Fully You | Intimacy & Touch Coaching",
+     "url": "https://exampledir.com/listing/feel-fully-you-intimacy-and-touch-coaching-320646"
+    },
+    {
+     "name": "Feel Fully You - Touch and Intimacy Coaching",
+     "url": "https://exampledir.com/listing/feel-fully-you--touch-and-intimacy-coaching-320640"
+    }
+   ]
+  },
+  {
+   "term": "china founded",
+   "size": 3,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "TrueLiSort | Parcel Sortation Systems Manufacturer",
+     "url": "https://a2place.com/listing/truelisort-parcel-sortation-systems-manufacturer-720066"
+    },
+    {
+     "name": "Yiwu Jiteng Toys Co., Ltd. | Sensory & Educational Toy Manuf",
+     "url": "https://a2place.com/listing/yiwu-jiteng-toys-co-ltd-sensory-and-educational-toy-manufacturer-720065"
+    },
+    {
+     "name": "Zukida Motorcycle | Motorcycle Manufacturer & OEM Exporter i",
+     "url": "https://a2place.com/listing/zukida-motorcycle-motorcycle-manufacturer-and-oem-exporter-in-guangzhou-720080"
+    }
+   ]
+  },
+  {
+   "term": "small medium",
+   "size": 6,
+   "sources": 2,
+   "examples": [
+    {
+     "name": "Best Technology Services for Nordic SMB",
+     "url": "https://aweblist.org/listing/best-technology-services-for-nordic-smb-987279"
+    },
+    {
+     "name": "Leader CRM | Simple CRM Software for Small & Medium Business",
+     "url": "https://nothumansearch.ai/site/leader.net"
+    },
+    {
+     "name": "Technology Services for Nordic SMB",
+     "url": "https://aweblist.org/listing/technology-services-for-nordic-smb-987276"
+    },
+    {
+     "name": "Technology Services for Nordic SMBs",
+     "url": "https://aweblist.org/listing/technology-services-for-nordic-smbs-987275"
+    }
+   ]
+  },
+  {
+   "term": "claude opus",
+   "size": 10,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "100+ Claude Agents Rebuilt Manhattan: 3 Lessons",
+     "url": "https://cellcog.ai/blog/claude-agents-rebuilt-manhattan"
+    },
+    {
+     "name": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -an",
+     "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6"
+    },
+    {
+     "name": "Anthropic debuts new models with controversial restrictions ",
+     "url": "https://theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+    },
+    {
+     "name": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：同价更强、百万上下文，Opus 加设",
+     "url": "https://aoyii.com/zh/claude-opus-5-6-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "term": "air con light",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Daikin AC Light Blinking | Daikin Air con Light Blinking",
+     "url": "https://exampledir.com/listing/daikin-ac-light-blinking-daikin-air-con-light-blinking-320679"
+    },
+    {
+     "name": "Midea Air con Light Blinking | Midea Aircon Light Blinking",
+     "url": "https://directory6.org/listing/midea-air-con-light-blinking--midea-aircon-light-blinking-733940"
+    },
+    {
+     "name": "Mitsubishi Aircon Light Blinking | Mitsubishi Air con Light ",
+     "url": "https://aweblist.org/listing/mitsubishi-aircon-light-blinking-mitsubishi-air-con-light-blinking-987268"
+    }
+   ]
+  },
+  {
+   "term": "shopping agent",
+   "size": 4,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Agentic Readiness Checker by 100xretention",
+     "url": "https://tooltrove.net/agentic-readiness-checker-by-100xretention"
+    },
+    {
+     "name": "Amazon lets Instinct browse its catalog, but keeps the check",
+     "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out"
+    },
+    {
+     "name": "Saparo Ai Shopping Agent Ai Shopping Assistant",
+     "url": "https://dang.ai/tool/saparo-ai-shopping-agent-ai-shopping-assistant"
+    },
+    {
+     "name": "Stripe tests letting AI shopping agents take up to 50% of a ",
+     "url": "https://pymnts.com/news/artificial-intelligence/2026/stripe-lets-ai-shopping-agents-take-a-cut-of-sales"
+    }
+   ]
+  },
+  {
+   "term": "pitch detector",
+   "size": 3,
+   "sources": 3,
+   "examples": [
+    {
+     "name": "Vocal Range Test",
+     "url": "https://a2place.com/listing/vocal-range-test-720048"
+    },
+    {
+     "name": "Voice Pitch Detector",
+     "url": "https://whatareyoubuilding.ai/product/voice-pitch-detector"
+    },
+    {
+     "name": "Voice Pitch Detector Sing or play a note and see its pitch i",
+     "url": "https://thehackstack.com/s/whatsmypitch"
+    }
+   ]
+  }
+ ],
+ "signals": [
+  "小词「counted cross stitch」今日 3 个产品/2 个目录：FlossPlot: Chart a photo for cross stitch and tidy the stray、Cross Stitch Grid: Turn a photo or a name into a cross stitc",
+  "小词「women men」今日 5 个产品/2 个目录：Feel Fully You – Touch and Intimacy Coaching、NineE AI: NineE AI is an AI-powered shopping discovery platf",
+  "小词「canadian travel experience」今日 2 个产品/2 个目录：What Is New Brunswick Famous For? | Explore Canada with Ande、Prince Edward Island Vacations | Explore Canada – Anderson V",
+  "同日小簇「counted cross stitch」3 个相似产品：ChartMint、Cross Stitch Grid: Turn a photo or a name into a cross stitc、FlossPlot: Chart a photo for cross stitch and tidy the stray",
+  "同日小簇「women men」5 个相似产品：A practical path to safer, more present touch、Feel Fully You | Intimacy Coaching and Touch Practices、Feel Fully You | Intimacy & Touch Coaching",
+  "跨目录同时出现：blog.google（5 个目录）",
+  "跨目录同时出现：loraai.pro（5 个目录）"
+ ],
+ "repo": "https://github.com/i3u8/launch-directory-radar",
+ "report_url": "https://github.com/i3u8/launch-directory-radar/blob/main/reports/2026-12-22.md",
+ "niche_groups": "- AI大模型动态与评测：claude opus、still worth —— 追踪Claude等前沿模型的版本更新、能力对比及AI时代技能价值讨论\n- 印度B2B商业数据服务：india sku register、india tender register、distribution network transformer —— 聚合印度供应商SKU、公共招标及工业零部件供应链信息\n- AI赋能心理健康与人才管理：anxiety trauma、ai talent —— 用AI提供心理健康引导及人才评估与招聘匹配\n- 手工与兴趣数字化工具：counted cross stitch、counted cross、voice pitch detector、cannoon game —— 将照片转十字绣图纸、实时检测音高、游戏计分等创意小工具\n- 硬件设备故障排查：light blinking issue —— 针对空调等家电指示灯闪烁问题提供品牌专属诊断指南\n- 中国出口制造与北欧中小企业服务：china founded、small medium、women men —— 中国制造商出海展示及面向中小企业和多元用户的AI购物与技术服务"
+}

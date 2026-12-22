@@ -1,27 +1,27 @@
-# 每日目录雷达 2026-12-21
+# 每日目录雷达 2026-12-22
 
-- 监控目录 197 / 筛查目录 478；今日成功 149，失败 48；连续失败预警：canadawebdir-com, canadiandirectory-org, sitelike-org, hyzenpro-com, madewithstack-com, agentsearchengine-app, agentsindex-ai, foundr-ai, verzeichnis4you-de, aiagentautomation-site, aier-im, aiimagetools-io, apprater-net, discoverly-tech, dowseai-com, humanornot-co, justbuildapps-com, listai-cc, nextweekai-com, openfuture-ai, phototoolfinder-com, saasworthy-com, tools-landin-page, trillionagent-com, webinhalt-de
-- 今日新增条目 **1484**（去重后 1413）；7 天基线 9162，30 天基线 33566
-- 语料 73174 个产品；出现率超过阈值的泛词与 `generic_terms.txt` 中的大词已被抑制。AI 相关占比：今日 0.23，30天 0.25
+- 监控目录 197 / 筛查目录 478；今日成功 174，失败 23；连续失败预警：canadawebdir-com, canadiandirectory-org, sitelike-org, hyzenpro-com, madewithstack-com, agentsearchengine-app, agentsindex-ai, foundr-ai, verzeichnis4you-de, aiagentautomation-site, aier-im, apprater-net, discoverly-tech, dowseai-com, humanornot-co, listai-cc, nextweekai-com, openfuture-ai, phototoolfinder-com, saasworthy-com, tools-landin-page, trillionagent-com, webinhalt-de
+- 今日新增条目 **1866**（去重后 1787）；7 天基线 9278，30 天基线 33797
+- 语料 74600 个产品；出现率超过阈值的泛词与 `generic_terms.txt` 中的大词已被抑制。AI 相关占比：今日 0.24，30天 0.25
 
 ## 微赛道归纳（LLM）
 
-- 智能文件与媒体处理工具：exact file size、size limit、original sound —— 围绕文件大小限制、格式转换、视频裁剪与音频提取的轻量在线工具集群
-- AI 图像生成与视觉体验：clothe swap ai、ai architecture、amateur model —— 用 AI 做换装、建筑视觉渲染及模特图像生成
-- 短视频与社交媒体自动化：automation video scheduler、public account —— 社媒内容自动排期发布与账号粉丝数据管理
-- 健康健身与个人护理：nose blackhead removal、bench press、bavs wellness —— 涵盖去黑头护肤、AI 健身动作纠正及阿育吠陀理疗养生
-- 专业服务与金融计算：background check identity、bangalore vibrant screen、payment interest、mile education、shop customer —— 背景调查、贷款利息计算、会计培训及商户客户管理
-- 休闲小游戏：agent fishing、bits bobber —— AI 驱动的钓鱼休闲小游戏
+- AI大模型动态与评测：claude opus、still worth —— 追踪Claude等前沿模型的版本更新、能力对比及AI时代技能价值讨论
+- 印度B2B商业数据服务：india sku register、india tender register、distribution network transformer —— 聚合印度供应商SKU、公共招标及工业零部件供应链信息
+- AI赋能心理健康与人才管理：anxiety trauma、ai talent —— 用AI提供心理健康引导及人才评估与招聘匹配
+- 手工与兴趣数字化工具：counted cross stitch、counted cross、voice pitch detector、cannoon game —— 将照片转十字绣图纸、实时检测音高、游戏计分等创意小工具
+- 硬件设备故障排查：light blinking issue —— 针对空调等家电指示灯闪烁问题提供品牌专属诊断指南
+- 中国出口制造与北欧中小企业服务：china founded、small medium、women men —— 中国制造商出海展示及面向中小企业和多元用户的AI购物与技术服务
 
 ## 信号 Signals
 
-- 小词「bed size」今日 5 个产品/2 个目录：Mattress Size Chart、Bed Sizes
-- 小词「exact file size」今日 2 个产品/2 个目录：PDF to WebP、File Compressor
-- 小词「nose blackhead removal」今日 2 个产品/2 个目录：Nose Blackhead Removal、Blackhead Removal Game
-- 同日小簇「bed size」5 个相似产品：Bed Size Comparison、Bed Sizes、Mattress Size Chart
-- 同日小簇「size limit」9 个相似产品：AVI to MP4、Crop Video、FLAC to MP3
-- 跨目录同时出现：payhip.com（5 个目录）
-- 跨目录同时出现：ransomware-tracker.com（4 个目录）
+- 小词「counted cross stitch」今日 3 个产品/2 个目录：FlossPlot: Chart a photo for cross stitch and tidy the stray、Cross Stitch Grid: Turn a photo or a name into a cross stitc
+- 小词「women men」今日 5 个产品/2 个目录：Feel Fully You – Touch and Intimacy Coaching、NineE AI: NineE AI is an AI-powered shopping discovery platf
+- 小词「canadian travel experience」今日 2 个产品/2 个目录：What Is New Brunswick Famous For? | Explore Canada with Ande、Prince Edward Island Vacations | Explore Canada – Anderson V
+- 同日小簇「counted cross stitch」3 个相似产品：ChartMint、Cross Stitch Grid: Turn a photo or a name into a cross stitc、FlossPlot: Chart a photo for cross stitch and tidy the stray
+- 同日小簇「women men」5 个相似产品：A practical path to safer, more present touch、Feel Fully You | Intimacy Coaching and Touch Practices、Feel Fully You | Intimacy & Touch Coaching
+- 跨目录同时出现：blog.google（5 个目录）
+- 跨目录同时出现：loraai.pro（5 个目录）
 
 ## 聚焦小词 Top 15
 
@@ -29,75 +29,75 @@
 
 | # | 词 | 今日 | 目录数 | vs30d | 示例产品 |
 |---|---|---|---|---|---|
-| 1 | **bed size** | 5 | 2 | 🆕 | [Mattress Size Chart](https://10015.io/tools/mattress-size-chart)；[Bed Sizes](https://10015.io/tools/bed-sizes)；[Bed Size Comparison](https://10015.io/tools/bed-size-comparison) |
-| 2 | **exact file size** | 2 | 2 | 🆕 | [PDF to WebP](https://10015.io/tools/pdf-to-webp)；[File Compressor](https://webrankdirectory.org/listing/file-compressor) |
-| 3 | **nose blackhead removal** | 2 | 2 | 🆕 | [Nose Blackhead Removal](https://noseblackheadremoval.net/)；[Blackhead Removal Game](https://postlaunchkit.com/directory/blackhead-removal-game) |
-| 4 | **automation video scheduler** | 2 | 2 | 🆕 | [Postisy — Social Media Automation & Video Scheduler — score ](https://nothumansearch.ai/site/postisy.com)；[Postisy](https://postisy.com/) |
-| 5 | **background check identity** | 2 | 2 | 🆕 | [Background Verification Companies](https://aweblist.org/listing/background-verification-companies-986900)；[Background Verification Companies in Bangalore | Vibrant Scr](https://huludirectory.com/listing/background-verification-companies-in-bangalore-vibrant-screen-2268944) |
-| 6 | **clothe swap ai** | 2 | 2 | 🆕 | [Clothes Swap AI AI outfit changer: redress a photo, keep fac](https://thehackstack.com/s/clothesswapai)；[Clothes Swap Ai](https://navs.site/website/clothes-swap-ai) |
-| 7 | **micro moment photography** | 2 | 3 | 🆕 | [Micro Moments Photography Services in India](https://exampledir.com/listing/micro-moments-photography-services-in-india-320386)；[Micro Moments Photographer in India](https://aweblist.org/listing/micro-moments-photographer-in-india-986882) |
-| 8 | **size limit** | 9 | 2 | 22.5x | [Crop Video](https://10015.io/tools/crop-video)；[MKV to MP4](https://10015.io/tools/mkv-to-mp4)；[AVI to MP4](https://10015.io/tools/avi-to-mp4) |
-| 9 | **mile education** | 3 | 3 | 🆕 | [Miles Education - Accounting and AI Readiness Programs](https://exampledir.com/listing/miles-education--accounting-and-ai-readiness-programs-320363)；[Miles Education | CPA, CMA, EA & ACCA Learning](https://exampledir.com/listing/miles-education-cpa-cma-ea-and-acca-learning-320362)；[Miles Education](https://azn8.com/listing/miles-education) |
-| 10 | **agent fishing** | 2 | 2 | 🆕 | [Bits & Bobbers · AI fishing game by Starshade — score 60/100](https://nothumansearch.ai/site/bitsandbobbers.com)；[Bits & Bobbers](https://postlaunchkit.com/directory/bits-bobbers) |
-| 11 | **api router** | 2 | 2 | 🆕 | [Private AI API Router & Uncensored LLM API | SealedIn — scor](https://nothumansearch.ai/site/sealedin.ai)；[EastRouter](https://eastrouter.com/) |
-| 12 | **payment interest** | 2 | 2 | 🆕 | [SmartDailyCalc Mortgage Calculator](https://exampledir.com/listing/smartdailycalc-mortgage-calculator-320396)；[Amortization Schedule Calculator](https://10015.io/tools/amortization-schedule-calculator) |
-| 13 | **shop customer** | 2 | 2 | 🆕 | [MIMO Cards](https://zearches.com/site/software-saas/mimocards-site-4e468f3859)；[PrintHart](https://postlaunchkit.com/directory/printhart) |
-| 14 | **public account** | 4 | 4 | 38.0x | [IG Follower Export Tool: The IG Follower Export Tool helps t](https://awesomeindie.com/product/ig-follower-export-tool-3)；[Recently Followed](https://dealmyapp.com/listings/recently-followed)；[Secret Followers](https://azn8.com/listing/secret-followers) |
-| 15 | **original sound** | 4 | 2 | 27.1x | [MyPetClip](https://whatareyoubuilding.ai/product/mypetclip)；[Extract Audio from Video](https://10015.io/tools/extract-audio-from-video)；[Add Music to Video](https://10015.io/tools/add-music-to-video) |
+| 1 | **counted cross stitch** | 3 | 2 | 🆕 | [FlossPlot: Chart a photo for cross stitch and tidy the stray](https://saasolution.io/tool/flossplot)；[Cross Stitch Grid: Turn a photo or a name into a cross stitc](https://saasolution.io/tool/cross-stitch-grid)；[ChartMint](https://postlaunchkit.com/directory/chartmint) |
+| 2 | **women men** | 5 | 2 | 🆕 | [Feel Fully You – Touch and Intimacy Coaching](https://exampledir.com/listing/feel-fully-you-–-touch-and-intimacy-coaching-320639)；[NineE AI: NineE AI is an AI-powered shopping discovery platf](https://awesomeindie.com/product/nine-e-ai)；[Feel Fully You | Intimacy Coaching and Touch Practices](https://exampledir.com/listing/feel-fully-you-intimacy-coaching-and-touch-practices-320647) |
+| 3 | **canadian travel experience** | 2 | 2 | 🆕 | [What Is New Brunswick Famous For? | Explore Canada with Ande](https://directory6.org/listing/what-is-new-brunswick-famous-for-explore-canada-with-anderson-vacations-733951)；[Prince Edward Island Vacations | Explore Canada – Anderson V](https://aweblist.org/listing/prince-edward-island-vacations-explore-canada-–-anderson-vacations-987281) |
+| 4 | **choudhary public senior** | 2 | 2 | 🆕 | [RBSE Arts English Medium School In Sanganer Jaipur](https://huludirectory.com/listing/rbse-arts-english-medium-school-in-sanganer-jaipur-2269221)；[No 1 School In Jaipur](https://exampledir.com/listing/no-1-school-in-jaipur-320651) |
+| 5 | **distribution network transformer** | 2 | 4 | 🆕 | [Transformer components for solar and renewable projects in I](https://exampledir.com/listing/transformer-components-for-solar-and-renewable-projects-in-india-320669)；[Transformer component supply shortage in India](https://aweblist.org/listing/transformer-component-supply-shortage-in-india-987289) |
+| 6 | **india sku register** | 2 | 2 | 🆕 | [India SKU Register: Find Suppliers in India | ISR — score 80](https://nothumansearch.ai/site/indiaskuregister.com)；[India Sku Register](https://agents-launch.lovable.app/agents/india-sku-register) |
+| 7 | **india tender register** | 2 | 3 | 🆕 | [India Tenders Register](https://agents-launch.lovable.app/agents/india-tenders-register)；[India Tenders Register Every public tender in India, in one ](https://thehackstack.com/s/indiatendersregister) |
+| 8 | **strada passo sera** | 2 | 2 | 🆕 | [Strada Passo Sera Play Guide](https://stradapassoseragame.com/)；[Strada Passo Sera](https://azn8.com/listing/strada-passo-sera) |
+| 9 | **voice pitch detector** | 2 | 2 | 🆕 | [Voice Pitch Detector](https://whatareyoubuilding.ai/product/voice-pitch-detector)；[Voice Pitch Detector Sing or play a note and see its pitch i](https://thehackstack.com/s/whatsmypitch) |
+| 10 | **light blinking issue** | 2 | 2 | 🆕 | [Midea Air con Light Blinking | Midea Aircon Light Blinking](https://directory6.org/listing/midea-air-con-light-blinking--midea-aircon-light-blinking-733940)；[Mitsubishi Aircon Light Blinking | Mitsubishi Air con Light ](https://aweblist.org/listing/mitsubishi-aircon-light-blinking-mitsubishi-air-con-light-blinking-987268) |
+| 11 | **china founded** | 3 | 2 | 🆕 | [Zukida Motorcycle | Motorcycle Manufacturer & OEM Exporter i](https://huludirectory.com/listing/zukida-motorcycle-motorcycle-manufacturer-and-oem-exporter-in-guangzhou-2269260)；[TrueLiSort | Parcel Sortation Systems Manufacturer](https://a2place.com/listing/truelisort-parcel-sortation-systems-manufacturer-720066)；[Yiwu Jiteng Toys Co., Ltd. | Sensory & Educational Toy Manuf](https://a2place.com/listing/yiwu-jiteng-toys-co-ltd-sensory-and-educational-toy-manufacturer-720065) |
+| 12 | **small medium** | 6 | 2 | 45.4x | [Best Technology Services for Nordic SMB](https://aweblist.org/listing/best-technology-services-for-nordic-smb-987279)；[Technology Services for Nordic SMB](https://aweblist.org/listing/technology-services-for-nordic-smb-987276)；[Technology Services for Nordic SMBs](https://aweblist.org/listing/technology-services-for-nordic-smbs-987275) |
+| 13 | **hip measurement** | 2 | 3 | 🆕 | [Body Type Calculator](https://a2place.com/listing/body-type-calculator-720060)；[Visualize Body - 3D Body Visualizer and BMI](https://a2place.com/listing/visualize-body--3d-body-visualizer-and-bmi-720082) |
+| 14 | **still worth** | 2 | 2 | 🆕 | [ViralMeme.ai](https://a2place.com/listing/viralmemeai-720052)；[Is It Still Worth Learning to Code in the Age of AI?](https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42) |
+| 15 | **claude opus** | 10 | 3 | 15.1x | [Claude 5.6 Sonnet and Opus, provided Anthropic will let them](https://simonwillison.net/2026/Dec/21/claude-5-6)；[Quoting Artificial Analysis](https://simonwillison.net/2026/Dec/21/artificial-analysis)；[Anthropic debuts new models with controversial restrictions ](https://theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions) |
 
 ## 新出现的词 New terms（30 天基线中从未出现）
 
-- **bangalore vibrant screen** × 2（2 个目录）：[Background Verification Companies](https://aweblist.org/listing/background-verification-companies-986900)；[Background Verification Companies in Bangalore | Vibrant Scr](https://huludirectory.com/listing/background-verification-companies-in-bangalore-vibrant-screen-2268944)
-- **ai architecture** × 2（2 个目录）：[VamiThreat](https://vamithreat.com/)；[Nova Flex](https://novaflex.tech/)
-- **amateur model** × 2（3 个目录）：[All Amateur Models on BentBox](https://exampledir.com/listing/all-amateur-models-on-bentbox-320398)；[All Amateur Models](https://exampledir.com/listing/all-amateur-models-320397)
-- **bavs wellness** × 2（2 个目录）：[What Are the Benefits of Elakizhi Ayurvedic Treatment in Ban](https://exampledir.com/listing/what-are-the-benefits-of-elakizhi-ayurvedic-treatment-in-bangalore-320406)；[What Are the Benefits of Udvartana Powder Massage?](https://huludirectory.com/listing/what-are-the-benefits-of-udvartana-powder-massage-2268947)
-- **bench press** × 2（2 个目录）：[AIFormChecker](https://dealmyapp.com/listings/aiformchecker)；[One Rep Max Calculator](https://10015.io/tools/one-rep-max-calculator)
-- **bits bobber** × 2（4 个目录）：[Bits & Bobbers · AI fishing game by Starshade — score 60/100](https://nothumansearch.ai/site/bitsandbobbers.com)；[Bits & Bobbers](https://postlaunchkit.com/directory/bits-bobbers)
-- **browser even** × 2（2 个目录）：[Optanik: Control and update every company computer from a br](https://saasolution.io/tool/optanik)；[ByteScope Large File Viewer](https://indieindex.xyz/p/bytescope-large-file-viewer)
-- **cpa cma** × 2（2 个目录）：[Miles Education | CPA, CMA, EA & ACCA Learning](https://exampledir.com/listing/miles-education-cpa-cma-ea-and-acca-learning-320362)；[Miles Education](https://azn8.com/listing/miles-education)
-- **exact file** × 2（2 个目录）：[PDF to WebP](https://10015.io/tools/pdf-to-webp)；[File Compressor](https://webrankdirectory.org/listing/file-compressor)
-- **micro moment** × 2（3 个目录）：[Micro Moments Photography Services in India](https://exampledir.com/listing/micro-moments-photography-services-in-india-320386)；[Micro Moments Photographer in India](https://aweblist.org/listing/micro-moments-photographer-in-india-986882)
+- **public senior secondary** × 2（2 个目录）：[RBSE Arts English Medium School In Sanganer Jaipur](https://huludirectory.com/listing/rbse-arts-english-medium-school-in-sanganer-jaipur-2269221)；[No 1 School In Jaipur](https://exampledir.com/listing/no-1-school-in-jaipur-320651)
+- **counted cross** × 3（2 个目录）：[FlossPlot: Chart a photo for cross stitch and tidy the stray](https://saasolution.io/tool/flossplot)；[Cross Stitch Grid: Turn a photo or a name into a cross stitc](https://saasolution.io/tool/cross-stitch-grid)；[ChartMint](https://postlaunchkit.com/directory/chartmint)
+- **ai talent** × 2（2 个目录）：[Change Begins AI, Talent Assessment, HR Tech, Recruitment, E](https://thehackstack.com/s/changebegins)；[Yena Ai Talent Sourcer](https://agents-launch.lovable.app/agents/yena-ai-talent-sourcer)
+- **anxiety trauma** × 2（2 个目录）：[Askdr.app: AI-powered mental health guidance, anytime.](https://awesomeindie.com/product/askdr-app)；[ICBC Counselling in Vancouver BC](https://directory6.org/listing/icbc-counselling-in-vancouver-bc-733978)
+- **canadian travel** × 2（2 个目录）：[What Is New Brunswick Famous For? | Explore Canada with Ande](https://directory6.org/listing/what-is-new-brunswick-famous-for-explore-canada-with-anderson-vacations-733951)；[Prince Edward Island Vacations | Explore Canada – Anderson V](https://aweblist.org/listing/prince-edward-island-vacations-explore-canada-–-anderson-vacations-987281)
+- **cannoon game** × 2（2 个目录）：[Cannoon Game](https://cannoongame.games/)；[Cannoon Game Score Calculator](https://launchsignal.ai/l/cannoon-game-score-calculator)
+- **capture entire** × 2（2 个目录）：[Full Page Screenshot](https://fullpagescreenshot.top/)；[Full Page Screenshot Capture entire web pages in one click 💬](https://thehackstack.com/s/fullpagescreenshot)
+- **code database** × 2（2 个目录）：[No-code database for teams: tables, relations and API | 4dat](https://nothumansearch.ai/site/4database.net)；[4database](https://4database.net/)
+- **concrete pumping** × 2（2 个目录）：[GS Concrete](https://gsconcretepumping.ie/)；[GS Concrete Pumping](https://gsconcretepumping.ie/)
+- **digital studio** × 2（2 个目录）：[MiraWorks AI](https://zearches.com/site/business-company/miraworks-ai-sunemrmr6-chatgpt-site-4305513068)；[Internet Monkeez](https://internetmonkeez.com/)
 
 ## 同日小簇（3-10 个相似产品）
 
-- **bed size** × 5（2 个目录）：[Bed Size Comparison](https://10015.io/tools/bed-size-comparison)；[Bed Sizes](https://10015.io/tools/bed-sizes)；[Mattress Size Chart](https://10015.io/tools/mattress-size-chart)；[Mulch Calculator](https://mulchcalculator.site/)
-- **size limit** × 9（2 个目录）：[AVI to MP4](https://10015.io/tools/avi-to-mp4)；[Crop Video](https://10015.io/tools/crop-video)；[FLAC to MP3](https://10015.io/tools/flac-to-mp3)；[ImageOptimization.net](https://webrankdirectory.org/listing/imageoptimizationnet)
-- **mile education** × 3（3 个目录）：[Miles Education](https://azn8.com/listing/miles-education)；[Miles Education - Accounting and AI Readiness Programs](https://exampledir.com/listing/miles-education--accounting-and-ai-readiness-programs-320363)；[Miles Education | CPA, CMA, EA & ACCA Learning](https://exampledir.com/listing/miles-education-cpa-cma-ea-and-acca-learning-320362)
-- **public account** × 4（4 个目录）：[IG Follower Export Tool: The IG Follower Export Tool helps t](https://awesomeindie.com/product/ig-follower-export-tool-3)；[Recently Followed](https://dealmyapp.com/listings/recently-followed)；[Secret Followers](https://azn8.com/listing/secret-followers)；[Secret Followers Instagram follower and unfollow tracker for](https://thehackstack.com/s/secretfollowers)
-- **original sound** × 4（2 个目录）：[Add Audio to Video](https://10015.io/tools/add-audio-to-video)；[Add Music to Video](https://10015.io/tools/add-music-to-video)；[Extract Audio from Video](https://10015.io/tools/extract-audio-from-video)；[MyPetClip](https://whatareyoubuilding.ai/product/mypetclip)
-- **nose blackhead** × 3（2 个目录）：[Blackhead Removal Game](https://postlaunchkit.com/directory/blackhead-removal-game)；[free 3D blackhead game](https://noseblackhead3dgame.com/)；[Nose Blackhead Removal](https://noseblackheadremoval.net/)
-- **restaurant bars** × 3（4 个目录）：[Privaspot](https://privaspot.com/)；[Privaspot Free directory to find restaurants, bars, and café](https://thehackstack.com/s/privaspot)；[Privaspot — Group Restaurant & Bar Directory in France](https://exampledir.com/listing/privaspot-—-group-restaurant-and-bar-directory-in-france-320399)
-- **commercial kitchen** × 3（2 个目录）：[Alpha Grill](https://aniai.ai/alphagrill-double-sided-grill)；[Aniai](https://aniai.ai/)；[Hygienic SS Prep Tables & Racks from Delhi Kitchen Manufactu](https://aweblist.org/listing/hygienic-ss-prep-tables-and-racks-from-delhi-kitchen-manufacturers-986914)
+- **counted cross stitch** × 3（2 个目录）：[ChartMint](https://postlaunchkit.com/directory/chartmint)；[Cross Stitch Grid: Turn a photo or a name into a cross stitc](https://saasolution.io/tool/cross-stitch-grid)；[FlossPlot: Chart a photo for cross stitch and tidy the stray](https://saasolution.io/tool/flossplot)
+- **women men** × 5（2 个目录）：[A practical path to safer, more present touch](https://exampledir.com/listing/a-practical-path-to-safer-more-present-touch-320645)；[Feel Fully You | Intimacy Coaching and Touch Practices](https://exampledir.com/listing/feel-fully-you-intimacy-coaching-and-touch-practices-320647)；[Feel Fully You | Intimacy & Touch Coaching](https://exampledir.com/listing/feel-fully-you-intimacy-and-touch-coaching-320646)；[Feel Fully You - Touch and Intimacy Coaching](https://exampledir.com/listing/feel-fully-you--touch-and-intimacy-coaching-320640)
+- **china founded** × 3（2 个目录）：[TrueLiSort | Parcel Sortation Systems Manufacturer](https://a2place.com/listing/truelisort-parcel-sortation-systems-manufacturer-720066)；[Yiwu Jiteng Toys Co., Ltd. | Sensory & Educational Toy Manuf](https://a2place.com/listing/yiwu-jiteng-toys-co-ltd-sensory-and-educational-toy-manufacturer-720065)；[Zukida Motorcycle | Motorcycle Manufacturer & OEM Exporter i](https://a2place.com/listing/zukida-motorcycle-motorcycle-manufacturer-and-oem-exporter-in-guangzhou-720080)
+- **small medium** × 6（2 个目录）：[Best Technology Services for Nordic SMB](https://aweblist.org/listing/best-technology-services-for-nordic-smb-987279)；[Leader CRM | Simple CRM Software for Small & Medium Business](https://nothumansearch.ai/site/leader.net)；[Technology Services for Nordic SMB](https://aweblist.org/listing/technology-services-for-nordic-smb-987276)；[Technology Services for Nordic SMBs](https://aweblist.org/listing/technology-services-for-nordic-smbs-987275)
+- **claude opus** × 10（3 个目录）：[100+ Claude Agents Rebuilt Manhattan: 3 Lessons](https://cellcog.ai/blog/claude-agents-rebuilt-manhattan)；[[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -an](https://latent.space/p/ainews-claude-opus-sonnet-5-6)；[Anthropic debuts new models with controversial restrictions ](https://theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions)；[Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：同价更强、百万上下文，Opus 加设](https://aoyii.com/zh/claude-opus-5-6-sonnet-5-6)
+- **air con light** × 3（3 个目录）：[Daikin AC Light Blinking | Daikin Air con Light Blinking](https://exampledir.com/listing/daikin-ac-light-blinking-daikin-air-con-light-blinking-320679)；[Midea Air con Light Blinking | Midea Aircon Light Blinking](https://directory6.org/listing/midea-air-con-light-blinking--midea-aircon-light-blinking-733940)；[Mitsubishi Aircon Light Blinking | Mitsubishi Air con Light ](https://aweblist.org/listing/mitsubishi-aircon-light-blinking-mitsubishi-air-con-light-blinking-987268)
+- **shopping agent** × 4（3 个目录）：[Agentic Readiness Checker by 100xretention](https://tooltrove.net/agentic-readiness-checker-by-100xretention)；[Amazon lets Instinct browse its catalog, but keeps the check](https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out)；[Saparo Ai Shopping Agent Ai Shopping Assistant](https://dang.ai/tool/saparo-ai-shopping-agent-ai-shopping-assistant)；[Stripe tests letting AI shopping agents take up to 50% of a ](https://pymnts.com/news/artificial-intelligence/2026/stripe-lets-ai-shopping-agents-take-a-cut-of-sales)
+- **pitch detector** × 3（3 个目录）：[Vocal Range Test](https://a2place.com/listing/vocal-range-test-720048)；[Voice Pitch Detector](https://whatareyoubuilding.ai/product/voice-pitch-detector)；[Voice Pitch Detector Sing or play a note and see its pitch i](https://thehackstack.com/s/whatsmypitch)
 
 ## 各目录今日新增与热门分类
 
 | 目录 | 新增 | 热门分类 |
 |---|---|---|
-| listedstartups.com | 100 | Video Chat, Social(8)、Gaming(4)、robotics, food-tech, hardware(4) |
-| webapps.directory | 98 | directory(98) |
-| 10015.io | 88 |  |
-| canopystack.dev | 86 | Other(44)、SaaS(29)、Dev tool(7) |
-| navs.site | 83 | website(76) |
-| startupbenchmarks.com | 79 | product(78) |
-| shipboard.live | 59 | s(59) |
+| canopystack.dev | 226 | SaaS(138)、Other(76)、Dev tool(7) |
+| listedstartups.com | 100 | Music Production, Audio Tools(2)、AI, Market Research, Marketing(2)、Education(2) |
+| agents.net | 91 | directory(91) |
+| webapps.directory | 78 | directory(78) |
+| launchsignal.ai | 72 | l(59) |
 | thehackstack.com | 51 |  |
+| a2place.com | 50 |  |
 | aweblist.org | 50 |  |
+| directory6.org | 50 |  |
 | exampledir.com | 50 |  |
 | huludirectory.com | 50 |  |
-| nothumansearch.ai | 50 | ai-tools(25)、other(8)、developer(7) |
+| nothumansearch.ai | 50 | ai-tools(18)、other(9)、developer(8) |
 
 ## 跨目录重复 Cross-listing（历史累计，同一产品域名出现在 ≥2 个目录）
 
+- blog.google（Google EmbeddingGemma 2）：aitoolly.com, bestaitools.com, peplio.com, planet-ai.net, thequestion.it
+- loraai.pro（LoraAI Pro）：canopystack.dev, hyzenpro.com, listedstartups.com, webgora.com, worthtotry.com
 - payhip.com（）：canopystack.dev, hyzenpro.com, launch.ignlab.net, listedstartups.com, zearches.com
-- ransomware-tracker.com（Dragons Eye）：canopystack.dev, promoteindex.com, worthtotry.com, zearches.com
-- etsnap.com（EtSnap）：canopystack.dev, listedstartups.com, worthtotry.com
-- mailsecuritytools.com（Mail Security Tools）：canopystack.dev, promoteindex.com, zearches.com
-- muse.ai（Origination Check）：bestaitools.com, launch.ignlab.net, zearches.com
-- orioncmd.com（Orion CMD）：canopystack.dev, promoteindex.com, zearches.com
-- paidpilot.io（PaidPilot）：canopystack.dev, promoteindex.com, zearches.com
+- textremover.video（TextRemover.video）：canopystack.dev, launch.ignlab.net, listedstartups.com, webgora.com, zearches.com
+- huggingface.co（LitPivot: Developing research ideas through dynamic contextualization within the literature landscape）：listedstartups.com, nocodelib.com, planet-ai.net, zoipi.com
+- aiartgenerator.ai（AI Art Generator）：canopystack.dev, launch.ignlab.net, listedstartups.com
+- backgroundnoiseremover.net（Background Noise Remover）：canopystack.dev, listedstartups.com, webgora.com
+- motiontransfer.app（Motion Transfer）：canopystack.dev, launch.ignlab.net, worthtotry.com
+- pulsewatch.us（PulseWatch）：canopystack.dev, promoteindex.com, zearches.com
 - techcrunch.com（DeepSeek raises $15B right after Washington tells agencies to drop it）：bestaitools.com, listedstartups.com, planet-ai.net
-- 60secmonitor.com（60secmonitor）：canopystack.dev, promoteindex.com
-- aiartgenerator.ai（AI Art Generator）：canopystack.dev, launch.ignlab.net
 
 ## 我们的站点已被目录公开展示
 
@@ -114,35 +114,28 @@
 
 ## 今日失败的来源
 
-- canadawebdir-com: RuntimeError: http 403（连续 57 天）
-- canadiandirectory-org: RuntimeError: http 403（连续 57 天）
-- sitelike-org: RuntimeError: http 403（连续 57 天）
-- aimojo-io: JSONDecodeError: Expecting value: line 1 column 1 (char 0)（连续 1 天）
-- aitoolshunt-com: ConnectionError: HTTPSConnectionPool(host='aitoolshunt.com', port=443): Max retries exceeded with url: /wp-json/wp/v2/ai-tool?per_page=40&orderby=date&order=desc (Caused by NewConnectionError("HTTPSCo（连续 1 天）
-- gateofai-com: ConnectionError: HTTPSConnectionPool(host='gateofai.com', port=443): Max retries exceeded with url: /wp-json/wp/v2/community_tool?per_page=40&orderby=date&order=desc (Caused by NewConnectionError("HTT（连续 1 天）
-- hyzenpro-com: ConnectionError: HTTPSConnectionPool(host='hyzenpro.com', port=443): Max retries exceeded with url: /api/tools (Caused by NewConnectionError("HTTPSConnection(host='hyzenpro.com', port=443): Failed to （连续 43 天）
-- madewithstack-com: RetryError: HTTPSConnectionPool(host='www.madewithstack.com', port=443): Max retries exceeded with url: /api/products (Caused by ResponseError('too many 503 error responses'))（连续 13 天）
-- a2place-com: RuntimeError: 0 entries parsed（连续 1 天）
-- agentsearchengine-app: RuntimeError: http 403（连续 10 天）
-- agentsindex-ai: RuntimeError: http 410（连续 7 天）
-- aitoolsup-com: ConnectionError: HTTPSConnectionPool(host='aitoolsup.com', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError("HTTPSConnection(host='aitoolsup.com', port=443): Failed to es（连续 1 天）
-- directory6-org: RuntimeError: 0 entries parsed（连续 1 天）
-- directoryfire-com: RuntimeError: 0 entries parsed（连续 1 天）
-- elf08-com: ConnectTimeout: HTTPSConnectionPool(host='elf08.com', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='elf08.com', port=443) at 0x7f188cdf7080>, 'Co（连续 1 天）
-- foundr-ai: RuntimeError: http 403（连续 57 天）
-- peplio-com: ConnectionError: HTTPSConnectionPool(host='peplio.com', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError("HTTPSConnection(host='peplio.com', port=443): Failed to establis（连续 1 天）
-- startupaitools-com: ConnectionError: HTTPSConnectionPool(host='www.startupaitools.com', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError("HTTPSConnection(host='www.startupaitools.com', port=（连续 1 天）
-- startups-snapmunk-com: RuntimeError: http 403（连续 1 天）
-- tagshub-com: RuntimeError: 0 entries parsed（连续 1 天）
-- thequestion-it: ConnectTimeout: HTTPSConnectionPool(host='www.thequestion.it', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.thequestion.it', port=443) at （连续 1 天）
-- verzeichnis4you-de: ConnectionError: HTTPSConnectionPool(host='verzeichnis4you.de', port=443): Max retries exceeded with url: /feed (Caused by NameResolutionError("HTTPSConnection(host='verzeichnis4you.de', port=443): Fa（连续 23 天）
-- aiagentautomation-site: RuntimeError: sitemap http 403（连续 57 天）
-- aier-im: ConnectionError: HTTPSConnectionPool(host='aier.im', port=443): Max retries exceeded with url: /sitemap.xml (Caused by NameResolutionError("HTTPSConnection(host='aier.im', port=443): Failed to resolve（连续 9 天）
-- aiimagegenerator-io: RuntimeError: not a sitemap (HTML interstitial / bot challenge?)（连续 1 天）
-- aiimagetools-io: ConnectionError: HTTPSConnectionPool(host='aiimagetools.io', port=443): Max retries exceeded with url: /sitemap.xml (Caused by ReadTimeoutError("HTTPSConnectionPool(host='aiimagetools.io', port=443): （连续 6 天）
-- aitoolseekers-com: ConnectTimeout: HTTPSConnectionPool(host='aitoolseekers.com', port=443): Max retries exceeded with url: /sitemap.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='aitoolseekers.com', port=443)（连续 1 天）
-- apprater-net: RuntimeError: sitemap http 403（连续 57 天）
-- blogs-collection-com: RuntimeError: not a sitemap (HTML interstitial / bot challenge?)（连续 1 天）
-- businessfreedirectory-biz: RuntimeError: not a sitemap (HTML interstitial / bot challenge?)（连续 1 天）
+- canadawebdir-com: RuntimeError: http 403（连续 58 天）
+- canadiandirectory-org: RuntimeError: http 403（连续 58 天）
+- sitelike-org: RuntimeError: http 403（连续 58 天）
+- hyzenpro-com: ConnectionError: HTTPSConnectionPool(host='hyzenpro.com', port=443): Max retries exceeded with url: /api/tools/ (Caused by ReadTimeoutError("HTTPSConnectionPool(host='hyzenpro.com', port=443): Read ti（连续 44 天）
+- madewithstack-com: RetryError: HTTPSConnectionPool(host='www.madewithstack.com', port=443): Max retries exceeded with url: /api/products (Caused by ResponseError('too many 503 error responses'))（连续 14 天）
+- agentsearchengine-app: RuntimeError: http 403（连续 11 天）
+- agentsindex-ai: RuntimeError: http 410（连续 8 天）
+- foundr-ai: RuntimeError: http 403（连续 58 天）
+- verzeichnis4you-de: ConnectionError: HTTPSConnectionPool(host='verzeichnis4you.de', port=443): Max retries exceeded with url: /feed (Caused by NameResolutionError("HTTPSConnection(host='verzeichnis4you.de', port=443): Fa（连续 24 天）
+- aiagentautomation-site: RuntimeError: sitemap http 403（连续 58 天）
+- aier-im: ConnectionError: HTTPSConnectionPool(host='aier.im', port=443): Max retries exceeded with url: /sitemap.xml (Caused by NameResolutionError("HTTPSConnection(host='aier.im', port=443): Failed to resolve（连续 10 天）
+- apprater-net: RuntimeError: sitemap http 403（连续 58 天）
+- discoverly-tech: RuntimeError: sitemap http 403（连续 48 天）
+- dowseai-com: ConnectionError: HTTPSConnectionPool(host='dowseai.com', port=443): Max retries exceeded with url: /sitemap.xml (Caused by NameResolutionError("HTTPSConnection(host='dowseai.com', port=443): Failed to（连续 38 天）
+- humanornot-co: RuntimeError: sitemap http 404（连续 16 天）
+- listai-cc: ConnectTimeout: HTTPSConnectionPool(host='listai.cc', port=443): Max retries exceeded with url: /sitemap.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='listai.cc', port=443) at 0x7f7404e32a（连续 55 天）
+- nextweekai-com: RuntimeError: sitemap http 403（连续 58 天）
+- openfuture-ai: RuntimeError: 0 entries parsed（连续 10 天）
+- phototoolfinder-com: RuntimeError: sitemap http 403（连续 58 天）
+- saasworthy-com: RuntimeError: sitemap http 403（连续 6 天）
+- tools-landin-page: RetryError: HTTPSConnectionPool(host='tools.landin.page', port=443): Max retries exceeded with url: /sitemap.xml (Caused by ResponseError('too many 429 error responses'))（连续 10 天）
+- trillionagent-com: RuntimeError: sitemap http 403（连续 58 天）
+- webinhalt-de: RuntimeError: 0 entries parsed（连续 43 天）
 
 仓库 Repo: https://github.com/i3u8/launch-directory-radar

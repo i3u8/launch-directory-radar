@@ -7,36 +7,36 @@
 ## 最新结果 Latest
 
 <!-- LATEST:START -->
-**2026-12-21** · 新增 1484 · 监控 197 个目录（今日成功 149）
+**2026-12-22** · 新增 1866 · 监控 197 个目录（今日成功 174）
 
 聚焦小词 Top 15:
 
-- `bed size` ×5（2 目录） 🆕：Mattress Size Chart；Bed Sizes
-- `exact file size` ×2（2 目录） 🆕：PDF to WebP；File Compressor
-- `nose blackhead removal` ×2（2 目录） 🆕：Nose Blackhead Removal；Blackhead Removal Game
-- `automation video scheduler` ×2（2 目录） 🆕：Postisy — Social Media Automation & Video Scheduler — score ；Postisy
-- `background check identity` ×2（2 目录） 🆕：Background Verification Companies；Background Verification Companies in Bangalore | Vibrant Scr
-- `clothe swap ai` ×2（2 目录） 🆕：Clothes Swap AI AI outfit changer: redress a photo, keep fac；Clothes Swap Ai
-- `micro moment photography` ×2（3 目录） 🆕：Micro Moments Photography Services in India；Micro Moments Photographer in India
-- `size limit` ×9（2 目录）：Crop Video；MKV to MP4
-- `mile education` ×3（3 目录） 🆕：Miles Education - Accounting and AI Readiness Programs；Miles Education | CPA, CMA, EA & ACCA Learning
-- `agent fishing` ×2（2 目录） 🆕：Bits & Bobbers · AI fishing game by Starshade — score 60/100；Bits & Bobbers
-- `api router` ×2（2 目录） 🆕：Private AI API Router & Uncensored LLM API | SealedIn — scor；EastRouter
-- `payment interest` ×2（2 目录） 🆕：SmartDailyCalc Mortgage Calculator；Amortization Schedule Calculator
-- `shop customer` ×2（2 目录） 🆕：MIMO Cards；PrintHart
-- `public account` ×4（4 目录）：IG Follower Export Tool: The IG Follower Export Tool helps t；Recently Followed
-- `original sound` ×4（2 目录）：MyPetClip；Extract Audio from Video
+- `counted cross stitch` ×3（2 目录） 🆕：FlossPlot: Chart a photo for cross stitch and tidy the stray；Cross Stitch Grid: Turn a photo or a name into a cross stitc
+- `women men` ×5（2 目录） 🆕：Feel Fully You – Touch and Intimacy Coaching；NineE AI: NineE AI is an AI-powered shopping discovery platf
+- `canadian travel experience` ×2（2 目录） 🆕：What Is New Brunswick Famous For? | Explore Canada with Ande；Prince Edward Island Vacations | Explore Canada – Anderson V
+- `choudhary public senior` ×2（2 目录） 🆕：RBSE Arts English Medium School In Sanganer Jaipur；No 1 School In Jaipur
+- `distribution network transformer` ×2（4 目录） 🆕：Transformer components for solar and renewable projects in I；Transformer component supply shortage in India
+- `india sku register` ×2（2 目录） 🆕：India SKU Register: Find Suppliers in India | ISR — score 80；India Sku Register
+- `india tender register` ×2（3 目录） 🆕：India Tenders Register；India Tenders Register Every public tender in India, in one 
+- `strada passo sera` ×2（2 目录） 🆕：Strada Passo Sera Play Guide；Strada Passo Sera
+- `voice pitch detector` ×2（2 目录） 🆕：Voice Pitch Detector；Voice Pitch Detector Sing or play a note and see its pitch i
+- `light blinking issue` ×2（2 目录） 🆕：Midea Air con Light Blinking | Midea Aircon Light Blinking；Mitsubishi Aircon Light Blinking | Mitsubishi Air con Light 
+- `china founded` ×3（2 目录） 🆕：Zukida Motorcycle | Motorcycle Manufacturer & OEM Exporter i；TrueLiSort | Parcel Sortation Systems Manufacturer
+- `small medium` ×6（2 目录）：Best Technology Services for Nordic SMB；Technology Services for Nordic SMB
+- `hip measurement` ×2（3 目录） 🆕：Body Type Calculator；Visualize Body - 3D Body Visualizer and BMI
+- `still worth` ×2（2 目录） 🆕：ViralMeme.ai；Is It Still Worth Learning to Code in the Age of AI?
+- `claude opus` ×10（3 目录）：Claude 5.6 Sonnet and Opus, provided Anthropic will let them；Quoting Artificial Analysis
 
 微赛道归纳:
 
-- 智能文件与媒体处理工具：exact file size、size limit、original sound —— 围绕文件大小限制、格式转换、视频裁剪与音频提取的轻量在线工具集群
-- AI 图像生成与视觉体验：clothe swap ai、ai architecture、amateur model —— 用 AI 做换装、建筑视觉渲染及模特图像生成
-- 短视频与社交媒体自动化：automation video scheduler、public account —— 社媒内容自动排期发布与账号粉丝数据管理
-- 健康健身与个人护理：nose blackhead removal、bench press、bavs wellness —— 涵盖去黑头护肤、AI 健身动作纠正及阿育吠陀理疗养生
-- 专业服务与金融计算：background check identity、bangalore vibrant screen、payment interest、mile education、shop customer —— 背景调查、贷款利息计算、会计培训及商户客户管理
-- 休闲小游戏：agent fishing、bits bobber —— AI 驱动的钓鱼休闲小游戏
+- AI大模型动态与评测：claude opus、still worth —— 追踪Claude等前沿模型的版本更新、能力对比及AI时代技能价值讨论
+- 印度B2B商业数据服务：india sku register、india tender register、distribution network transformer —— 聚合印度供应商SKU、公共招标及工业零部件供应链信息
+- AI赋能心理健康与人才管理：anxiety trauma、ai talent —— 用AI提供心理健康引导及人才评估与招聘匹配
+- 手工与兴趣数字化工具：counted cross stitch、counted cross、voice pitch detector、cannoon game —— 将照片转十字绣图纸、实时检测音高、游戏计分等创意小工具
+- 硬件设备故障排查：light blinking issue —— 针对空调等家电指示灯闪烁问题提供品牌专属诊断指南
+- 中国出口制造与北欧中小企业服务：china founded、small medium、women men —— 中国制造商出海展示及面向中小企业和多元用户的AI购物与技术服务
 
-完整报告: [reports/2026-12-21.md](reports/2026-12-21.md)
+完整报告: [reports/2026-12-22.md](reports/2026-12-22.md)
 <!-- LATEST:END -->
 
 ## 筛查概况 Screening summary
